@@ -29,13 +29,14 @@
     "versioning": "0.0 identifies the wiki baseline only. Future synced wiki versions follow the game Database Ver Log version number.",
     "audit": "Do not advance lastAuditedGameVersion or lastSyncedGameVersion until the relevant version's confirmed items have been checked. New records, field changes, and related translations must be verified separately.",
     "publicDisplay": "Present Wiki Version, Sheets Version and human-readable Updated / Ongoing / Excluded sections; no technical identifiers.",
-    "incrementalSync": "Game version checkpoints should only advance after scoped validation."
+    "incrementalSync": "Game version checkpoints should only advance after scoped validation.",
+    "releaseConfirmation": "Numeric IDs are necessary but insufficient for new imports. Verify release eligibility against the Database Ver Log and explicit editorial confirmation; exclude numbered but unreleased content."
   },
   "checkpoints": {
-    "latestSourceGameVersionObserved": "2.49.1",
+    "latestSourceGameVersionObserved": "2.50.2",
     "lastAuditedGameVersion": null,
     "lastSyncedGameVersion": null,
-    "lastAuditDate": "2026-11-10",
+    "lastAuditDate": "2026-11-30",
     "lastSyncDate": "2026-11-10"
   },
   "trackedCategories": {
@@ -7867,50 +7868,81 @@
       "status": "documentation_only",
       "sourceVersion": "2.49.1",
       "note": "Added structured per-category verified counts, recorded exclusions, pending work, source-vs-JSON-vs-public distinctions and continuation procedure in data/version_log.json. No gameplay data changed and full version parity was not certified."
+    },
+    {
+      "wikiVersion": "1.0",
+      "date": "2026-11-30",
+      "action": "review_sheet_ver_log_2_50_2",
+      "sourceVersion": "2.50.2",
+      "status": "documentation_only",
+      "source": {
+        "sheet": "Ver Log",
+        "rows": "75–85"
+      },
+      "verified": [
+        "2.50.0 Return By Death PassiveSkills ID 639 row 640 matches Wiki rank and all five skill units; existing correction retained.",
+        "2.50.1 and 2.50.2 completed/tested 22 Nov 2026: display and battery/performance fixes.",
+        "2.51.0 Prizefall has future completion date 1 Dec 2026; exclude unreleased content per owner."
+      ],
+      "remaining": [
+        "2.49.1 Unknown Events (Two Unknowns, Misfortune Curses Swap): scope/data support not yet checked.",
+        "Review documentation affected by the 2.50.0 UI redesign and implementation fixes, if applicable.",
+        "Classify existing wiki-only abilities and passive records without assuming removal.",
+        "Gameplay field-by-field checks, 2.49.0 Halloween skin coverage and localization verification.",
+        "Skill descriptions, mechanics and delivery-pattern explanations remain ongoing.",
+        "Investigate missing ability icon assets."
+      ],
+      "checkpointDecision": "Advance observed Sheets version only; preserve Wiki 1.0, lastSyncDate and full audited/synced checkpoints. No gameplay data changed."
     }
   ],
   "publicStatus": {
-    "asOf": "2026-11-10",
-    "gameVersion": "2.49.1",
-    "summary": "2.49.1 source version observed. Return By Death skill-unit correction synced 10 Nov 2026; earlier 2.49.0 core IDs/names checked. Full field-by-field parity is not yet certified.",
+    "asOf": "2026-11-30",
+    "gameVersion": "2.50.2",
+    "summary": "Sheets version 2.50.2 reviewed. Return By Death (2.50.0) already matches the Database. Versions 2.50.1 and 2.50.2 contain display and performance fixes; no new released abilities or passives are listed. Full field-by-field parity is not yet certified.",
     "ongoing": [
-      "2.49.1 Unknown Events (Two Unknowns, Misfortune Curses Swap): scope/data support not yet checked; 10 Nov bug fixes are implementation-only until relevant wiki data differences are established.",
-      "Classify wiki-only Abilities: Cycle Shift, Karmic Return, Sixfold Salvation; wiki-only Passive: Parasite Hunger",
-      "Gameplay field-by-field checks, 2.49.0 Halloween skin coverage and localization verification",
-      "Skill descriptions, mechanics and delivery-pattern explanations remain separately ongoing"
+      "2.49.1 Unknown Events (Two Unknowns, Misfortune Curses Swap): scope/data support not yet checked.",
+      "Review documentation affected by the 2.50.0 UI redesign and implementation fixes, if applicable.",
+      "Classify existing wiki-only abilities and passive records without assuming removal.",
+      "Gameplay field-by-field checks, 2.49.0 Halloween skin coverage and localization verification.",
+      "Skill descriptions, mechanics and delivery-pattern explanations remain ongoing.",
+      "Investigate missing ability icon assets."
     ],
-    "lastReviewed": "2026-11-10",
-    "sheetsVersion": "2.49.1",
+    "lastReviewed": "2026-11-30",
+    "sheetsVersion": "2.50.2",
     "updated": [
-      "Synced Return By Death (PassiveSkills ID 639, row 640): fourth skill unit InstantNerf/Aggro/1 → TurnDebuff/Aggro/1; other four units already match.",
-      "Confirmed 2.49.0 Halloween heroes and four Halloween jobs already appear in the wiki data",
-      "Verified all 451 numbered Jobs and 619 numbered Characters against the current Sheet name sets",
-      "Compared 1,778 numbered Abilities and 675 numbered Passive Skills against wiki name sets; no confirmed Sheet names missing"
+      "Verified Return By Death (2.50.0): all five skill units match the current Database; the Aggro timing correction was already synced on 10 Nov 2026.",
+      "Reviewed 2.50.1 display fixes and 2.50.2 battery drain and performance fixes; no new gameplay records are listed.",
+      "Confirmed 2.49.0 Halloween heroes and four Halloween jobs already appear in the wiki data.",
+      "Previous scoped checks verified 451 numbered Jobs, 619 numbered Characters, 1,778 numbered Abilities and 675 numbered Passive Skills against wiki name sets."
     ],
     "excluded": [
-      "Blank-ID drafts and incomplete, stopped or untested work",
-      "Unconfirmed game-design proposals",
-      "Do not infer skill removals from name-only differences"
+      "Unreleased content, including numbered upcoming Christmas jobs, hero, abilities and passives; 2.51.0 Prizefall is not yet confirmed for publication.",
+      "Blank-ID drafts and incomplete, stopped or untested work.",
+      "Unconfirmed game-design proposals.",
+      "Do not infer skill removals from name-only differences."
     ],
     "editorialNote": "Core data reviewed; detailed per-change history retained."
   },
   "publicSections": {
     "updated": [
-      "Synced Return By Death (PassiveSkills ID 639, row 640): fourth skill unit InstantNerf/Aggro/1 → TurnDebuff/Aggro/1; other four units already match.",
-      "Confirmed 2.49.0 Halloween heroes and four Halloween jobs already appear in the wiki data",
-      "Verified all 451 numbered Jobs and 619 numbered Characters against the current Sheet name sets",
-      "Compared 1,778 numbered Abilities and 675 numbered Passive Skills against wiki name sets; no confirmed Sheet names missing"
+      "Verified Return By Death (2.50.0): all five skill units match the current Database; the Aggro timing correction was already synced on 10 Nov 2026.",
+      "Reviewed 2.50.1 display fixes and 2.50.2 battery drain and performance fixes; no new gameplay records are listed.",
+      "Confirmed 2.49.0 Halloween heroes and four Halloween jobs already appear in the wiki data.",
+      "Previous scoped checks verified 451 numbered Jobs, 619 numbered Characters, 1,778 numbered Abilities and 675 numbered Passive Skills against wiki name sets."
     ],
     "ongoing": [
-      "2.49.1 Unknown Events (Two Unknowns, Misfortune Curses Swap): scope/data support not yet checked; 10 Nov bug fixes are implementation-only until relevant wiki data differences are established.",
-      "Classify wiki-only Abilities: Cycle Shift, Karmic Return, Sixfold Salvation; wiki-only Passive: Parasite Hunger",
-      "Gameplay field-by-field checks, 2.49.0 Halloween skin coverage and localization verification",
-      "Skill descriptions, mechanics and delivery-pattern explanations remain separately ongoing"
+      "2.49.1 Unknown Events (Two Unknowns, Misfortune Curses Swap): scope/data support not yet checked.",
+      "Review documentation affected by the 2.50.0 UI redesign and implementation fixes, if applicable.",
+      "Classify existing wiki-only abilities and passive records without assuming removal.",
+      "Gameplay field-by-field checks, 2.49.0 Halloween skin coverage and localization verification.",
+      "Skill descriptions, mechanics and delivery-pattern explanations remain ongoing.",
+      "Investigate missing ability icon assets."
     ],
     "excluded": [
-      "Blank-ID drafts and incomplete, stopped or untested work",
-      "Unconfirmed game-design proposals",
-      "Do not infer skill removals from name-only differences"
+      "Unreleased content, including numbered upcoming Christmas jobs, hero, abilities and passives; 2.51.0 Prizefall is not yet confirmed for publication.",
+      "Blank-ID drafts and incomplete, stopped or untested work.",
+      "Unconfirmed game-design proposals.",
+      "Do not infer skill removals from name-only differences."
     ]
   },
   "maintenance": {
@@ -7934,12 +7966,12 @@
       "notes"
     ],
     "displayPolicy": "Internal source IDs, canonical keys, diff payloads and technical filenames remain in machine-readable records, not on public Version Log page.",
-    "lastScopeReview": "2026-11-10"
+    "lastScopeReview": "2026-11-30"
   },
   "internalAudit": {
     "schemaVersion": 1,
     "visibility": "Repository-only audit and continuation record; player-facing Wiki Version Log uses publicStatus/publicSections only.",
-    "lastUpdated": "2026-11-10",
+    "lastUpdated": "2026-11-30",
     "purpose": "Resume Jobmania audits from the last verified source checks and pending deltas, preserving prior decisions and non-published/draft content.",
     "sourceOfTruth": {
       "database": "https://docs.google.com/spreadsheets/d/1NplTp8arQXj5zZ6mj-x_eTjqp20rsRSrT7wgHWb0UT8",
@@ -8045,6 +8077,13 @@
         "before": "InstantNerf",
         "after": "TurnDebuff",
         "note": "Four other units already match; no full 2.49.1 sync assertion."
+      },
+      {
+        "date": "2026-11-30",
+        "scope": "Ver Log 2.50.0–2.50.2 review",
+        "sourceVersion": "2.50.2",
+        "status": "scoped",
+        "verified": "Return By Death ID 639 rank and all five skill units match; 2.50.1 and 2.50.2 list display/performance fixes only. No new released abilities/passives listed in these versions."
       }
     ],
     "wikiDataBaseline": {
@@ -8104,7 +8143,7 @@
     },
     "publicationAndExclusionPolicy": {
       "sourceRecordVsWikiJsonVsPublicDisplay": "Track distinct source count, in-repository JSON count, and public shown count when applicable; one does not imply the other.",
-      "numberedAssetRule": "Only confirmed numeric-ID game assets may be newly imported; preserve stable canonical keys and explicit status.",
+      "numberedAssetRule": "New imports require confirmed release eligibility as well as a valid numeric ID. Preserve canonical keys and explicit status; exclude numbered but unreleased content.",
       "unnumberedDrafts": "Source rows with blank IDs are excluded from automatic Wiki imports, even if source text/localization exists. Keep pendingContent list for specific keys.",
       "knownPendingAssetKeys": [
         {
@@ -8156,8 +8195,8 @@
       ]
     },
     "latestSourceObservation": {
-      "observedAt": "2026-11-10",
-      "gameVersion": "2.49.1",
+      "observedAt": "2026-11-30",
+      "gameVersion": "2.50.2",
       "lastFullyAuditedGameVersion": null,
       "lastFullySyncedGameVersion": null,
       "verifiedLatestChange": {
@@ -8167,7 +8206,9 @@
         "field": "fourth SkillUnit",
         "before": "InstantNerf",
         "after": "TurnDebuff",
-        "status": "synced"
+        "status": "synced-and-reverified",
+        "version": "2.50.0",
+        "verifiedAt": "2026-11-30"
       },
       "outstandingSourceChecks": [
         {
@@ -8199,6 +8240,14 @@
         {
           "category": "Full field parity",
           "status": "not certified"
+        },
+        {
+          "category": "Ability icons",
+          "status": "Apron.png, Gourmet.png, BugsOut.png and Charcuterie.png not found at expected repository paths; asset audit pending"
+        },
+        {
+          "category": "2.50.0 UI and bug fixes",
+          "status": "Documentation impact not yet fully checked"
         }
       ]
     },
