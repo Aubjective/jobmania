@@ -240,6 +240,8 @@
     const values = {};
     for (const [placeholder, sourceKey] of Object.entries(definition?.templateArgs || {})) {
       let value = getPath(definition, sourceKey);
+      if (placeholder === 'stat' && value != null) value = localizeTerm('stat.' + String(value).replace(/\s/g, ''), locale, value);
+      if (placeholder === 'status' && value != null) value = getStatusLabel(value, locale);
       if (placeholder === 'element' && value != null) {
         const id = normalizeElementId(value);
         if (mechanicsData?.elementMechanics?.elements?.[id]) value = getElementLabel(id, locale);
@@ -266,7 +268,7 @@
 
     if (definition.skillUnit === 'Buff' && ['Strength', 'Agility', 'Intelligence', 'MaxHP'].includes(definition.effect)) {
       return fillTemplate(templates.statBuff, {
-        stat: definition.effect,
+        stat: localizeTerm('stat.' + definition.effect, locale, definition.effect),
         percent: Math.abs(definition.changePercentPerStack),
         max: definition.maxStacks,
         upgradeMax: definition.upgradeMaxStacks,
@@ -276,7 +278,7 @@
 
     if (definition.skillUnit === 'Debuff' && ['Strength', 'Agility', 'Intelligence', 'MaxHP'].includes(definition.effect)) {
       return fillTemplate(templates.statDebuff, {
-        stat: definition.effect,
+        stat: localizeTerm('stat.' + definition.effect, locale, definition.effect),
         percent: Math.abs(definition.changePercentPerStack),
         max: definition.maxStacks,
         upgradeMax: definition.upgradeMaxStacks,
@@ -348,37 +350,22 @@
     return null;
   }
 
-  function formatAbilityDamage(effect, resolved) {
+  function formatCalculatedAbility(type, effect, resolved, locale) {
     if (!resolved) return null;
     const value = resolved.value;
+    const lang = locale || root.JOBMANIA_LOCALE || 'en';
+    const block = getLocaleBlock(lang);
+    let display;
     if (resolved.route === 'powerLv.maxHP') {
       if (!value || typeof value !== 'object') return null;
-      return `Deal ${value.enemy}%/${value.player}% MaxHP damage.`;
-    }
-    if (resolved.route === 'powerLv.stat') return `Deal ${value}% ${effect} damage.`;
-    return null;
-  }
-
-  function formatAbilityHeal(effect, resolved) {
-    if (!resolved) return null;
-    const value = resolved.value;
-    if (resolved.route === 'powerLv.maxHP') {
-      if (!value || typeof value !== 'object') return null;
-      return `Recover ${value.enemy}%/${value.player}% MaxHP.`;
-    }
-    if (resolved.route === 'powerLv.stat') return `Recover ${value}% ${effect} HP.`;
-    return null;
-  }
-
-  function formatAbilityProtect(effect, resolved) {
-    if (!resolved) return null;
-    const value = resolved.value;
-    if (resolved.route === 'powerLv.maxHP') {
-      if (!value || typeof value !== 'object') return null;
-      return `Gain ${value.enemy}%/${value.player}% MaxHP Protect.`;
-    }
-    if (resolved.route === 'powerLv.stat') return `Gain ${value}% ${effect} Protect.`;
-    return null;
+      display = `${value.enemy}% (${localizeTerm('actor.enemy', lang, 'enemies')}) / ${value.player}% (${localizeTerm('actor.player', lang, 'players')})`;
+    } else if (resolved.route === 'powerLv.stat' && typeof value === 'number') {
+      display = `${value}%`;
+    } else return null;
+    return fillTemplate(block?.templates?.['calculated' + type], {
+      value: display,
+      stat: localizeTerm('stat.' + effect, lang, effect)
+    });
   }
 
   function formatElementalDamage(effect, resolved, locale) {
@@ -411,8 +398,8 @@
     if (!engine || typeof engine.registerRule !== 'function' || !mechanicsData) return false;
 
     ['Strength', 'Agility', 'Intelligence', 'Protect', 'MaxHP'].forEach((effect) => {
-      engine.registerRule('ability', 'Damage', effect, ({ Multiplier }) => {
-        const text = formatAbilityDamage(effect, resolve('ability', 'Damage', effect, Multiplier));
+      engine.registerRule('ability', 'Damage', effect, ({ Multiplier }, options = {}) => {
+        const text = formatCalculatedAbility('Damage', effect, resolve('ability', 'Damage', effect, Multiplier), options.locale);
         return text || unresolved('ability', 'Damage', effect, Multiplier);
       });
     });
@@ -421,18 +408,18 @@
       const effect = definition?.sourceEffect;
       if (!effect || !routeFor('ability', 'Damage', effect)) return;
       engine.registerRule('ability', 'Damage', effect, ({ Multiplier }) => {
-        const text = formatElementalDamage(effect, resolve('ability', 'Damage', effect, Multiplier), 'en');
+        const text = formatElementalDamage(effect, resolve('ability', 'Damage', effect, Multiplier), options.locale || root.JOBMANIA_LOCALE || 'en');
         return text || unresolved('ability', 'Damage', effect, Multiplier);
       });
     });
 
     ['Strength', 'Agility', 'Intelligence', 'MaxHP'].forEach((effect) => {
-      engine.registerRule('ability', 'Heal', effect, ({ Multiplier }) => {
-        const text = formatAbilityHeal(effect, resolve('ability', 'Heal', effect, Multiplier));
+      engine.registerRule('ability', 'Heal', effect, ({ Multiplier }, options = {}) => {
+        const text = formatCalculatedAbility('Heal', effect, resolve('ability', 'Heal', effect, Multiplier), options.locale);
         return text || unresolved('ability', 'Heal', effect, Multiplier);
       });
-      engine.registerRule('ability', 'Protect', effect, ({ Multiplier }) => {
-        const text = formatAbilityProtect(effect, resolve('ability', 'Protect', effect, Multiplier));
+      engine.registerRule('ability', 'Protect', effect, ({ Multiplier }, options = {}) => {
+        const text = formatCalculatedAbility('Protect', effect, resolve('ability', 'Protect', effect, Multiplier), options.locale);
         return text || unresolved('ability', 'Protect', effect, Multiplier);
       });
     });
