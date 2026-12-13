@@ -489,7 +489,16 @@
         "afterimage": "将下一次超载技能或手中的 0AP技能的使用次数增加X次（X是叠加数目。不包括弃牌与收回技能效果。发动后消耗。敌人将增加任何下一个技能的使用次数）",
         "calculatedDamage": "对敌方造成基于{stat}的{value}伤害。",
         "calculatedHeal": "恢复相当于{stat}{value}的体力。",
-        "calculatedProtect": "获得相当于{stat}{value}的护甲。"
+        "calculatedProtect": "获得相当于{stat}{value}的护甲。",
+        "secondChance": "每层可抵消一次致命伤害，触发时恢复{recoverPercent}%体力上限的体力。最多{max}层。",
+        "statusBurn": "每层在回合开始时造成基于自身{percent}%体力上限的伤害，并提高受到的{element}元素伤害。自身回合内获得的叠加立即造成相应伤害。最多{max}层，升级后{upgradeMax}层。回合结束时移除。",
+        "statusDizzy": "每层有{percent}%几率使增益或减益技能（不包括{excluded}）作用于错误目标，并提高受到的{element}元素伤害。最多{max}层，升级后{upgradeMax}层。回合结束时移除。",
+        "elementCore": "自身每层{element}元素使对持有{status}或{counters}元素的敌方造成的非元素伤害提高{damageBonus}%，受到的{element}与{counters}元素伤害降低{reduction}%。最多{max}层，升级后{upgradeMax}层。受到{counteredBy}元素攻击时失去{loseStacks}层。",
+        "elementVulnerable": "每层使受到的{element}元素伤害提高{percent}%。{secondary} 最多{max}层。回合结束时移除。",
+        "vulnerableStatusBoost": "使{status}效果提高{percent}%。",
+        "vulnerableSealPassive": "持有{status}时，封印【{timing}】被动技能。",
+        "statSigil": "受到对应属性伤害时，每层印记额外造成基于敌方对应属性20%的伤害。触发后移除印记。",
+        "statSigilMaxHP": "受到体力上限伤害时，每层印记额外造成基于敌方体力上限2.5%的伤害，升级后为5%。触发后移除印记。"
       }
     },
     "zh-TW": {
@@ -735,7 +744,16 @@
         "afterimage": "將下一次超載技能或手中的 0AP技能的使用次數增加X次（X是疊加數目。不包括棄牌與收回技能效果。發動後消耗。敵人將增加任何下一個技能的使用次數）",
         "calculatedDamage": "對敵方造成基於{stat}的{value}傷害。",
         "calculatedHeal": "恢復相當於{stat}{value}的體力。",
-        "calculatedProtect": "獲得相當於{stat}{value}的護甲。"
+        "calculatedProtect": "獲得相當於{stat}{value}的護甲。",
+        "secondChance": "每層可抵消一次致命傷害，觸發時恢復{recoverPercent}%體力上限的體力。最多{max}層。",
+        "statusBurn": "每層在回合開始時造成基於自身{percent}%體力上限的傷害，並提高受到的{element}元素傷害。自身回合內獲得的疊加立即造成相應傷害。最多{max}層，升級後{upgradeMax}層。回合結束時移除。",
+        "statusDizzy": "每層有{percent}%機率使增益或減益技能（不包括{excluded}）作用於錯誤目標，並提高受到的{element}元素傷害。最多{max}層，升級後{upgradeMax}層。回合結束時移除。",
+        "elementCore": "自身每層{element}元素使對持有{status}或{counters}元素的敵方造成的非元素傷害提高{damageBonus}%，受到的{element}與{counters}元素傷害降低{reduction}%。最多{max}層，升級後{upgradeMax}層。受到{counteredBy}元素攻擊時失去{loseStacks}層。",
+        "elementVulnerable": "每層使受到的{element}元素傷害提高{percent}%。{secondary} 最多{max}層。回合結束時移除。",
+        "vulnerableStatusBoost": "使{status}效果提高{percent}%。",
+        "vulnerableSealPassive": "持有{status}時，封印【{timing}】被動技能。",
+        "statSigil": "受到對應屬性傷害時，每層印記額外造成基於敵方對應屬性20%的傷害。觸發後移除印記。",
+        "statSigilMaxHP": "受到體力上限傷害時，每層印記額外造成基於敵方體力上限2.5%的傷害，升級後為5%。觸發後移除印記。"
       }
     },
     "ja": {
@@ -970,7 +988,16 @@
         "swindlerOdds": "戦闘中、サイコロを振って{rollA}または{rollB}の目が出たら、出た目が1上がる。",
         "xBond": "（プレイヤーのみ）現在の英雄からXへ切り替えると、Xの次の英雄スキルの攻撃・回復量・シールド獲得量を50%増加する。",
         "sleightOfHands": "（プレイヤーのみ）スキルの効果でスキルを除外・捨てる時（＋１APの行動を除く）、以下のバフの中でランダムに選んで{stacks}スタックを獲得する：体力最大値 行動バフ, 力 行動バフ, 敏 行動バフ, 知 行動バフ, 賭博トークン",
-        "jackOfAllTrades": "（プレイヤー）英雄のレベルに応じて、[固定]ダメージ・回復量・シールドの値（属性倍率なし）を15%増加する。英雄モードではさらに1000%増加する。（敵）代わりに、敵のレベルに応じて3%増加する。"
+        "jackOfAllTrades": "（プレイヤー）英雄のレベルに応じて、[固定]ダメージ・回復量・シールドの値（属性倍率なし）を15%増加する。英雄モードではさらに1000%増加する。（敵）代わりに、敵のレベルに応じて3%増加する。",
+        "secondChance": "1スタックにつき致命的なダメージを1回防ぎ、発動時に最大HPの{recoverPercent}%を回復する。最大{max}スタック。",
+        "statusBurn": "1スタックにつきターン開始時に最大HPの{percent}%のダメージを受け、{element}属性の被ダメージが増加する。自分のターン中に獲得したスタックのダメージは即座に発生する。最大{max}、強化時{upgradeMax}スタック。ターン終了時に解除。",
+        "statusDizzy": "1スタックにつき{percent}%の確率で強化・弱体スキル（{excluded}を除く）の対象が誤り、{element}属性の被ダメージが増加する。最大{max}、強化時{upgradeMax}スタック。ターン終了時に解除。",
+        "elementCore": "自身の{element}元素1スタックにつき、{status}または{counters}元素を持つ敵への無属性ダメージが{damageBonus}%増加し、{element}と{counters}属性の被ダメージが{reduction}%減少する。最大{max}、強化時{upgradeMax}スタック。{counteredBy}属性の攻撃を受けると{loseStacks}スタック失う。",
+        "elementVulnerable": "1スタックにつき{element}属性の被ダメージが{percent}%増加する。{secondary} 最大{max}スタック。ターン終了時に解除。",
+        "vulnerableStatusBoost": "{status}の効果が{percent}%増加する。",
+        "vulnerableSealPassive": "{status}が有効な間、{timing}パッシブを封印する。",
+        "statSigil": "対応する能力値に基づくダメージを受けると、印1スタックにつき敵の対応能力値の20%の追加ダメージを受ける。発動時に印を解除する。",
+        "statSigilMaxHP": "最大HPに基づくダメージを受けると、印1スタックにつき敵の最大HPの2.5%（強化時5%）の追加ダメージを受ける。発動時に印を解除する。"
       }
     },
     "ru": {
@@ -1205,7 +1232,16 @@
         "swindlerOdds": "Во время битвы, значение кубика увеличивается на 1, если выпало {rollA} или {rollB} .",
         "xBond": "(Только игрок) При смене текущего героя на «X» усиливает атаку, исцеление и получение «Броня» от следующего навыка героя «X» на 50%.",
         "sleightOfHands": "(Только игрок) При сожжении или сбросе навыков через эффекты (кроме +1 ОД), даёт {stacks} стеков случайных баффов из списка: Макс ХП: бафф действия, Сила: бафф действия, Ловкость: бафф действия, Интеллект: бафф действия, Азартный Жетон .",
-        "jackOfAllTrades": "Игрок: в зависимости от уровня героя увеличивает [Чистый] урон, исцеление и значения Броня без множителей атрибутов на 15%; в героическом режиме добавляет ещё 1000%. Вражеские монстры: вместо этого увеличивают эти значения на 3% в зависимости от своего уровня."
+        "jackOfAllTrades": "Игрок: в зависимости от уровня героя увеличивает [Чистый] урон, исцеление и значения Броня без множителей атрибутов на 15%; в героическом режиме добавляет ещё 1000%. Вражеские монстры: вместо этого увеличивают эти значения на 3% в зависимости от своего уровня.",
+        "secondChance": "Каждый заряд один раз предотвращает смертельный урон и при срабатывании восстанавливает {recoverPercent}% макс. ОЗ. Максимум {max} зарядов.",
+        "statusBurn": "За каждый заряд в начале хода получаете урон в размере {percent}% макс. ОЗ и повышенный урон от атак стихии {element}. Урон от зарядов, полученных в свой ход, наносится сразу. Максимум {max} зарядов, после улучшения {upgradeMax}. Снимается в конце хода.",
+        "statusDizzy": "Каждый заряд даёт {percent}% вероятности применить усиление или ослабление к неверной цели (кроме {excluded}); также повышается получаемый урон стихии {element}. Максимум {max}, после улучшения {upgradeMax} зарядов. Снимается в конце хода.",
+        "elementCore": "Каждый собственный заряд стихии {element} повышает нестихийный урон по противникам с эффектом {status} или стихией {counters} на {damageBonus}% и снижает получаемый урон стихий {element} и {counters} на {reduction}%. Максимум {max}, после улучшения {upgradeMax} зарядов. При атаке стихией {counteredBy} теряется {loseStacks} зарядов.",
+        "elementVulnerable": "Каждый заряд повышает получаемый урон стихии {element} на {percent}%. {secondary} Максимум {max} зарядов. Снимается в конце хода.",
+        "vulnerableStatusBoost": "Усиливает эффект {status} на {percent}%.",
+        "vulnerableSealPassive": "При активном эффекте {status} блокируются пассивные навыки с моментом срабатывания «{timing}».",
+        "statSigil": "При получении урона соответствующей характеристики каждый заряд печати наносит дополнительный урон в размере 20% соответствующей характеристики противника. Печать снимается при срабатывании.",
+        "statSigilMaxHP": "При получении урона от макс. ОЗ каждый заряд печати наносит дополнительный урон в размере 2.5% макс. ОЗ противника, после улучшения — 5%. Печать снимается при срабатывании."
       }
     },
     "fr": {
@@ -1438,7 +1474,16 @@
         "gamble": "Joueur - Lance un dé : \n1 ou 2 = la compétence n'est pas exécutée.\n3 ou 4 = La compétence est utilisée normalement.\n5 = exécute la compétence 2 fois.\n6 = exécute la compétence 3 fois.\n(certaines situation peuvent sauter la lancement de dé)\nMonstres ennemis - utilise la compétence aléatoirement 1 à 3 fois.",
         "swindlerOdds": "Pendant les combats, les résultats de dés sont augmentés de 1 si vous obtenez un {rollA} ou {rollB} .",
         "xBond": "(Seulement pour le joueur) Lorsque le joueur échange le héros actuel avec X, augmentez l'attaque, le soin et le gain de X de la prochaine capacité du héros Protection de 50%.",
-        "jackOfAllTrades": "(Joueur) Augmente les valeurs des dégats [Brut], soins et Protection (sans multiplicateur de stat) par 15% basé sur le niveau du héros. Augmente additionnellement de 1000% en mode héros. / (Ennemis) La valeur augmentée de 3% basé sur leur niveau."
+        "jackOfAllTrades": "(Joueur) Augmente les valeurs des dégats [Brut], soins et Protection (sans multiplicateur de stat) par 15% basé sur le niveau du héros. Augmente additionnellement de 1000% en mode héros. / (Ennemis) La valeur augmentée de 3% basé sur leur niveau.",
+        "secondChance": "Empêche une fois les dégâts mortels par cumul et restaure {recoverPercent}% des PV max au déclenchement. Maximum {max} cumuls.",
+        "statusBurn": "Pour chaque cumul, subit {percent}% des PV max en dégâts au début du tour et davantage de dégâts des attaques de type {element}. Les dégâts des cumuls reçus pendant son propre tour sont immédiats. Maximum {max} cumuls, ou {upgradeMax} après amélioration. Retiré en fin de tour.",
+        "statusDizzy": "Chaque cumul donne {percent}% de chances qu'une compétence de renforcement ou d'affaiblissement (hors {excluded}) cible la mauvaise personne et augmente les dégâts reçus des attaques de type {element}. Maximum {max}, ou {upgradeMax} après amélioration. Retiré en fin de tour.",
+        "elementCore": "Chaque cumul de l'élément {element} sur soi augmente de {damageBonus}% les dégâts non élémentaires infligés aux adversaires ayant {status} ou l'élément {counters}, et réduit de {reduction}% les dégâts reçus des éléments {element} et {counters}. Maximum {max}, ou {upgradeMax} après amélioration. Perd {loseStacks} cumuls en subissant une attaque de type {counteredBy}.",
+        "elementVulnerable": "Subit {percent}% de dégâts supplémentaires des attaques de type {element} par cumul. {secondary} Maximum {max} cumuls. Retiré en fin de tour.",
+        "vulnerableStatusBoost": "Augmente l'effet {status} de {percent}%.",
+        "vulnerableSealPassive": "Si {status} est actif, bloque les passifs de type « {timing} ».",
+        "statSigil": "En recevant des dégâts liés à la statistique correspondante, subit par cumul de sceau des dégâts supplémentaires égaux à 20% de cette statistique de l'adversaire. Le sceau disparaît au déclenchement.",
+        "statSigilMaxHP": "En recevant des dégâts liés aux PV max, subit par cumul de sceau des dégâts supplémentaires égaux à 2.5% des PV max de l'adversaire, ou 5% après amélioration. Le sceau disparaît au déclenchement."
       }
     },
     "it": {
@@ -1672,7 +1717,16 @@
         "swindlerOdds": "Durante i combattimenti, se il risultato del dado è {rollA} o {rollB}, aumenta il valore del risultato di 1.",
         "xBond": "(Solo giocatore) Quando il giocatore cambia dall'eroe attuale all'eroe X, aumenta il danno, la cura e il guadagno di Protezione della prossima abilità utilizzata dall'eroe X di 50%.",
         "sleightOfHands": "(Solo giocatore) Ogni volta che si verifica uno Scarto\" o \"Esaurimento\" di un'abilità come risultato di un effetto di abilità (Azioni di +PA non incluse), guadagna casualmente {stacks} cariche delle seguenti Migliorie: Miglioria dell'Azione di PV Mas., Miglioria dell'Azione di Forza, Miglioria dell'Azione di Agilità, Miglioria dell'Azione di Intelligenza e Ficha di Scommessa.",
-        "jackOfAllTrades": "(Giocatore) Aumenta i valori del danno, della cura e di Protezione grezzo (Valori senza moltiplicatore di attributo) di 15%, in base al livello del personaggio. Aumenta tale valore di 1000% se stai giocando in modalità eroica. / (Nemico) Il valore viene aumentato di 3%, in base al livello del nemico."
+        "jackOfAllTrades": "(Giocatore) Aumenta i valori del danno, della cura e di Protezione grezzo (Valori senza moltiplicatore di attributo) di 15%, in base al livello del personaggio. Aumenta tale valore di 1000% se stai giocando in modalità eroica. / (Nemico) Il valore viene aumentato di 3%, in base al livello del nemico.",
+        "secondChance": "Impedisce una volta i danni letali per accumulo e ripristina il {recoverPercent}% dei PV massimi all'attivazione. Massimo {max} accumuli.",
+        "statusBurn": "Per ogni accumulo, subisce danni pari al {percent}% dei PV massimi all'inizio del turno e più danni dagli attacchi di elemento {element}. I danni degli accumuli ricevuti durante il proprio turno sono immediati. Massimo {max}, o {upgradeMax} dopo il potenziamento. Rimosso a fine turno.",
+        "statusDizzy": "Ogni accumulo comporta una probabilità del {percent}% che un'abilità di potenziamento o indebolimento (escluse {excluded}) colpisca il bersaglio sbagliato e aumenta i danni ricevuti dagli attacchi di elemento {element}. Massimo {max}, o {upgradeMax} dopo il potenziamento. Rimosso a fine turno.",
+        "elementCore": "Ogni accumulo di elemento {element} su di sé aumenta del {damageBonus}% i danni non elementali contro avversari con {status} o elemento {counters} e riduce del {reduction}% i danni ricevuti dagli elementi {element} e {counters}. Massimo {max}, o {upgradeMax} dopo il potenziamento. Perde {loseStacks} accumuli quando subisce un attacco di elemento {counteredBy}.",
+        "elementVulnerable": "Subisce il {percent}% di danni aggiuntivi dagli attacchi di elemento {element} per accumulo. {secondary} Massimo {max} accumuli. Rimosso a fine turno.",
+        "vulnerableStatusBoost": "Aumenta l'effetto {status} del {percent}%.",
+        "vulnerableSealPassive": "Se {status} è attivo, blocca le passive di tipo {timing}.",
+        "statSigil": "Quando subisce danni della statistica corrispondente, riceve per accumulo di sigillo danni aggiuntivi pari al 20% della statistica corrispondente dell'avversario. Il sigillo viene rimosso all'attivazione.",
+        "statSigilMaxHP": "Quando subisce danni basati sui PV massimi, riceve per accumulo di sigillo danni aggiuntivi pari al 2.5% dei PV massimi dell'avversario, o 5% dopo il potenziamento. Il sigillo viene rimosso all'attivazione."
       }
     },
     "pt": {
@@ -1906,7 +1960,16 @@
         "swindlerOdds": "Durante os combates, caso o resultado do dado seja {rollA} ou {rollB}, aumente o valor do resultado em 1.",
         "xBond": "(Apenas Jogador) Quando o jogador trocar do herói atual para o heroi X, aumente o dano, cura e ganho de Proteção da próxima habilidade utilizada pelo herói X em 50%.",
         "sleightOfHands": "(Apenas Jogador) Sempre que ocorrer um \"Descarte\" ou \"Exaustão\" de uma habilidade como decorrência de um efeito de habilidade (Ações de +PA não inclusas), ganhe, aleatoriamente, {stacks} cargas dos seguintes buffs: Buff de Ação de PV Máx, Buff de Ação de Força, Buff de Ação de Agilidade, Buff de Ação de Inteligência e Ficha de Aposta .",
-        "jackOfAllTrades": "(Jogador) Aumenta os valores de dano, cura e Proteção bruto (Valores sem multiplicador de atributo) em 15%, com base no nível do herói. Aumenta esse valor em 1000% se estiver jogando no modo heroico. / (Inimigo) O valor é aumentado em 3%, com base no nível do inimigo."
+        "jackOfAllTrades": "(Jogador) Aumenta os valores de dano, cura e Proteção bruto (Valores sem multiplicador de atributo) em 15%, com base no nível do herói. Aumenta esse valor em 1000% se estiver jogando no modo heroico. / (Inimigo) O valor é aumentado em 3%, com base no nível do inimigo.",
+        "secondChance": "Impede dano fatal uma vez por acúmulo e recupera {recoverPercent}% dos PV máximos ao ativar. Máximo de {max} acúmulos.",
+        "statusBurn": "Por acúmulo, sofre dano de {percent}% dos PV máximos no início do turno e recebe mais dano de ataques do elemento {element}. O dano dos acúmulos recebidos no próprio turno é imediato. Máximo de {max}, ou {upgradeMax} após melhoria. Removido no fim do turno.",
+        "statusDizzy": "Cada acúmulo dá {percent}% de chance de uma habilidade de bônus ou penalidade (exceto {excluded}) atingir o alvo errado e aumenta o dano recebido de ataques do elemento {element}. Máximo de {max}, ou {upgradeMax} após melhoria. Removido no fim do turno.",
+        "elementCore": "Cada acúmulo do elemento {element} em si aumenta em {damageBonus}% o dano não elemental contra oponentes com {status} ou elemento {counters}, e reduz em {reduction}% o dano recebido dos elementos {element} e {counters}. Máximo de {max}, ou {upgradeMax} após melhoria. Perde {loseStacks} acúmulos ao receber um ataque do elemento {counteredBy}.",
+        "elementVulnerable": "Recebe {percent}% mais dano de ataques do elemento {element} por acúmulo. {secondary} Máximo de {max} acúmulos. Removido no fim do turno.",
+        "vulnerableStatusBoost": "Aumenta o efeito {status} em {percent}%.",
+        "vulnerableSealPassive": "Se {status} estiver ativo, bloqueia as passivas de {timing}.",
+        "statSigil": "Ao receber dano do atributo correspondente, sofre por acúmulo de selo dano adicional de 20% do atributo correspondente do oponente. O selo é removido ao ativar.",
+        "statSigilMaxHP": "Ao receber dano baseado nos PV máximos, sofre por acúmulo de selo dano adicional de 2.5% dos PV máximos do oponente, ou 5% após melhoria. O selo é removido ao ativar."
       }
     },
     "ko": {
@@ -2141,7 +2204,16 @@
         "swindlerOdds": "전투 중 주사위를 굴려 {rollA} 또는 {rollB}이 나오면 나온 눈은 1이 올라간다.",
         "xBond": "플레이어가 현재 영웅을 X으로 교체하면, X의 다음 영웅 능력의 공격, 치유 및 갑옷 획득량이50%만큼 증가합니다.",
         "sleightOfHands": "(플레이어만 해당) 스킬의 효과로 스킬을 제외하거나 버릴 때(+AP 행동 제외), 다음 버프 중 하나를 무작위로 선택하여 {stacks}스택을 얻는다: 최대HP마이크로 이득, 힘마이크로 이득, 민첩성마이크로 이득, 지능마이크로 이득, 도박 토큰.",
-        "jackOfAllTrades": "(플레이어) 영웅의 레벨에 따라 [기본] 대미지, 회복량과 갑옷량(속성 배율 없음)이 15% 증가한다. 영웅 모드에서는 대신 1000% 증가한다. (적) 레벨에 따라 3% 증가한다."
+        "jackOfAllTrades": "(플레이어) 영웅의 레벨에 따라 [기본] 대미지, 회복량과 갑옷량(속성 배율 없음)이 15% 증가한다. 영웅 모드에서는 대신 1000% 증가한다. (적) 레벨에 따라 3% 증가한다.",
+        "secondChance": "중첩당 치명적인 피해를 한 번 막고 발동 시 최대 HP의 {recoverPercent}%를 회복합니다. 최대 {max}중첩.",
+        "statusBurn": "중첩당 턴 시작 시 최대 HP의 {percent}%만큼 피해를 받고 {element} 속성 공격으로 받는 피해가 증가합니다. 자신의 턴에 얻은 중첩의 피해는 즉시 발생합니다. 최대 {max}중첩, 강화 시 {upgradeMax}중첩. 턴 종료 시 제거됩니다.",
+        "statusDizzy": "중첩당 {percent}% 확률로 버프 또는 디버프 스킬({excluded} 제외)이 잘못된 대상에게 적용되며 {element} 속성 공격으로 받는 피해가 증가합니다. 최대 {max}중첩, 강화 시 {upgradeMax}중첩. 턴 종료 시 제거됩니다.",
+        "elementCore": "자신의 {element} 원소 중첩당 {status} 또는 {counters} 원소를 가진 적에게 주는 비원소 피해가 {damageBonus}% 증가하고, {element} 및 {counters} 속성 피해가 {reduction}% 감소합니다. 최대 {max}중첩, 강화 시 {upgradeMax}중첩. {counteredBy} 속성 공격을 받으면 {loseStacks}중첩을 잃습니다.",
+        "elementVulnerable": "중첩당 {element} 속성 공격으로 받는 피해가 {percent}% 증가합니다. {secondary} 최대 {max}중첩. 턴 종료 시 제거됩니다.",
+        "vulnerableStatusBoost": "{status} 효과가 {percent}% 증가합니다.",
+        "vulnerableSealPassive": "{status}가 활성화되어 있으면 {timing} 패시브를 봉인합니다.",
+        "statSigil": "해당 능력치 피해를 받으면 인장 중첩당 상대의 해당 능력치의 20%만큼 추가 피해를 받습니다. 발동 시 인장이 제거됩니다.",
+        "statSigilMaxHP": "최대 HP 기반 피해를 받으면 인장 중첩당 상대 최대 HP의 2.5%(강화 시 5%)만큼 추가 피해를 받습니다. 발동 시 인장이 제거됩니다."
       }
     },
     "es": {
@@ -2375,7 +2447,16 @@
         "swindlerOdds": "Durante la batalla, los resultados de Dados se incrementan en 1 si obtienes un {rollA} o {rollB}",
         "xBond": "(Solo jugador) Cuando el usuario cambia al heroe actual con X, aumenta la curación, daño, y Escudo ganado de la siguiente habilidad en un 50%.",
         "sleightOfHands": "(Solo jugador) Cuando agotas habilidades o las descartas por efectos de habilidades (sin contar la accion de PA+1) Ganas {stacks} de las siguientes mejoras: Mejorar Acción V.Máx, Mejorar Acción Fuerza, Mejorar Acción Agilidad, Mejorar Acción Inteligencia, o Ficha de Apuestas .",
-        "jackOfAllTrades": "Con cada subida de nivel del héroe, aumenta el daño, curación y Escudo de habilidades \"Normales\"(sin multiplicadores de Estadísticas) en un 15%. Aumenta en 1000% en el Modo Heroico. Para oponentes, este aumento es del 3% dependiendo de su nivel."
+        "jackOfAllTrades": "Con cada subida de nivel del héroe, aumenta el daño, curación y Escudo de habilidades \"Normales\"(sin multiplicadores de Estadísticas) en un 15%. Aumenta en 1000% en el Modo Heroico. Para oponentes, este aumento es del 3% dependiendo de su nivel.",
+        "secondChance": "Evita una vez el daño letal por acumulación y recupera el {recoverPercent}% de la vida máxima al activarse. Máximo {max} acumulaciones.",
+        "statusBurn": "Por acumulación, recibe al inicio del turno daño equivalente al {percent}% de la vida máxima y más daño de ataques de elemento {element}. El daño de las acumulaciones recibidas durante el turno propio se aplica inmediatamente. Máximo {max}, o {upgradeMax} tras mejorar. Se elimina al final del turno.",
+        "statusDizzy": "Cada acumulación da un {percent}% de probabilidad de que una habilidad de mejora o perjuicio (excepto {excluded}) afecte al objetivo equivocado y aumenta el daño recibido de ataques de elemento {element}. Máximo {max}, o {upgradeMax} tras mejorar. Se elimina al final del turno.",
+        "elementCore": "Cada acumulación propia del elemento {element} aumenta un {damageBonus}% el daño no elemental contra oponentes con {status} o elemento {counters} y reduce un {reduction}% el daño recibido de los elementos {element} y {counters}. Máximo {max}, o {upgradeMax} tras mejorar. Pierde {loseStacks} acumulaciones al recibir un ataque de elemento {counteredBy}.",
+        "elementVulnerable": "Recibe un {percent}% más de daño de ataques de elemento {element} por acumulación. {secondary} Máximo {max} acumulaciones. Se elimina al final del turno.",
+        "vulnerableStatusBoost": "Aumenta el efecto de {status} un {percent}%.",
+        "vulnerableSealPassive": "Si {status} está activo, sella las pasivas de {timing}.",
+        "statSigil": "Al recibir daño del atributo correspondiente, sufre por acumulación de sello daño adicional equivalente al 20% del atributo correspondiente del oponente. El sello se elimina al activarse.",
+        "statSigilMaxHP": "Al recibir daño basado en vida máxima, sufre por acumulación de sello daño adicional equivalente al 2.5% de la vida máxima del oponente, o 5% tras mejorar. El sello se elimina al activarse."
       }
     },
     "de": {
@@ -2607,7 +2688,16 @@
         "swindlerOdds": "Während der Kämpfe, Würfelergebnis wird um 1 erhöht, wenn du eine {rollA} oder {rollB} würfelst.",
         "xBond": "(Nur für den Spieler) Wenn der Spieler vom aktuellen Held zu X wechselt, verstärke X's nächste Angriff, Heilung und Schild -Erhalt um 50%.",
         "sleightOfHands": "(Nur für den Spieler) Jedes mal, wenn eine Karte durch eine Fägigkeit abgelegt oder aufgebraucht wird (exkludiert +1AP Aktionen) erhalte einen zufälligen {stacks} Stack der folgenden Buffs: Max HP Aktionsbuff, Stärke Aktionsbuff, Agilität Aktionsbuff, Intelligenz Aktionsbuff, Zockerchip .",
-        "jackOfAllTrades": "(Spieler) Mit jedem Level des Helden wird [Roh] Schaden, Heilung und Schild -Erhalt (ohne Stat-Multiplizierung) um 15% erhöht. Zusätzlich mehr um 1000% im Helden-Modus. / (Gegner) Erhöht deren Werte um 3%, abhängig von deren Level."
+        "jackOfAllTrades": "(Spieler) Mit jedem Level des Helden wird [Roh] Schaden, Heilung und Schild -Erhalt (ohne Stat-Multiplizierung) um 15% erhöht. Zusätzlich mehr um 1000% im Helden-Modus. / (Gegner) Erhöht deren Werte um 3%, abhängig von deren Level.",
+        "secondChance": "Verhindert pro Stapel einmal tödlichen Schaden und stellt bei Auslösung {recoverPercent}% der maximalen HP wieder her. Maximal {max} Stapel.",
+        "statusBurn": "Pro Stapel zu Zugbeginn Schaden in Höhe von {percent}% der maximalen HP und erhöhter Schaden durch Angriffe des Elements {element}. Schaden durch im eigenen Zug erhaltene Stapel tritt sofort ein. Maximal {max}, verbessert {upgradeMax} Stapel. Wird am Zugende entfernt.",
+        "statusDizzy": "Pro Stapel besteht eine Chance von {percent}%, dass eine Verstärkungs- oder Schwächungsfähigkeit (außer {excluded}) das falsche Ziel trifft; außerdem steigt der Schaden durch Angriffe des Elements {element}. Maximal {max}, verbessert {upgradeMax} Stapel. Wird am Zugende entfernt.",
+        "elementCore": "Jeder eigene Stapel des Elements {element} erhöht den nicht-elementaren Schaden gegen Gegner mit {status} oder dem Element {counters} um {damageBonus}% und reduziert den erlittenen Schaden der Elemente {element} und {counters} um {reduction}%. Maximal {max}, verbessert {upgradeMax} Stapel. Bei einem Angriff des Elements {counteredBy} gehen {loseStacks} Stapel verloren.",
+        "elementVulnerable": "Pro Stapel {percent}% mehr Schaden durch Angriffe des Elements {element}. {secondary} Maximal {max} Stapel. Wird am Zugende entfernt.",
+        "vulnerableStatusBoost": "Erhöht den Effekt {status} um {percent}%.",
+        "vulnerableSealPassive": "Wenn {status} aktiv ist, werden passive Fähigkeiten des Typs {timing} versiegelt.",
+        "statSigil": "Bei Schaden des entsprechenden Attributs erleidet man pro Siegelstapel zusätzlichen Schaden in Höhe von 20% des entsprechenden gegnerischen Attributs. Das Siegel wird bei Auslösung entfernt.",
+        "statSigilMaxHP": "Bei Schaden basierend auf maximalen HP erleidet man pro Siegelstapel zusätzlichen Schaden in Höhe von 2.5% der maximalen HP des Gegners, verbessert 5%. Das Siegel wird bei Auslösung entfernt."
       }
     },
     "vi": {
@@ -2842,7 +2932,16 @@
         "swindlerOdds": "Trong các trận chiến, kết quả xúc xắc tăng lên 1 nếu bạn tung {rollA} hoặc {rollB} .",
         "xBond": "(Dành Cho Người Chơi) Khi người chơi đổi nhân vật hiện tại thành X, tăng X sát thương, hồi phục và Giáp nhận được lên 50% cho lần sử dụng kỹ năng nhân vật tiếp theo.",
         "sleightOfHands": "(Dành Cho Người Chơi) Bất cứ khi nào bạn kiệt quệ hoặc loại bỏ kỹ năng thông qua hiệu ứng kỹ năng (Không bao gồm hành động +1AP), ngẫu nhiên nhận được {stacks} tầng của các buff sau: Buff Hành Động Max HP, Buff Hành Động Sức Mạnh, Buff Hành Động Nhanh Nhẹn, Buff Hành Động Trí Tuệ, Chip Cược .",
-        "jackOfAllTrades": "(Dành Cho Người Chơi) Tăng giá trị sát thương, hồi phục và Giáp [Chuẩn] (không có phần trăm chỉ số) lên 15% dựa trên level nhân vật. Tăng thêm 1000% nếu đang trong Heroes Mode / (Đối Thủ) Giá trị tăng lên 3% thay vào đó dựa trên level của chúng."
+        "jackOfAllTrades": "(Dành Cho Người Chơi) Tăng giá trị sát thương, hồi phục và Giáp [Chuẩn] (không có phần trăm chỉ số) lên 15% dựa trên level nhân vật. Tăng thêm 1000% nếu đang trong Heroes Mode / (Đối Thủ) Giá trị tăng lên 3% thay vào đó dựa trên level của chúng.",
+        "secondChance": "Mỗi tầng ngăn sát thương chí tử một lần và hồi {recoverPercent}% HP tối đa khi kích hoạt. Tối đa {max} tầng.",
+        "statusBurn": "Mỗi tầng gây sát thương bằng {percent}% HP tối đa vào đầu lượt và tăng sát thương nhận từ đòn đánh hệ {element}. Sát thương từ các tầng nhận trong lượt của bản thân xảy ra ngay lập tức. Tối đa {max} tầng, nâng cấp {upgradeMax} tầng. Xóa vào cuối lượt.",
+        "statusDizzy": "Mỗi tầng có {percent}% khả năng khiến kỹ năng tăng ích hoặc giảm ích (trừ {excluded}) áp dụng sai mục tiêu và tăng sát thương nhận từ đòn đánh hệ {element}. Tối đa {max} tầng, nâng cấp {upgradeMax} tầng. Xóa vào cuối lượt.",
+        "elementCore": "Mỗi tầng nguyên tố {element} trên bản thân tăng {damageBonus}% sát thương phi nguyên tố lên đối thủ có {status} hoặc nguyên tố {counters}, đồng thời giảm {reduction}% sát thương nhận từ hệ {element} và {counters}. Tối đa {max} tầng, nâng cấp {upgradeMax} tầng. Mất {loseStacks} tầng khi trúng đòn hệ {counteredBy}.",
+        "elementVulnerable": "Mỗi tầng tăng {percent}% sát thương nhận từ đòn đánh hệ {element}. {secondary} Tối đa {max} tầng. Xóa vào cuối lượt.",
+        "vulnerableStatusBoost": "Tăng hiệu ứng {status} thêm {percent}%.",
+        "vulnerableSealPassive": "Khi có {status}, phong ấn nội tại kích hoạt vào {timing}.",
+        "statSigil": "Khi nhận sát thương theo thuộc tính tương ứng, mỗi tầng ấn gây thêm sát thương bằng 20% thuộc tính tương ứng của đối thủ. Xóa ấn khi kích hoạt.",
+        "statSigilMaxHP": "Khi nhận sát thương dựa trên HP tối đa, mỗi tầng ấn gây thêm sát thương bằng 2.5% HP tối đa của đối thủ, hoặc 5% khi nâng cấp. Xóa ấn khi kích hoạt."
       }
     },
     "id": {
@@ -3077,7 +3176,16 @@
         "swindlerOdds": "Selama battle, hasil dadu meningkat sebesar 1 jika pemain me-roll satu {rollA} atau {rollB} .",
         "xBond": "(Hanya Pemain) Ketika pemain menukar dari hero sekarang dengan hero X, tingkatkan ability hero selanjutnya X dari attack, heal dan Protect sebesar 50%",
         "sleightOfHands": "(Hanya Pemain) Ketika pemain menggunakan atau membuang ability melalui efek skill (Kecuali +1AP action), mendapat {stacks} random stack dari buff berikut: Max HP Action Buff, Strength Action Buff, Agility Action Buff, Intelligence Action Buff, Gamble Token .",
-        "jackOfAllTrades": "(Pemain) Meningkatkan jumlah [Base] kerusakan, penyembuhan, dan Protect (tanpa pengganda stat) sebesar 15% berdasarkan level pahlawan. Mendapatkan tambahan 1000% jika bermain dalam mode pahlawan. / (Musuh) Nilai meningkat sebesar 3% berdasarkan level mereka."
+        "jackOfAllTrades": "(Pemain) Meningkatkan jumlah [Base] kerusakan, penyembuhan, dan Protect (tanpa pengganda stat) sebesar 15% berdasarkan level pahlawan. Mendapatkan tambahan 1000% jika bermain dalam mode pahlawan. / (Musuh) Nilai meningkat sebesar 3% berdasarkan level mereka.",
+        "secondChance": "Mencegah damage mematikan sekali per tumpukan dan memulihkan {recoverPercent}% Max HP saat terpicu. Maksimum {max} tumpukan.",
+        "statusBurn": "Setiap tumpukan menyebabkan damage sebesar {percent}% Max HP pada awal giliran dan meningkatkan damage yang diterima dari serangan elemen {element}. Damage dari tumpukan yang diperoleh pada giliran sendiri langsung berlaku. Maksimum {max}, atau {upgradeMax} setelah peningkatan. Dihapus pada akhir giliran.",
+        "statusDizzy": "Setiap tumpukan memberi peluang {percent}% bahwa abiliti buff atau debuff (kecuali {excluded}) mengenai target yang salah, serta meningkatkan damage yang diterima dari serangan elemen {element}. Maksimum {max}, atau {upgradeMax} setelah peningkatan. Dihapus pada akhir giliran.",
+        "elementCore": "Setiap tumpukan elemen {element} pada diri sendiri meningkatkan damage non-elemen terhadap lawan dengan {status} atau elemen {counters} sebesar {damageBonus}% dan mengurangi damage elemen {element} serta {counters} yang diterima sebesar {reduction}%. Maksimum {max}, atau {upgradeMax} setelah peningkatan. Kehilangan {loseStacks} tumpukan saat terkena serangan elemen {counteredBy}.",
+        "elementVulnerable": "Menerima {percent}% lebih banyak damage dari serangan elemen {element} per tumpukan. {secondary} Maksimum {max} tumpukan. Dihapus pada akhir giliran.",
+        "vulnerableStatusBoost": "Meningkatkan efek {status} sebesar {percent}%.",
+        "vulnerableSealPassive": "Jika {status} aktif, segel pasif dengan waktu pemicu {timing}.",
+        "statSigil": "Saat menerima damage atribut yang sesuai, setiap tumpukan sigil menyebabkan damage tambahan sebesar 20% atribut lawan yang sesuai. Sigil dihapus saat terpicu.",
+        "statSigilMaxHP": "Saat menerima damage berdasarkan Max HP, setiap tumpukan sigil menyebabkan damage tambahan sebesar 2.5% Max HP lawan, atau 5% setelah peningkatan. Sigil dihapus saat terpicu."
       }
     },
     "ar": {
@@ -3310,7 +3418,16 @@
         "swindlerOdds": "خلال المعارك، زادت نتيجة النرد بمقدار 1 إذا قمت بلف {rollA} أو {rollB} .",
         "xBond": "(اللاعب فقط) عندما يتبادل اللاعب البطل الحالي بـ X ، عزز هجوم مهارة البطل التالية X ، وشفي، و الدرع اكسب بـ 50% .",
         "sleightOfHands": "(اللاعب فقط) عندما تستنفد المهارات أو تتخلص من المهارات من خلال تأثيرات المهارة (غير متضمنة +1نقاط تصرف تصرف)، تكسب العشوائية {stacks} من مكدسات بوف التالية: بوف التصرف نقاط الصحة ، بوف التصرف القوة ، بوف التصرف السرعة ، بوف التصرف الذكاء ، عملة المقامرة .",
-        "jackOfAllTrades": "(اللاعب) زيادة الضرر [الخام]، الشفاء و الدرع قيم (بدون مضاعفات الإحصائيات) بمقدار 15% بناءً على مستوى البطل. زيادة إضافة 1000% إذا كان اللعب في وضع الأبطال. / (العدو) زادت القيمة بمقدار 3% بدلاً من ذلك بناءً على مستوياتها."
+        "jackOfAllTrades": "(اللاعب) زيادة الضرر [الخام]، الشفاء و الدرع قيم (بدون مضاعفات الإحصائيات) بمقدار 15% بناءً على مستوى البطل. زيادة إضافة 1000% إذا كان اللعب في وضع الأبطال. / (العدو) زادت القيمة بمقدار 3% بدلاً من ذلك بناءً على مستوياتها.",
+        "secondChance": "يمنع الضرر القاتل مرة لكل تراكم ويستعيد {recoverPercent}% من الحد الأقصى للصحة عند التفعيل. الحد الأقصى {max} تراكمات.",
+        "statusBurn": "يتلقى عند بداية الدور ضررًا يعادل {percent}% من الحد الأقصى للصحة لكل تراكم، ويزداد الضرر المتلقى من هجمات عنصر {element}. ضرر التراكمات المكتسبة أثناء دوره يقع فورًا. الحد الأقصى {max} تراكمات، أو {upgradeMax} بعد الترقية. يزال في نهاية الدور.",
+        "statusDizzy": "لكل تراكم احتمال {percent}% بأن تصيب مهارة تعزيز أو إضعاف هدفًا خاطئًا (باستثناء {excluded})، ويزداد الضرر المتلقى من هجمات عنصر {element}. الحد الأقصى {max}، أو {upgradeMax} بعد الترقية. يزال في نهاية الدور.",
+        "elementCore": "كل تراكم من عنصر {element} لدى المستخدم يزيد الضرر غير العنصري ضد خصوم لديهم {status} أو عنصر {counters} بنسبة {damageBonus}% ويقلل الضرر المتلقى من عنصري {element} و{counters} بنسبة {reduction}%. الحد الأقصى {max}، أو {upgradeMax} بعد الترقية. يفقد {loseStacks} تراكمات عند تلقي هجوم من عنصر {counteredBy}.",
+        "elementVulnerable": "يزداد الضرر المتلقى من هجمات عنصر {element} بنسبة {percent}% لكل تراكم. {secondary} الحد الأقصى {max} تراكمات. يزال في نهاية الدور.",
+        "vulnerableStatusBoost": "يزيد تأثير {status} بنسبة {percent}%.",
+        "vulnerableSealPassive": "إذا كان {status} نشطًا، تُعطّل المهارات السلبية التي تعمل في {timing}.",
+        "statSigil": "عند تلقي ضرر من الخاصية المطابقة، يتلقى ضررًا إضافيًا يعادل 20% من خاصية الخصم المطابقة لكل تراكم ختم. يزال الختم عند التفعيل.",
+        "statSigilMaxHP": "عند تلقي ضرر يعتمد على الحد الأقصى للصحة، يتلقى ضررًا إضافيًا يعادل 2.5% من الحد الأقصى لصحة الخصم لكل تراكم ختم، أو 5% بعد الترقية. يزال الختم عند التفعيل."
       }
     },
     "tr": {
@@ -3545,7 +3662,16 @@
         "swindlerOdds": "Savaştayken eğer {rollA} veya {rollB} atarsan zar sonucun 1 artar.",
         "xBond": "(Sadece Oyuncu İçin) Oyuncu, mevcut kahramanından X kahramanına geçtiğinde X kahramanın sonraki yetenek hasarı, iyileştirmesi ve Zırh kazancı 50% artar.",
         "sleightOfHands": "(Sadece Oyuncu İçin) Yeteneklerin bittiğinde veya beceri etkisiyle ıskartaya çıkardığında (+1AP aksiyonu hariç), şu güçlendirmeden rastgele {stacks} yığın kazan: Maks CP Aksiyon Güçlendirmesi, Kuvvet Aksiyon Güçlendirmesi, Çeviklik Aksiyon Güçlendirmesi, Zeka Aksiyon Güçlendirmesi, Kumar Jetonu .",
-        "jackOfAllTrades": "(Oyuncu için) kahraman seviyesine bağlı olarak [Temel] hasar, iyileştirme ve Zırh değerleri (özellik çarpanları olmadan) 15% kadar yükselir. Eğer kahramanlar modundaysa fazladan 1000% yükselir. (Düşman için) Değer, seviyelerine bağlı olmak yerine 3% kadar artar."
+        "jackOfAllTrades": "(Oyuncu için) kahraman seviyesine bağlı olarak [Temel] hasar, iyileştirme ve Zırh değerleri (özellik çarpanları olmadan) 15% kadar yükselir. Eğer kahramanlar modundaysa fazladan 1000% yükselir. (Düşman için) Değer, seviyelerine bağlı olmak yerine 3% kadar artar.",
+        "secondChance": "Yığın başına bir kez ölümcül hasarı önler ve tetiklendiğinde Maks CP'nin %{recoverPercent} kadarını yeniler. En fazla {max} yığın.",
+        "statusBurn": "Her yığın için tur başında Maks CP'nin %{percent} kadarı hasar alınır ve {element} elementi saldırılarından alınan hasar artar. Kendi turunda kazanılan yığınların hasarı hemen uygulanır. En fazla {max}, yükseltildiğinde {upgradeMax} yığın. Tur sonunda kaldırılır.",
+        "statusDizzy": "Her yığın için güçlendirme veya zayıflatma yeteneğinin ({excluded} hariç) yanlış hedefe uygulanma olasılığı %{percent} olur ve {element} elementi saldırılarından alınan hasar artar. En fazla {max}, yükseltildiğinde {upgradeMax} yığın. Tur sonunda kaldırılır.",
+        "elementCore": "Kendindeki her {element} elementi yığını, {status} veya {counters} elementi olan rakiplere verilen element dışı hasarı %{damageBonus} artırır ve {element} ile {counters} elementi hasarını %{reduction} azaltır. En fazla {max}, yükseltildiğinde {upgradeMax} yığın. {counteredBy} elementi saldırısı alındığında {loseStacks} yığın kaybedilir.",
+        "elementVulnerable": "Her yığın için {element} elementi saldırılarından alınan hasar %{percent} artar. {secondary} En fazla {max} yığın. Tur sonunda kaldırılır.",
+        "vulnerableStatusBoost": "{status} etkisini %{percent} artırır.",
+        "vulnerableSealPassive": "{status} etkinken {timing} pasiflerini mühürler.",
+        "statSigil": "İlgili özelliğe dayalı hasar alındığında her mühür yığını için rakibin ilgili özelliğinin %20'si kadar ek hasar alınır. Tetiklendiğinde mühür kaldırılır.",
+        "statSigilMaxHP": "Maks CP'ye dayalı hasar alındığında her mühür yığını için rakibin Maks CP'sinin %2.5'i, yükseltildiğinde %5'i kadar ek hasar alınır. Tetiklendiğinde mühür kaldırılır."
       }
     }
   }
