@@ -224,14 +224,29 @@
         "status.injury": "受伤",
         "status.venom": "剧毒",
         "status.restrain": "拘束",
-        "status.insane": "疯癫"
+        "status.insane": "疯癫",
+        "status.burn": "燃烧",
+        "status.chill": "寒意",
+        "status.paralysis": "麻痹",
+        "status.seed": "种子",
+        "status.dizzy": "眩晕",
+        "status.blind": "盲目",
+        "status.depress": "抑郁"
       },
       "templates": {
         "drainStatusDamage": "当对手受到 {status} 伤害时，自己恢复对手所受伤害量的一半。",
         "counterDebuffOnDamage": "当承受敌方攻击时, 对敌方施加{multiplier}个{status}。",
         "reflectStatus": "当敌方对自身施加{status}时, 敌方也会被施加相同数量的{status}。",
         "inflictStartOfTurn": "在回合开始时对敌方施加 {multiplier} 层{status}。",
-        "gainTurnBuffStart": "在回合开始时获得 {multiplier} 层{status}。"
+        "gainTurnBuffStart": "在回合开始时获得 {multiplier} 层{status}。",
+        "inflictOpponent": "对敌方施加 {multiplier} {status} 效果。",
+        "removeSelf": "移除自身 {status} 效果。",
+        "gainSelf": "对自己施加 {multiplier} {status} 效果。",
+        "gainCombatStart": "战斗开始时获得 {multiplier} {status} 效果。",
+        "applyActionBuffSelf": "对自己施加 {multiplier} {status} 效果。",
+        "gainStartOfTurn": "每回合开始时获得 {multiplier} {status}。",
+        "immuneStatus": "对{status}效果免疫。",
+        "inflictEndOfTurn": "回合结束时对敌方附加{multiplier}个{status}。"
       }
     },
     "zh-TW": {
@@ -247,14 +262,401 @@
         "status.injury": "受傷",
         "status.venom": "劇毒",
         "status.restrain": "拘束",
-        "status.insane": "瘋癲"
+        "status.insane": "瘋癲",
+        "status.burn": "燃燒",
+        "status.chill": "寒意",
+        "status.paralysis": "麻痺",
+        "status.seed": "種子",
+        "status.dizzy": "眩暈",
+        "status.blind": "盲目",
+        "status.depress": "抑鬱"
       },
       "templates": {
         "drainStatusDamage": "當對手受到 {status} 傷害時，自己恢復對手所受傷害量的一半。",
         "counterDebuffOnDamage": "當承受敵方攻擊時, 對敵方施加{multiplier}個{status}。",
         "reflectStatus": "當敵方對自身施加{status}時, 敵方也會被施加相同數量的{status}。",
         "inflictStartOfTurn": "在回合開始時對敵方施加 {multiplier} 層{status}。",
-        "gainTurnBuffStart": "在回合開始時獲得 {multiplier} 層{status}。"
+        "gainTurnBuffStart": "在回合開始時獲得 {multiplier} 層{status}。",
+        "inflictOpponent": "對敵方施加 {multiplier} {status} 效果。",
+        "removeSelf": "移除自身 {status} 效果。",
+        "gainSelf": "對自己施加 {multiplier} {status} 效果。",
+        "gainCombatStart": "戰鬥開始時獲得 {multiplier} {status} 效果。",
+        "applyActionBuffSelf": "對自己施加 {multiplier} {status} 效果。",
+        "gainStartOfTurn": "每回合開始時獲得 {multiplier} {status}。",
+        "immuneStatus": "對{status}效果免疫。",
+        "inflictEndOfTurn": "回合結束時對敵方附加{multiplier}個{status}。"
+      }
+    },
+    "ja": {
+      "terms": {
+        "status.burn": "火傷",
+        "status.chill": "凍結",
+        "status.paralysis": "麻痺",
+        "status.seed": "種子",
+        "status.dizzy": "眩暈",
+        "status.blind": "盲目",
+        "status.depress": "抑鬱",
+        "status.bleed": "出血",
+        "status.injury": "負傷",
+        "status.venom": "毒",
+        "status.restrain": "拘束",
+        "status.insane": "狂気"
+      },
+      "templates": {
+        "inflictOpponent": "敵に{multiplier} {status}を付与する。",
+        "removeSelf": "自身の{status}をリムーブする。",
+        "gainSelf": "自身に{multiplier} {status}を付与する。",
+        "gainCombatStart": "戦闘開始時、自身に{multiplier} {status}を付与する。",
+        "reflectStatus": "{status}元素を付与されると、相手に同じ数の{status}元素を付与する。",
+        "applyActionBuffSelf": "自身に{multiplier} {status}を付与する。",
+        "drainStatusDamage": "敵が{status}ダメージを受ける時、そのダメージの半分だけ自分の体力が回復する。",
+        "counterDebuffOnDamage": "敵からダメージを受けると、その敵に{status}を{multiplier}スタック付与する。",
+        "inflictStartOfTurn": "毎ターン開始時に敵に{multiplier} {status}を付与する。",
+        "gainTurnBuffStart": "毎ターン開始時に{multiplier} {status}を得る。",
+        "gainStartOfTurn": "毎ターン開始時に{multiplier} {status}を得る。",
+        "immuneStatus": "{status}に免疫",
+        "inflictEndOfTurn": "ターン終了時敵に{status}を{multiplier}つ付与"
+      }
+    },
+    "ru": {
+      "terms": {
+        "status.burn": "Горение",
+        "status.chill": "Озноб",
+        "status.paralysis": "Паралич",
+        "status.seed": "Семя",
+        "status.dizzy": "Оглушение",
+        "status.blind": "Слепота",
+        "status.depress": "Депрессия",
+        "status.bleed": "Кровотечение",
+        "status.injury": "Рана",
+        "status.venom": "Яд",
+        "status.restrain": "Оковы",
+        "status.insane": "Безумие"
+      },
+      "templates": {
+        "inflictOpponent": "Накладывает {multiplier} {status} на противника.",
+        "removeSelf": "Снимает {status} .",
+        "gainSelf": "Даёт {multiplier} {status} .",
+        "gainCombatStart": "Бой начинается с {multiplier} {status} .",
+        "reflectStatus": "При получении {status} от действий противника, накладывает столько же {status} на противника.",
+        "applyActionBuffSelf": "Даёт {multiplier} {status} .",
+        "drainStatusDamage": "Когда противник получает урон от {status}, восстанавливает здоровье в размере половины полученного противником урона.",
+        "counterDebuffOnDamage": "При получении урона от противника, накладывает на него {multiplier} {status} .",
+        "inflictStartOfTurn": "Накладывает {multiplier} {status} на противника в начале каждого хода.",
+        "gainTurnBuffStart": "Получает {multiplier} {status} в начале каждого хода.",
+        "gainStartOfTurn": "Получает {multiplier} {status} в начале каждого хода.",
+        "immuneStatus": "Иммунитет к {status} .",
+        "inflictEndOfTurn": "Накладывает {multiplier} {status} на противника в конце каждого хода."
+      }
+    },
+    "fr": {
+      "terms": {
+        "status.burn": "Brulure",
+        "status.chill": "Gel",
+        "status.paralysis": "Paralysie",
+        "status.seed": "Graîne",
+        "status.dizzy": "Etourdissement",
+        "status.blind": "Aveuglement",
+        "status.depress": "Dépression",
+        "status.bleed": "Saignement",
+        "status.injury": "Blessure",
+        "status.venom": "Poison",
+        "status.restrain": "Chaîne",
+        "status.insane": "Folie"
+      },
+      "templates": {
+        "inflictOpponent": "Inflige {multiplier} {status} à l'adversaire.",
+        "removeSelf": "Retire {status} sur soi.",
+        "gainSelf": "Applique {multiplier} {status} sur soi.",
+        "gainCombatStart": "Commence le combat avec {multiplier} {status}",
+        "reflectStatus": "Quand {status} est infligé par l'adversaire, applique les mêmes stack de {status} à l'adversaire.",
+        "applyActionBuffSelf": "Applique {multiplier} {status} sur soi.",
+        "drainStatusDamage": "Lorsque l'adversaire subit  des dégats de {status}, soignez vous pour la moitié des dégats subit par l'adversaire.",
+        "counterDebuffOnDamage": "Lorsque vous subissez des dégats de l'adversaire, appliquez {multiplier} {status} à l'adversaire.",
+        "inflictStartOfTurn": "Inflige {multiplier} {status} à l'adversaire au début de chaque tour.",
+        "gainTurnBuffStart": "Gagne {multiplier} {status} au début de chaque tour.",
+        "gainStartOfTurn": "Gagne {multiplier} {status} au début de chaque tour.",
+        "immuneStatus": "Immunité à {status} .",
+        "inflictEndOfTurn": "Inflige {multiplier} {status} à l'adversaire à la fin de chaque tour."
+      }
+    },
+    "it": {
+      "terms": {
+        "status.burn": "Scottatura",
+        "status.chill": "Brivido",
+        "status.paralysis": "Paralisi",
+        "status.seed": "Radici",
+        "status.dizzy": "Stordimento",
+        "status.blind": "Cecità",
+        "status.depress": "Depressione",
+        "status.bleed": "Sanguinamento",
+        "status.injury": "Ferita",
+        "status.venom": "Veleno",
+        "status.restrain": "Restrizione",
+        "status.insane": "Insania"
+      },
+      "templates": {
+        "inflictOpponent": "Provoca {multiplier} {status} al tuo avversario.",
+        "removeSelf": "Rimuove {status} da te.",
+        "gainSelf": "Aggiunge {multiplier} {status} a te.",
+        "gainCombatStart": "Inizia il combattimento con {multiplier} {status}.",
+        "reflectStatus": "Quando riceve {status} dal suo avversario, riflette lo stesso numero di cariche di {status} al suo avversario.",
+        "applyActionBuffSelf": "Aggiunge {multiplier} {status} a te.",
+        "drainStatusDamage": "Quando l'avversario subisce danno da {status}, guarisci la metà di questo danno causato.",
+        "counterDebuffOnDamage": "Quando attaccato dal tuo avversario, contrattacca con {multiplier} caricamento(i) di {status}.",
+        "inflictStartOfTurn": "Infligge {multiplier} {status} all'avversario all'inizio di ogni turno.",
+        "gainTurnBuffStart": "Ottieni {multiplier} {status} all'inizio di ogni turno.",
+        "gainStartOfTurn": "Ottieni {multiplier} {status} all'inizio di ogni turno.",
+        "immuneStatus": "Immune a {status}.",
+        "inflictEndOfTurn": "Causa {multiplier} carica(e) di {status} nel/nel Suo/proprio avversario alla fine di ogni turno."
+      }
+    },
+    "pt": {
+      "terms": {
+        "status.burn": "Queimadura",
+        "status.chill": "Calafrio",
+        "status.paralysis": "Paralisia",
+        "status.seed": "Enraizamento",
+        "status.dizzy": "Tontura",
+        "status.blind": "Cegueira",
+        "status.depress": "Depressão",
+        "status.bleed": "Sangramento",
+        "status.injury": "Ferimento",
+        "status.venom": "Veneno",
+        "status.restrain": "Restrição",
+        "status.insane": "Insanidade"
+      },
+      "templates": {
+        "inflictOpponent": "Cause {multiplier} {status} em seu oponente.",
+        "removeSelf": "Remove {status} de si.",
+        "gainSelf": "Adiciona {multiplier} {status} a si.",
+        "gainCombatStart": "Comece o combate com {multiplier} {status} .",
+        "reflectStatus": "Quando receber {status} de seu oponente, reflita o mesmo número de cargas de {status} ao seu oponente.",
+        "applyActionBuffSelf": "Adiciona {multiplier} {status} a si.",
+        "drainStatusDamage": "Quando o oponente sofre dano de {status}, cure-se em metade desse dano causado.",
+        "counterDebuffOnDamage": "Quando atacado pelo seu oponente, contra-ataca com {multiplier} carga(s) de {status} .",
+        "inflictStartOfTurn": "Aplica {multiplier} {status} ao oponente no início de cada turno.",
+        "gainTurnBuffStart": "Ganhe {multiplier} {status} no início de cada turno.",
+        "gainStartOfTurn": "Ganhe {multiplier} {status} no início de cada turno.",
+        "immuneStatus": "Imune a {status} .",
+        "inflictEndOfTurn": "Causa {multiplier} carga(s) de {status} em seu oponente ao final de cada turno."
+      }
+    },
+    "ko": {
+      "terms": {
+        "status.burn": "화상",
+        "status.chill": "오한",
+        "status.paralysis": "마비",
+        "status.seed": "씨앗",
+        "status.dizzy": "현기증",
+        "status.blind": "실명",
+        "status.depress": "우울증",
+        "status.bleed": "출혈",
+        "status.injury": "부상",
+        "status.venom": "독",
+        "status.restrain": "구속",
+        "status.insane": "미친"
+      },
+      "templates": {
+        "inflictOpponent": "적에게 {multiplier} {status}을 부여합니다.",
+        "removeSelf": "자신의 {status}을 제거합니다.",
+        "gainSelf": "자신에게 {multiplier} {status}을 부여한다.",
+        "gainCombatStart": "전투 시작 시 자신에게 {multiplier} {status}을 부여한다.",
+        "reflectStatus": "{status}원소를 부여받으면 상대에게 같은 수의 {status}원소를 부여한다.",
+        "applyActionBuffSelf": "자신에게 {multiplier} {status}을 부여한다.",
+        "drainStatusDamage": "적이 {status} 피해를 입었을 때, 그 피해의 절반만큼 자신의 체력이 회복된다.",
+        "counterDebuffOnDamage": "피해를 받으면 상대에게 {status} 상태 이상 {multiplier}개 부여",
+        "inflictStartOfTurn": "매 턴 시작 시 적에게 {multiplier} {status}을 부여한다.",
+        "gainTurnBuffStart": "매 턴 시작 시 {multiplier} {status}을 얻는다.",
+        "gainStartOfTurn": "매 턴 시작 시 {multiplier} {status}을 얻는다.",
+        "immuneStatus": "{status}에 대한 면역",
+        "inflictEndOfTurn": "턴 종료 시 적에게 {status}{multiplier}을 부여합니다."
+      }
+    },
+    "es": {
+      "terms": {
+        "status.burn": "Quemadura",
+        "status.chill": "Congelar",
+        "status.paralysis": "Parálisis",
+        "status.seed": "Semilla",
+        "status.dizzy": "Marear",
+        "status.blind": "Cegar",
+        "status.depress": "Deprimir",
+        "status.bleed": "Sangrado",
+        "status.injury": "Herida",
+        "status.venom": "Veneno",
+        "status.restrain": "Restricción",
+        "status.insane": "Insanía"
+      },
+      "templates": {
+        "inflictOpponent": "Inflinge {multiplier} {status} al oponente.",
+        "removeSelf": "Remueve {status} de ti mismo.",
+        "gainSelf": "Aplica {multiplier} {status} en ti mismo.",
+        "gainCombatStart": "Empieza el combate con {multiplier} {status} .",
+        "reflectStatus": "Cuando {status} es infligido por el oponente, aplica la misma cantidad de {status} al oponente.",
+        "applyActionBuffSelf": "Aplica {multiplier} {status} en ti mismo.",
+        "drainStatusDamage": "Cuando el oponente sufre daño de {status}, te curas la mitad de ese daño.",
+        "counterDebuffOnDamage": "Cuando eres atacado, aplica {multiplier} {status} al oponente.",
+        "inflictStartOfTurn": "Inflige {multiplier} {status} al oponente al inicio de cada turno.",
+        "gainTurnBuffStart": "Obtienes {multiplier} {status} al inicio de cada turno.",
+        "gainStartOfTurn": "Obtienes {multiplier} {status} al inicio de cada turno.",
+        "immuneStatus": "Inmune a {status} .",
+        "inflictEndOfTurn": "Inflige {multiplier} {status} al oponente al Fin de cada Turno."
+      }
+    },
+    "de": {
+      "terms": {
+        "status.burn": "Verbrennung",
+        "status.chill": "Frieren",
+        "status.paralysis": "Paralyse",
+        "status.seed": "Samen",
+        "status.dizzy": "Schwindel",
+        "status.blind": "Blind",
+        "status.depress": "Depression",
+        "status.bleed": "Blutung",
+        "status.injury": "Wunde",
+        "status.venom": "Gift",
+        "status.restrain": "Fessel",
+        "status.insane": "Wahnsinn"
+      },
+      "templates": {
+        "inflictOpponent": "Füge dem Gegner {multiplier} {status} zu.",
+        "removeSelf": "Entferne {status} von selbst.",
+        "gainSelf": "Erhalte {multiplier} {status} .",
+        "gainCombatStart": "Starte den Kampf mit {multiplier} {status} .",
+        "reflectStatus": "Wenn {status} zugefügt wird, füge den selben Stack {status} dem Gegner zu.",
+        "applyActionBuffSelf": "Erhalte {multiplier} {status} .",
+        "drainStatusDamage": "Wenn der Gegner {status}-Schaden erleidet, heile für die Hälfte des erlittenen Schadens.",
+        "counterDebuffOnDamage": "Wenn von Gegner Schaden erlitten wird, füge dem Gegner {multiplier} {status} zu.",
+        "inflictStartOfTurn": "Fügt dem Gegner zu Beginn jeder Runde {multiplier} {status} zu.",
+        "gainTurnBuffStart": "Erhalte zu Beginn jeder Runde {multiplier} {status}.",
+        "gainStartOfTurn": "Erhalte zu Beginn jeder Runde {multiplier} {status}.",
+        "immuneStatus": "Immun auf {status} .",
+        "inflictEndOfTurn": "Füge dem Gegner zu Rundenende {multiplier} {status} zu."
+      }
+    },
+    "vi": {
+      "terms": {
+        "status.burn": "Thiêu Đốt",
+        "status.chill": "Ớn Lạnh",
+        "status.paralysis": "Tê Liệt",
+        "status.seed": "Hạt Mầm",
+        "status.dizzy": "Chóng Mặt",
+        "status.blind": "Mù Lòa",
+        "status.depress": "Trầm Cảm",
+        "status.bleed": "Chảy Máu",
+        "status.injury": "Thương Tích",
+        "status.venom": "Độc Tố",
+        "status.restrain": "Xiềng Xích",
+        "status.insane": "Điên Loạn"
+      },
+      "templates": {
+        "inflictOpponent": "Gây {multiplier} {status} cho đối thủ.",
+        "removeSelf": "Loại bỏ {status} khỏi bản thân.",
+        "gainSelf": "Áp dụng {multiplier} {status} lên bản thân.",
+        "gainCombatStart": "Bắt đầu trận chiến với {multiplier} {status} .",
+        "reflectStatus": "Khi đối thủ gây ra {status}, trả lại cùng số tầng {status} cho đối thủ.",
+        "applyActionBuffSelf": "Áp dụng {multiplier} {status} lên bản thân.",
+        "drainStatusDamage": "Khi đối thủ nhận sát thương từ {status}, hồi phục một nửa lượng sát thương mà đối thủ phải chịu.",
+        "counterDebuffOnDamage": "Khi bị đối thủ gây sát thương, gây {multiplier} {status} lên đối thủ.",
+        "inflictStartOfTurn": "Gây {multiplier} {status} cho đối thủ vào đầu mỗi lượt.",
+        "gainTurnBuffStart": "Nhận {multiplier} {status} vào đầu mỗi lượt.",
+        "gainStartOfTurn": "Nhận {multiplier} {status} vào đầu mỗi lượt.",
+        "immuneStatus": "Miễn nhiễm với {status} .",
+        "inflictEndOfTurn": "Gây {multiplier} {status} cho đối thủ vào cuối mỗi lượt."
+      }
+    },
+    "id": {
+      "terms": {
+        "status.burn": "Burn",
+        "status.chill": "Chill",
+        "status.paralysis": "Paralysis",
+        "status.seed": "Seed",
+        "status.dizzy": "Dizzy",
+        "status.blind": "Blind",
+        "status.depress": "Depress",
+        "status.bleed": "Bleed",
+        "status.injury": "Injury",
+        "status.venom": "Venom",
+        "status.restrain": "Restrain",
+        "status.insane": "Insane"
+      },
+      "templates": {
+        "inflictOpponent": "Berikan {multiplier} {status} pada lawan.",
+        "removeSelf": "Hapus {status} dari hero.",
+        "gainSelf": "Berikan {multiplier} {status} pada hero.",
+        "gainCombatStart": "Mulai pertarungan dengan {multiplier} {status} .",
+        "reflectStatus": "Ketika {status} diberikan oleh lawan, berikan stack {status} yang sama pada lawan.",
+        "applyActionBuffSelf": "Berikan {multiplier} {status} pada hero.",
+        "drainStatusDamage": "Ketika lawan menerima damage {status}, heal separuh dari jumlah yang diterima lawan.",
+        "counterDebuffOnDamage": "Ketika menerima damage dari lawan, berikan {multiplier} {status} pada lawan.",
+        "inflictStartOfTurn": "Berikan {multiplier} {status} kepada lawan di awal setiap giliran.",
+        "gainTurnBuffStart": "Dapatkan {multiplier} {status} di awal setiap giliran.",
+        "gainStartOfTurn": "Dapatkan {multiplier} {status} di awal setiap giliran.",
+        "immuneStatus": "Kebal terhadap {status} .",
+        "inflictEndOfTurn": "Berikan {multiplier} {status} pada lawan tiap akhir giliran."
+      }
+    },
+    "ar": {
+      "terms": {
+        "status.burn": "حرق",
+        "status.chill": "تجمد",
+        "status.paralysis": "شلل",
+        "status.seed": "بذور",
+        "status.dizzy": "دوار",
+        "status.blind": "عما",
+        "status.depress": "اكتئاب",
+        "status.bleed": "نزف",
+        "status.injury": "اصابة",
+        "status.venom": "السم",
+        "status.restrain": "كبح",
+        "status.insane": "جنون"
+      },
+      "templates": {
+        "inflictOpponent": "ضع {multiplier} {status} على العدو",
+        "removeSelf": "إزالة {status} من الذات.",
+        "gainSelf": "تطبيق {multiplier} {status} على الذات.",
+        "gainCombatStart": "ابدأ القتال مع {multiplier} {status} .",
+        "reflectStatus": "عندما يتسبب العدو في {status} ، ضع نفس مكدسات من {status} يعود إلى العدو.",
+        "applyActionBuffSelf": "تطبيق {multiplier} {status} على الذات.",
+        "drainStatusDamage": "عندما يعاني العدو من ضرر {status} ، شفي نصف الكمية التي يعاني منها العدو.",
+        "counterDebuffOnDamage": "عندما يضر من قبل العدو، ضع {multiplier} {status} على العدو.",
+        "inflictStartOfTurn": "طبّق {multiplier} {status} على الخصم في بداية كل دور.",
+        "gainTurnBuffStart": "اكتسب {multiplier} {status} في بداية كل دور.",
+        "gainStartOfTurn": "اكتسب {multiplier} {status} في بداية كل دور.",
+        "immuneStatus": "محصن ضد {status} .",
+        "inflictEndOfTurn": "ضع {multiplier} {status} على العدو في نهاية كل دور."
+      }
+    },
+    "tr": {
+      "terms": {
+        "status.burn": "Yanık",
+        "status.chill": "Üşüme",
+        "status.paralysis": "Felç",
+        "status.seed": "Tohum",
+        "status.dizzy": "Baş Dönmesi",
+        "status.blind": "Körlük",
+        "status.depress": "Depresyon",
+        "status.bleed": "Kanama",
+        "status.injury": "Yaralanma",
+        "status.venom": "Zehir",
+        "status.restrain": "Kısıtlama",
+        "status.insane": "Delilik"
+      },
+      "templates": {
+        "inflictOpponent": "Düşmana {multiplier} {status} uygulanır.",
+        "removeSelf": "Kendinden {status} kaldır.",
+        "gainSelf": "Kendine {multiplier} {status} uygula.",
+        "gainCombatStart": "Mücadeleyi {multiplier} {status} ile başlatır.",
+        "reflectStatus": "Düşman {status} uyguladığında aynı {status} yığınıyla karşılık verilir.",
+        "applyActionBuffSelf": "Kendine {multiplier} {status} uygula.",
+        "drainStatusDamage": "Düşman {status} hasarı aldığında, aldığı hasarın yarısı miktarda iyileşirsin.",
+        "counterDebuffOnDamage": "Düşmandan hasar alındığında düşmana {multiplier} {status} uygulanır.",
+        "inflictStartOfTurn": "Her turun başında düşmana {multiplier} {status} uygular.",
+        "gainTurnBuffStart": "Her turun başında {multiplier} {status} kazanır.",
+        "gainStartOfTurn": "Her turun başında {multiplier} {status} kazanır.",
+        "immuneStatus": "{status} için bağışıklık sağlar.",
+        "inflictEndOfTurn": "Her turun sonunda düşmana {multiplier} {status} uygulanır."
       }
     }
   }
