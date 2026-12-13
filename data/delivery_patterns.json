@@ -300,7 +300,14 @@
         "status.injury": "負傷",
         "status.venom": "毒",
         "status.restrain": "拘束",
-        "status.insane": "狂気"
+        "status.insane": "狂気",
+        "status.fireActionBuff": "火 行動バフ",
+        "status.waterActionBuff": "水 行動バフ",
+        "status.thunderActionBuff": "雷 行動バフ",
+        "status.earthActionBuff": "土 行動バフ",
+        "status.windActionBuff": "風 行動バフ",
+        "status.lightActionBuff": "光 行動バフ",
+        "status.darkActionBuff": "闇 行動バフ"
       },
       "templates": {
         "inflictOpponent": "敵に{multiplier} {status}を付与する。",
@@ -331,7 +338,14 @@
         "status.injury": "Рана",
         "status.venom": "Яд",
         "status.restrain": "Оковы",
-        "status.insane": "Безумие"
+        "status.insane": "Безумие",
+        "status.fireActionBuff": "Огонь: бафф действия",
+        "status.waterActionBuff": "Вода: бафф действия",
+        "status.thunderActionBuff": "Гром: бафф действия",
+        "status.earthActionBuff": "Земля: бафф действия",
+        "status.windActionBuff": "Ветер: бафф действия",
+        "status.lightActionBuff": "Свет: бафф действия",
+        "status.darkActionBuff": "Тьма: бафф действия"
       },
       "templates": {
         "inflictOpponent": "Накладывает {multiplier} {status} на противника.",
@@ -362,7 +376,14 @@
         "status.injury": "Blessure",
         "status.venom": "Poison",
         "status.restrain": "Chaîne",
-        "status.insane": "Folie"
+        "status.insane": "Folie",
+        "status.fireActionBuff": "Buff Action Feu",
+        "status.waterActionBuff": "Buff Action Eau",
+        "status.thunderActionBuff": "Buff Action Foudre",
+        "status.earthActionBuff": "Buff Action Terre",
+        "status.windActionBuff": "Buff Action Vent",
+        "status.lightActionBuff": "Buff Action Lumière",
+        "status.darkActionBuff": "Buff Action Ténèbres"
       },
       "templates": {
         "inflictOpponent": "Inflige {multiplier} {status} à l'adversaire.",
@@ -393,7 +414,14 @@
         "status.injury": "Ferita",
         "status.venom": "Veleno",
         "status.restrain": "Restrizione",
-        "status.insane": "Insania"
+        "status.insane": "Insania",
+        "status.fireActionBuff": "Miglioria dell'Azione di Fuoco",
+        "status.waterActionBuff": "Miglioria dell'Azione di Acqua",
+        "status.thunderActionBuff": "Miglioria dell'Azione di Tuono",
+        "status.earthActionBuff": "Miglioria dell'Azione di Terra",
+        "status.windActionBuff": "Miglioria dell'Azione di Vento",
+        "status.lightActionBuff": "Miglioria dell'Azione di Luce",
+        "status.darkActionBuff": "Miglioria dell'Azione di Oscurità"
       },
       "templates": {
         "inflictOpponent": "Provoca {multiplier} {status} al tuo avversario.",
@@ -424,7 +452,14 @@
         "status.injury": "Ferimento",
         "status.venom": "Veneno",
         "status.restrain": "Restrição",
-        "status.insane": "Insanidade"
+        "status.insane": "Insanidade",
+        "status.fireActionBuff": "Buff de Ação de Fogo",
+        "status.waterActionBuff": "Buff de Ação de Água",
+        "status.thunderActionBuff": "Buff de Ação de Trovão",
+        "status.earthActionBuff": "Buff de Ação de Terra",
+        "status.windActionBuff": "Buff de Ação de Vento",
+        "status.lightActionBuff": "Buff de Ação de Luz",
+        "status.darkActionBuff": "Buff de Ação de Escuridão"
       },
       "templates": {
         "inflictOpponent": "Cause {multiplier} {status} em seu oponente.",
@@ -455,7 +490,14 @@
         "status.injury": "부상",
         "status.venom": "독",
         "status.restrain": "구속",
-        "status.insane": "미친"
+        "status.insane": "미친",
+        "status.fireActionBuff": "화염마이크로 이득",
+        "status.waterActionBuff": "물마이크로 이득",
+        "status.thunderActionBuff": "천둥마이크로 이득",
+        "status.earthActionBuff": "대지마이크로 이득",
+        "status.windActionBuff": "바람마이크로 이득",
+        "status.lightActionBuff": "빛마이크로 이득",
+        "status.darkActionBuff": "어둠마이크로 이득"
       },
       "templates": {
         "inflictOpponent": "적에게 {multiplier} {status}을 부여합니다.",
@@ -486,7 +528,14 @@
         "status.injury": "Herida",
         "status.venom": "Veneno",
         "status.restrain": "Restricción",
-        "status.insane": "Insanía"
+        "status.insane": "Insanía",
+        "status.fireActionBuff": "Mejorar Acción Fuego",
+        "status.waterActionBuff": "Mejorar Acción Agua",
+        "status.thunderActionBuff": "Mejorar Acción Trueno",
+        "status.earthActionBuff": "Mejorar Acción Tierra",
+        "status.windActionBuff": "Mejorar Acción Viento",
+        "status.lightActionBuff": "Mejorar Acción Luz",
+        "status.darkActionBuff": "Mejorar Acción Oscuridad"
       },
       "templates": {
         "inflictOpponent": "Inflinge {multiplier} {status} al oponente.",
@@ -517,7 +566,14 @@
         "status.injury": "Wunde",
         "status.venom": "Gift",
         "status.restrain": "Fessel",
-        "status.insane": "Wahnsinn"
+        "status.insane": "Wahnsinn",
+        "status.fireActionBuff": "Feuer Aktionsbuff",
+        "status.waterActionBuff": "Wasser Aktionsbuff",
+        "status.thunderActionBuff": "Donner Aktionsbuff",
+        "status.earthActionBuff": "Erde Aktionsbuff",
+        "status.windActionBuff": "Wind Aktionsbuff",
+        "status.lightActionBuff": "Licht Aktionsbuff",
+        "status.darkActionBuff": "Finsternis Aktionsbuff"
       },
       "templates": {
         "inflictOpponent": "Füge dem Gegner {multiplier} {status} zu.",
@@ -548,7 +604,14 @@
         "status.injury": "Thương Tích",
         "status.venom": "Độc Tố",
         "status.restrain": "Xiềng Xích",
-        "status.insane": "Điên Loạn"
+        "status.insane": "Điên Loạn",
+        "status.fireActionBuff": "Buff Hành Động Lửa",
+        "status.waterActionBuff": "Buff Hành Động Nước",
+        "status.thunderActionBuff": "Buff Hành Động Sấm",
+        "status.earthActionBuff": "Buff Hành Động Đất",
+        "status.windActionBuff": "Buff Hành Động Gió",
+        "status.lightActionBuff": "Buff Hành Động Ánh Sáng",
+        "status.darkActionBuff": "Buff Hành Động Bóng Tối"
       },
       "templates": {
         "inflictOpponent": "Gây {multiplier} {status} cho đối thủ.",
@@ -579,7 +642,14 @@
         "status.injury": "Injury",
         "status.venom": "Venom",
         "status.restrain": "Restrain",
-        "status.insane": "Insane"
+        "status.insane": "Insane",
+        "status.fireActionBuff": "Fire Action Buff",
+        "status.waterActionBuff": "Water Action Buff",
+        "status.thunderActionBuff": "Thunder Action Buff",
+        "status.earthActionBuff": "Earth Action Buff",
+        "status.windActionBuff": "Wind Action Buff",
+        "status.lightActionBuff": "Light Action Buff",
+        "status.darkActionBuff": "Dark Action Buff"
       },
       "templates": {
         "inflictOpponent": "Berikan {multiplier} {status} pada lawan.",
@@ -610,7 +680,14 @@
         "status.injury": "اصابة",
         "status.venom": "السم",
         "status.restrain": "كبح",
-        "status.insane": "جنون"
+        "status.insane": "جنون",
+        "status.fireActionBuff": "بوف التصرف نار",
+        "status.waterActionBuff": "بوف التصرف ماء",
+        "status.thunderActionBuff": "بوف التصرف برق",
+        "status.earthActionBuff": "بوف التصرف ارض",
+        "status.windActionBuff": "بوف التصرف رياح",
+        "status.lightActionBuff": "بوف التصرف نور",
+        "status.darkActionBuff": "بوف التصرف ظلمات"
       },
       "templates": {
         "inflictOpponent": "ضع {multiplier} {status} على العدو",
@@ -641,7 +718,14 @@
         "status.injury": "Yaralanma",
         "status.venom": "Zehir",
         "status.restrain": "Kısıtlama",
-        "status.insane": "Delilik"
+        "status.insane": "Delilik",
+        "status.fireActionBuff": "Ateş Aksiyon Güçlendirmesi",
+        "status.waterActionBuff": "Su Aksiyon Güçlendirmesi",
+        "status.thunderActionBuff": "Gök Gürültüsü Aksiyon Güçlendirmesi",
+        "status.earthActionBuff": "Toprak Aksiyon Güçlendirmesi",
+        "status.windActionBuff": "Rüzgar Aksiyon Güçlendirmesi",
+        "status.lightActionBuff": "Aydınlık Aksiyon Güçlendirmesi",
+        "status.darkActionBuff": "Karanlık Aksiyon Güçlendirmesi"
       },
       "templates": {
         "inflictOpponent": "Düşmana {multiplier} {status} uygulanır.",
