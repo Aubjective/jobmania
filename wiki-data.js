@@ -4,13 +4,24 @@
 
     window.JOBMANIA_DEFER_INIT = true;
 
-    const localeLanguageMap = {
-        en: 'English',
-        'zh-CN': 'Chinese',
-        'zh-TW': 'Chinese (Traditional)'
-    };
+    const localeLanguageMap = {"en":"English","zh-CN":"Chinese","zh-TW":"Chinese (Traditional)","ja":"Japanese","ru":"Russian","fr":"French","it":"Italian","pt":"Portuguese","ko":"Korean","es":"Spanish","de":"German","vi":"Vietnamese","id":"Indonesian","ar":"Arabic","tr":"Turkish"};
 
-    const locale = window.JOBMANIA_LOCALE || 'en';
+    const requested = new URLSearchParams(location.search).get('lang');
+    const locale = Object.hasOwn(localeLanguageMap, requested) ? requested : (window.JOBMANIA_LOCALE || 'en');
+    window.JOBMANIA_LOCALE = locale;
+    document.documentElement.lang = locale;
+    document.documentElement.dir = locale === 'ar' ? 'rtl' : 'ltr';
+    const selector = document.getElementById('langSelect');
+    if (selector) {
+        const labels = {"en":"English","zh-CN":"中文（简体）","zh-TW":"中文（繁體）","ja":"日本語","ru":"Русский","fr":"Français","it":"Italiano","pt":"Português","ko":"한국어","es":"Español","de":"Deutsch","vi":"Tiếng Việt","id":"Bahasa Indonesia","ar":"العربية","tr":"Türkçe"};
+        selector.replaceChildren(...Object.entries(labels).map(([code,label]) => {
+            const option = document.createElement('option');
+            option.value = code === 'en' ? 'index.html' : code === 'zh-CN' ? 'zh-cn.html' : code === 'zh-TW' ? 'zh-tw.html' : 'index.html?lang=' + code;
+            option.textContent = label;
+            option.selected = code === locale;
+            return option;
+        }));
+    }
     const language = localeLanguageMap[locale] || 'English';
 
     function pick(row, fallback = '') {
