@@ -231,7 +231,10 @@
         "status.seed": "种子",
         "status.dizzy": "眩晕",
         "status.blind": "盲目",
-        "status.depress": "抑郁"
+        "status.depress": "抑郁",
+        "timing.combatStart": "战斗开始",
+        "timing.startOfTurn": "回合开始",
+        "timing.endOfTurn": "回合结束"
       },
       "templates": {
         "drainStatusDamage": "当对手受到 {status} 伤害时，自己恢复对手所受伤害量的一半。",
@@ -269,7 +272,10 @@
         "status.seed": "種子",
         "status.dizzy": "眩暈",
         "status.blind": "盲目",
-        "status.depress": "抑鬱"
+        "status.depress": "抑鬱",
+        "timing.combatStart": "戰鬥開始",
+        "timing.startOfTurn": "回合開始",
+        "timing.endOfTurn": "回合結束"
       },
       "templates": {
         "drainStatusDamage": "當對手受到 {status} 傷害時，自己恢復對手所受傷害量的一半。",
@@ -307,7 +313,10 @@
         "status.earthActionBuff": "土 行動バフ",
         "status.windActionBuff": "風 行動バフ",
         "status.lightActionBuff": "光 行動バフ",
-        "status.darkActionBuff": "闇 行動バフ"
+        "status.darkActionBuff": "闇 行動バフ",
+        "timing.combatStart": "戦闘開始時",
+        "timing.startOfTurn": "ターン開始時",
+        "timing.endOfTurn": "ターン終了時"
       },
       "templates": {
         "inflictOpponent": "敵に{multiplier} {status}を付与する。",
@@ -345,7 +354,10 @@
         "status.earthActionBuff": "Земля: бафф действия",
         "status.windActionBuff": "Ветер: бафф действия",
         "status.lightActionBuff": "Свет: бафф действия",
-        "status.darkActionBuff": "Тьма: бафф действия"
+        "status.darkActionBuff": "Тьма: бафф действия",
+        "timing.combatStart": "начало боя",
+        "timing.startOfTurn": "начало хода",
+        "timing.endOfTurn": "конец хода"
       },
       "templates": {
         "inflictOpponent": "Накладывает {multiplier} {status} на противника.",
@@ -383,7 +395,10 @@
         "status.earthActionBuff": "Buff Action Terre",
         "status.windActionBuff": "Buff Action Vent",
         "status.lightActionBuff": "Buff Action Lumière",
-        "status.darkActionBuff": "Buff Action Ténèbres"
+        "status.darkActionBuff": "Buff Action Ténèbres",
+        "timing.combatStart": "début du combat",
+        "timing.startOfTurn": "début du tour",
+        "timing.endOfTurn": "fin du tour"
       },
       "templates": {
         "inflictOpponent": "Inflige {multiplier} {status} à l'adversaire.",
@@ -421,7 +436,10 @@
         "status.earthActionBuff": "Miglioria dell'Azione di Terra",
         "status.windActionBuff": "Miglioria dell'Azione di Vento",
         "status.lightActionBuff": "Miglioria dell'Azione di Luce",
-        "status.darkActionBuff": "Miglioria dell'Azione di Oscurità"
+        "status.darkActionBuff": "Miglioria dell'Azione di Oscurità",
+        "timing.combatStart": "inizio del combattimento",
+        "timing.startOfTurn": "inizio del turno",
+        "timing.endOfTurn": "fine del turno"
       },
       "templates": {
         "inflictOpponent": "Provoca {multiplier} {status} al tuo avversario.",
@@ -459,7 +477,10 @@
         "status.earthActionBuff": "Buff de Ação de Terra",
         "status.windActionBuff": "Buff de Ação de Vento",
         "status.lightActionBuff": "Buff de Ação de Luz",
-        "status.darkActionBuff": "Buff de Ação de Escuridão"
+        "status.darkActionBuff": "Buff de Ação de Escuridão",
+        "timing.combatStart": "início do combate",
+        "timing.startOfTurn": "início do turno",
+        "timing.endOfTurn": "fim do turno"
       },
       "templates": {
         "inflictOpponent": "Cause {multiplier} {status} em seu oponente.",
@@ -497,7 +518,10 @@
         "status.earthActionBuff": "대지마이크로 이득",
         "status.windActionBuff": "바람마이크로 이득",
         "status.lightActionBuff": "빛마이크로 이득",
-        "status.darkActionBuff": "어둠마이크로 이득"
+        "status.darkActionBuff": "어둠마이크로 이득",
+        "timing.combatStart": "전투 시작",
+        "timing.startOfTurn": "턴 시작",
+        "timing.endOfTurn": "턴 종료"
       },
       "templates": {
         "inflictOpponent": "적에게 {multiplier} {status}을 부여합니다.",
@@ -535,7 +559,10 @@
         "status.earthActionBuff": "Mejorar Acción Tierra",
         "status.windActionBuff": "Mejorar Acción Viento",
         "status.lightActionBuff": "Mejorar Acción Luz",
-        "status.darkActionBuff": "Mejorar Acción Oscuridad"
+        "status.darkActionBuff": "Mejorar Acción Oscuridad",
+        "timing.combatStart": "inicio del combate",
+        "timing.startOfTurn": "inicio del turno",
+        "timing.endOfTurn": "fin del turno"
       },
       "templates": {
         "inflictOpponent": "Inflinge {multiplier} {status} al oponente.",
@@ -573,7 +600,10 @@
         "status.earthActionBuff": "Erde Aktionsbuff",
         "status.windActionBuff": "Wind Aktionsbuff",
         "status.lightActionBuff": "Licht Aktionsbuff",
-        "status.darkActionBuff": "Finsternis Aktionsbuff"
+        "status.darkActionBuff": "Finsternis Aktionsbuff",
+        "timing.combatStart": "Kampfbeginn",
+        "timing.startOfTurn": "Zugbeginn",
+        "timing.endOfTurn": "Zugende"
       },
       "templates": {
         "inflictOpponent": "Füge dem Gegner {multiplier} {status} zu.",
@@ -611,7 +641,10 @@
         "status.earthActionBuff": "Buff Hành Động Đất",
         "status.windActionBuff": "Buff Hành Động Gió",
         "status.lightActionBuff": "Buff Hành Động Ánh Sáng",
-        "status.darkActionBuff": "Buff Hành Động Bóng Tối"
+        "status.darkActionBuff": "Buff Hành Động Bóng Tối",
+        "timing.combatStart": "bắt đầu trận chiến",
+        "timing.startOfTurn": "đầu lượt",
+        "timing.endOfTurn": "cuối lượt"
       },
       "templates": {
         "inflictOpponent": "Gây {multiplier} {status} cho đối thủ.",
@@ -649,7 +682,10 @@
         "status.earthActionBuff": "Earth Action Buff",
         "status.windActionBuff": "Wind Action Buff",
         "status.lightActionBuff": "Light Action Buff",
-        "status.darkActionBuff": "Dark Action Buff"
+        "status.darkActionBuff": "Dark Action Buff",
+        "timing.combatStart": "awal pertarungan",
+        "timing.startOfTurn": "awal giliran",
+        "timing.endOfTurn": "akhir giliran"
       },
       "templates": {
         "inflictOpponent": "Berikan {multiplier} {status} pada lawan.",
@@ -687,7 +723,10 @@
         "status.earthActionBuff": "بوف التصرف ارض",
         "status.windActionBuff": "بوف التصرف رياح",
         "status.lightActionBuff": "بوف التصرف نور",
-        "status.darkActionBuff": "بوف التصرف ظلمات"
+        "status.darkActionBuff": "بوف التصرف ظلمات",
+        "timing.combatStart": "بداية القتال",
+        "timing.startOfTurn": "بداية الدور",
+        "timing.endOfTurn": "نهاية الدور"
       },
       "templates": {
         "inflictOpponent": "ضع {multiplier} {status} على العدو",
@@ -725,7 +764,10 @@
         "status.earthActionBuff": "Toprak Aksiyon Güçlendirmesi",
         "status.windActionBuff": "Rüzgar Aksiyon Güçlendirmesi",
         "status.lightActionBuff": "Aydınlık Aksiyon Güçlendirmesi",
-        "status.darkActionBuff": "Karanlık Aksiyon Güçlendirmesi"
+        "status.darkActionBuff": "Karanlık Aksiyon Güçlendirmesi",
+        "timing.combatStart": "savaş başlangıcı",
+        "timing.startOfTurn": "tur başlangıcı",
+        "timing.endOfTurn": "tur sonu"
       },
       "templates": {
         "inflictOpponent": "Düşmana {multiplier} {status} uygulanır.",
