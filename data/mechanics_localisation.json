@@ -239,7 +239,7 @@
         "pureElement": "Increase existing element stacks; otherwise get a random element from Fire, Water, Thunder, Earth, Wind, Light or Dark.",
         "focusEnergy": "The damage and healing of this skill is increased by {percent}% for each distinct buff on self. (Max {max} buffs / upgraded {upgradeMax} buffs.)",
         "chronocharge": "The damage and healing of this skill is increased by {percent}% for every turn that has passed. (Max {max}/upgrade {upgradeMax} stacks)",
-        "certain": "For one action, user can learn the following Slack, Confuse, Injury, Blind, Dizzy, Depress, Reflux and get a 20% boost on attack, healing and protect gain. (Remove 1 stack on trigger. [End-of-Turn] passives will also consume this buff)",
+        "certain": "For one action, user ignores the following Slack, Confuse, Injury, Blind, Dizzy, Depress, Reflux and get a 20% boost on attack, healing and protect gain. (Remove 1 stack on trigger. [End-of-Turn] passives will also consume this buff)",
         "afterimage": "Increase the number of uses of the next originally 0 AP cost ability on hand or Overloaded ability by X times. (X is the number of stacks. Excluding discard and recover ability effect. Consumed on activation. Enemy monster will use any of its next ability X more times)",
         "calculatedDamage": "Deal {value} damage based on {stat}.",
         "calculatedHeal": "Recover HP equal to {value} of {stat}.",
@@ -498,7 +498,8 @@
         "vulnerableStatusBoost": "使{status}效果提高{percent}%。",
         "vulnerableSealPassive": "持有{status}时，封印【{timing}】被动技能。",
         "statSigil": "受到对应属性伤害时，每层印记额外造成基于敌方对应属性20%的伤害。触发后移除印记。",
-        "statSigilMaxHP": "受到体力上限伤害时，每层印记额外造成基于敌方体力上限2.5%的伤害，升级后为5%。触发后移除印记。"
+        "statSigilMaxHP": "受到体力上限伤害时，每层印记额外造成基于敌方体力上限2.5%的伤害，升级后为5%。触发后移除印记。",
+        "certain": "下一个行动无视懒散、混乱、负伤、致盲、眩晕、抑郁及逆流，并提高20%攻击、恢复及护甲获得量。触发时消耗1层，回合结束时发动的被动技能也会消耗此效果。"
       }
     },
     "zh-TW": {
@@ -753,7 +754,8 @@
         "vulnerableStatusBoost": "使{status}效果提高{percent}%。",
         "vulnerableSealPassive": "持有{status}時，封印【{timing}】被動技能。",
         "statSigil": "受到對應屬性傷害時，每層印記額外造成基於敵方對應屬性20%的傷害。觸發後移除印記。",
-        "statSigilMaxHP": "受到體力上限傷害時，每層印記額外造成基於敵方體力上限2.5%的傷害，升級後為5%。觸發後移除印記。"
+        "statSigilMaxHP": "受到體力上限傷害時，每層印記額外造成基於敵方體力上限2.5%的傷害，升級後為5%。觸發後移除印記。",
+        "certain": "下一個行動無視懶散、混亂、負傷、致盲、眩暈、抑鬱及逆流，並提高20%攻擊、恢復及護甲獲得量。觸發時消耗1層，回合結束時發動的被動技能也會消耗此效果。"
       }
     },
     "ja": {
@@ -997,7 +999,8 @@
         "vulnerableStatusBoost": "{status}の効果が{percent}%増加する。",
         "vulnerableSealPassive": "{status}が有効な間、{timing}パッシブを封印する。",
         "statSigil": "対応する能力値に基づくダメージを受けると、印1スタックにつき敵の対応能力値の20%の追加ダメージを受ける。発動時に印を解除する。",
-        "statSigilMaxHP": "最大HPに基づくダメージを受けると、印1スタックにつき敵の最大HPの2.5%（強化時5%）の追加ダメージを受ける。発動時に印を解除する。"
+        "statSigilMaxHP": "最大HPに基づくダメージを受けると、印1スタックにつき敵の最大HPの2.5%（強化時5%）の追加ダメージを受ける。発動時に印を解除する。",
+        "certain": "次の1行動は怠惰、混乱、負傷、盲目、眩暈、抑鬱、逆流を無視し、攻撃、回復、シールド獲得量が20%増加する。発動時に1スタック消費し、ターン終了時のパッシブでも消費する。"
       }
     },
     "ru": {
@@ -1241,7 +1244,8 @@
         "vulnerableStatusBoost": "Усиливает эффект {status} на {percent}%.",
         "vulnerableSealPassive": "При активном эффекте {status} блокируются пассивные навыки с моментом срабатывания «{timing}».",
         "statSigil": "При получении урона соответствующей характеристики каждый заряд печати наносит дополнительный урон в размере 20% соответствующей характеристики противника. Печать снимается при срабатывании.",
-        "statSigilMaxHP": "При получении урона от макс. ОЗ каждый заряд печати наносит дополнительный урон в размере 2.5% макс. ОЗ противника, после улучшения — 5%. Печать снимается при срабатывании."
+        "statSigilMaxHP": "При получении урона от макс. ОЗ каждый заряд печати наносит дополнительный урон в размере 2.5% макс. ОЗ противника, после улучшения — 5%. Печать снимается при срабатывании.",
+        "certain": "В течение одного действия игнорирует эффекты лени, замешательства, ранения, слепоты, головокружения, подавленности и рефлюкса; увеличивает атаку, лечение и получение брони на 20%. При срабатывании расходуется 1 заряд; пассивы конца хода также расходуют его."
       }
     },
     "fr": {
@@ -1483,7 +1487,10 @@
         "vulnerableStatusBoost": "Augmente l'effet {status} de {percent}%.",
         "vulnerableSealPassive": "Si {status} est actif, bloque les passifs de type « {timing} ».",
         "statSigil": "En recevant des dégâts liés à la statistique correspondante, subit par cumul de sceau des dégâts supplémentaires égaux à 20% de cette statistique de l'adversaire. Le sceau disparaît au déclenchement.",
-        "statSigilMaxHP": "En recevant des dégâts liés aux PV max, subit par cumul de sceau des dégâts supplémentaires égaux à 2.5% des PV max de l'adversaire, ou 5% après amélioration. Le sceau disparaît au déclenchement."
+        "statSigilMaxHP": "En recevant des dégâts liés aux PV max, subit par cumul de sceau des dégâts supplémentaires égaux à 2.5% des PV max de l'adversaire, ou 5% après amélioration. Le sceau disparaît au déclenchement.",
+        "certain": "Pendant une action, ignore Paresse, Confusion, Blessure, Cécité, Vertige, Dépression et Reflux, et augmente de 20% l'attaque, les soins et la protection obtenue. Consomme 1 cumul au déclenchement ; les passifs de fin de tour le consomment également.",
+        "sleightOfHands": "(Joueur uniquement) Lorsque vous épuisez des compétences ou les défaussez par un effet de compétence (hors action +1 AP), gagnez aléatoirement {stacks} cumuls d'un des bonus suivants : bonus d'action PV max, Force, Agilité, Intelligence ou jeton de pari.",
+        "gambleToken": "Avec au moins {doubleThreshold} cumuls, multiplie par {doubleMultiplier} les exécutions de la prochaine compétence de pari ; par {tripleMultiplier} avec {tripleThreshold} cumuls. Consommé au déclenchement."
       }
     },
     "it": {
@@ -1726,7 +1733,9 @@
         "vulnerableStatusBoost": "Aumenta l'effetto {status} del {percent}%.",
         "vulnerableSealPassive": "Se {status} è attivo, blocca le passive di tipo {timing}.",
         "statSigil": "Quando subisce danni della statistica corrispondente, riceve per accumulo di sigillo danni aggiuntivi pari al 20% della statistica corrispondente dell'avversario. Il sigillo viene rimosso all'attivazione.",
-        "statSigilMaxHP": "Quando subisce danni basati sui PV massimi, riceve per accumulo di sigillo danni aggiuntivi pari al 2.5% dei PV massimi dell'avversario, o 5% dopo il potenziamento. Il sigillo viene rimosso all'attivazione."
+        "statSigilMaxHP": "Quando subisce danni basati sui PV massimi, riceve per accumulo di sigillo danni aggiuntivi pari al 2.5% dei PV massimi dell'avversario, o 5% dopo il potenziamento. Il sigillo viene rimosso all'attivazione.",
+        "certain": "Per un'azione ignora Pigrizia, Confusione, Ferita, Cecità, Vertigini, Depressione e Reflusso e aumenta del 20% attacco, guarigione e protezione ottenuta. Consuma 1 accumulo all'attivazione; anche le passive di fine turno lo consumano.",
+        "protectPierce": "Per ogni accumulo, il {piercePercent}% dell'attacco nemico attraversa la protezione e il danno ricevuto dall'effetto Invulnerabile aumenta di {invulnerableIncrease}. Massimo {max} accumuli. Rimosso a fine turno."
       }
     },
     "pt": {
@@ -1969,7 +1978,9 @@
         "vulnerableStatusBoost": "Aumenta o efeito {status} em {percent}%.",
         "vulnerableSealPassive": "Se {status} estiver ativo, bloqueia as passivas de {timing}.",
         "statSigil": "Ao receber dano do atributo correspondente, sofre por acúmulo de selo dano adicional de 20% do atributo correspondente do oponente. O selo é removido ao ativar.",
-        "statSigilMaxHP": "Ao receber dano baseado nos PV máximos, sofre por acúmulo de selo dano adicional de 2.5% dos PV máximos do oponente, ou 5% após melhoria. O selo é removido ao ativar."
+        "statSigilMaxHP": "Ao receber dano baseado nos PV máximos, sofre por acúmulo de selo dano adicional de 2.5% dos PV máximos do oponente, ou 5% após melhoria. O selo é removido ao ativar.",
+        "certain": "Durante uma ação, ignora Preguiça, Confusão, Ferimento, Cegueira, Tontura, Depressão e Refluxo e aumenta em 20% o ataque, a cura e a proteção obtida. Consome 1 acúmulo ao ativar; passivas de fim de turno também o consomem.",
+        "protectPierce": "Por acúmulo, {piercePercent}% do ataque adversário atravessa a proteção e o dano recebido pelo efeito Invulnerável aumenta em {invulnerableIncrease}. Máximo de {max} acúmulos. Removido no fim do turno."
       }
     },
     "ko": {
@@ -2213,7 +2224,8 @@
         "vulnerableStatusBoost": "{status} 효과가 {percent}% 증가합니다.",
         "vulnerableSealPassive": "{status}가 활성화되어 있으면 {timing} 패시브를 봉인합니다.",
         "statSigil": "해당 능력치 피해를 받으면 인장 중첩당 상대의 해당 능력치의 20%만큼 추가 피해를 받습니다. 발동 시 인장이 제거됩니다.",
-        "statSigilMaxHP": "최대 HP 기반 피해를 받으면 인장 중첩당 상대 최대 HP의 2.5%(강화 시 5%)만큼 추가 피해를 받습니다. 발동 시 인장이 제거됩니다."
+        "statSigilMaxHP": "최대 HP 기반 피해를 받으면 인장 중첩당 상대 최대 HP의 2.5%(강화 시 5%)만큼 추가 피해를 받습니다. 발동 시 인장이 제거됩니다.",
+        "certain": "한 번의 행동 동안 나태, 혼란, 부상, 실명, 어지러움, 우울, 역류를 무시하고 공격, 회복 및 갑옷 획득량이 20% 증가합니다. 발동 시 1중첩을 소비하며 턴 종료 패시브도 이를 소비합니다."
       }
     },
     "es": {
@@ -2456,7 +2468,9 @@
         "vulnerableStatusBoost": "Aumenta el efecto de {status} un {percent}%.",
         "vulnerableSealPassive": "Si {status} está activo, sella las pasivas de {timing}.",
         "statSigil": "Al recibir daño del atributo correspondiente, sufre por acumulación de sello daño adicional equivalente al 20% del atributo correspondiente del oponente. El sello se elimina al activarse.",
-        "statSigilMaxHP": "Al recibir daño basado en vida máxima, sufre por acumulación de sello daño adicional equivalente al 2.5% de la vida máxima del oponente, o 5% tras mejorar. El sello se elimina al activarse."
+        "statSigilMaxHP": "Al recibir daño basado en vida máxima, sufre por acumulación de sello daño adicional equivalente al 2.5% de la vida máxima del oponente, o 5% tras mejorar. El sello se elimina al activarse.",
+        "certain": "Durante una acción, ignora Pereza, Confusión, Herida, Ceguera, Mareo, Depresión y Reflujo, y aumenta un 20% el ataque, la curación y el escudo obtenido. Consume 1 acumulación al activarse; las pasivas de final de turno también la consumen.",
+        "afterimage": "Aumenta en X las ejecuciones de la próxima habilidad de mano cuyo coste original sea 0 AP o de una habilidad Sobrecargada. X es el número de acumulaciones. Excluye efectos de descartar y recuperar habilidades. Se consume al activarse. Los enemigos ejecutan cualquiera de sus próximas habilidades X veces adicionales."
       }
     },
     "de": {
@@ -2697,7 +2711,11 @@
         "vulnerableStatusBoost": "Erhöht den Effekt {status} um {percent}%.",
         "vulnerableSealPassive": "Wenn {status} aktiv ist, werden passive Fähigkeiten des Typs {timing} versiegelt.",
         "statSigil": "Bei Schaden des entsprechenden Attributs erleidet man pro Siegelstapel zusätzlichen Schaden in Höhe von 20% des entsprechenden gegnerischen Attributs. Das Siegel wird bei Auslösung entfernt.",
-        "statSigilMaxHP": "Bei Schaden basierend auf maximalen HP erleidet man pro Siegelstapel zusätzlichen Schaden in Höhe von 2.5% der maximalen HP des Gegners, verbessert 5%. Das Siegel wird bei Auslösung entfernt."
+        "statSigilMaxHP": "Bei Schaden basierend auf maximalen HP erleidet man pro Siegelstapel zusätzlichen Schaden in Höhe von 2.5% der maximalen HP des Gegners, verbessert 5%. Das Siegel wird bei Auslösung entfernt.",
+        "certain": "Ignoriert für eine Aktion Trägheit, Verwirrung, Verletzung, Blindheit, Schwindel, Depression und Reflux und erhöht Angriff, Heilung und Schildgewinn um 20%. Verbraucht bei Auslösung 1 Stapel; Zugende-Passive verbrauchen ihn ebenfalls.",
+        "confuse": "Angriff, Heilung und Schildgewinn der nächsten Aktion verwenden ein zufälliges Attribut (außer maximalen HP) statt des ursprünglichen Multiplikatorattributs. Maximal {max} Stapel. Bei Auslösung wird 1 Stapel entfernt; Attributkombos bleiben unverändert.",
+        "thunderSigil": "Pro Stapel besteht eine Chance von 3%, dass Paralyse die Paralyseimmunität umgeht. Wird eine Fähigkeit mit dem Element Donner eingesetzt (durch die Fähigkeit selbst oder den Elementstapel der Figur), erleidet man pro Siegelstapel 5% Schaden basierend auf dem stärksten gegnerischen Attribut. Maximal 10 Stapel. Am Zugende entfernt.",
+        "elementSigil": "Pro Stapel besteht eine Chance von 3%, dass {status} die Immunität gegen {status} umgeht. Wird eine Fähigkeit mit dem Element {element} eingesetzt (durch die Fähigkeit selbst oder den Elementstapel der Figur), erleidet man pro Siegelstapel 5% Schaden basierend auf dem stärksten gegnerischen Attribut. Maximal 10 Stapel. Am Zugende entfernt."
       }
     },
     "vi": {
@@ -2941,7 +2959,8 @@
         "vulnerableStatusBoost": "Tăng hiệu ứng {status} thêm {percent}%.",
         "vulnerableSealPassive": "Khi có {status}, phong ấn nội tại kích hoạt vào {timing}.",
         "statSigil": "Khi nhận sát thương theo thuộc tính tương ứng, mỗi tầng ấn gây thêm sát thương bằng 20% thuộc tính tương ứng của đối thủ. Xóa ấn khi kích hoạt.",
-        "statSigilMaxHP": "Khi nhận sát thương dựa trên HP tối đa, mỗi tầng ấn gây thêm sát thương bằng 2.5% HP tối đa của đối thủ, hoặc 5% khi nâng cấp. Xóa ấn khi kích hoạt."
+        "statSigilMaxHP": "Khi nhận sát thương dựa trên HP tối đa, mỗi tầng ấn gây thêm sát thương bằng 2.5% HP tối đa của đối thủ, hoặc 5% khi nâng cấp. Xóa ấn khi kích hoạt.",
+        "certain": "Trong một hành động, bỏ qua Lười biếng, Hỗn loạn, Thương tích, Mù, Choáng váng, Trầm cảm và Trào ngược; tăng 20% tấn công, hồi phục và giáp nhận được. Tiêu hao 1 tầng khi kích hoạt; nội tại cuối lượt cũng tiêu hao hiệu ứng này."
       }
     },
     "id": {
@@ -3185,7 +3204,8 @@
         "vulnerableStatusBoost": "Meningkatkan efek {status} sebesar {percent}%.",
         "vulnerableSealPassive": "Jika {status} aktif, segel pasif dengan waktu pemicu {timing}.",
         "statSigil": "Saat menerima damage atribut yang sesuai, setiap tumpukan sigil menyebabkan damage tambahan sebesar 20% atribut lawan yang sesuai. Sigil dihapus saat terpicu.",
-        "statSigilMaxHP": "Saat menerima damage berdasarkan Max HP, setiap tumpukan sigil menyebabkan damage tambahan sebesar 2.5% Max HP lawan, atau 5% setelah peningkatan. Sigil dihapus saat terpicu."
+        "statSigilMaxHP": "Saat menerima damage berdasarkan Max HP, setiap tumpukan sigil menyebabkan damage tambahan sebesar 2.5% Max HP lawan, atau 5% setelah peningkatan. Sigil dihapus saat terpicu.",
+        "certain": "Selama satu aksi, abaikan Slack, Confuse, Injury, Blind, Dizzy, Depress dan Reflux, serta tingkatkan serangan, pemulihan dan perolehan Protect sebesar 20%. Konsumsi 1 tumpukan saat terpicu; pasif akhir giliran juga mengonsumsinya."
       }
     },
     "ar": {
@@ -3427,7 +3447,10 @@
         "vulnerableStatusBoost": "يزيد تأثير {status} بنسبة {percent}%.",
         "vulnerableSealPassive": "إذا كان {status} نشطًا، تُعطّل المهارات السلبية التي تعمل في {timing}.",
         "statSigil": "عند تلقي ضرر من الخاصية المطابقة، يتلقى ضررًا إضافيًا يعادل 20% من خاصية الخصم المطابقة لكل تراكم ختم. يزال الختم عند التفعيل.",
-        "statSigilMaxHP": "عند تلقي ضرر يعتمد على الحد الأقصى للصحة، يتلقى ضررًا إضافيًا يعادل 2.5% من الحد الأقصى لصحة الخصم لكل تراكم ختم، أو 5% بعد الترقية. يزال الختم عند التفعيل."
+        "statSigilMaxHP": "عند تلقي ضرر يعتمد على الحد الأقصى للصحة، يتلقى ضررًا إضافيًا يعادل 2.5% من الحد الأقصى لصحة الخصم لكل تراكم ختم، أو 5% بعد الترقية. يزال الختم عند التفعيل.",
+        "certain": "يتجاهل خلال إجراء واحد الكسل والارتباك والإصابة والعمى والدوار والاكتئاب والارتجاع، ويزيد الهجوم والشفاء والدرع المكتسب بنسبة 20%. يستهلك تراكمًا واحدًا عند التفعيل؛ وتستهلكه أيضًا المهارات السلبية في نهاية الدور.",
+        "thunderSigil": "لكل تراكم احتمال 3% أن يتجاوز الشلل المناعة ضده. عند استخدام مهارة بعنصر الرعد (من المهارة نفسها أو تراكم عنصر الشخصية)، يتلقى المستخدم ضررًا بنسبة 5% لكل تراكم ختم بناءً على أقوى خاصية للخصم. الحد الأقصى 10 تراكمات. يزال في نهاية الدور.",
+        "elementSigil": "لكل تراكم احتمال 3% أن يتجاوز {status} المناعة ضد {status}. عند استخدام مهارة بعنصر {element} (من المهارة نفسها أو تراكم عنصر الشخصية)، يتلقى المستخدم ضررًا بنسبة 5% لكل تراكم ختم بناءً على أقوى خاصية للخصم. الحد الأقصى 10 تراكمات. يزال في نهاية الدور."
       }
     },
     "tr": {
@@ -3671,7 +3694,8 @@
         "vulnerableStatusBoost": "{status} etkisini %{percent} artırır.",
         "vulnerableSealPassive": "{status} etkinken {timing} pasiflerini mühürler.",
         "statSigil": "İlgili özelliğe dayalı hasar alındığında her mühür yığını için rakibin ilgili özelliğinin %20'si kadar ek hasar alınır. Tetiklendiğinde mühür kaldırılır.",
-        "statSigilMaxHP": "Maks CP'ye dayalı hasar alındığında her mühür yığını için rakibin Maks CP'sinin %2.5'i, yükseltildiğinde %5'i kadar ek hasar alınır. Tetiklendiğinde mühür kaldırılır."
+        "statSigilMaxHP": "Maks CP'ye dayalı hasar alındığında her mühür yığını için rakibin Maks CP'sinin %2.5'i, yükseltildiğinde %5'i kadar ek hasar alınır. Tetiklendiğinde mühür kaldırılır.",
+        "certain": "Bir eylem boyunca Tembellik, Karışıklık, Yaralanma, Körlük, Baş Dönmesi, Depresyon ve Reflü etkilerini yok sayar; saldırı, iyileşme ve zırh kazanımını %20 artırır. Tetiklendiğinde 1 yığın tüketir; tur sonu pasifleri de tüketir."
       }
     }
   }
