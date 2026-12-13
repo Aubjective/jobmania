@@ -337,7 +337,12 @@
         "stat.Agility": "敏捷",
         "stat.Intelligence": "智力",
         "stat.MaxHP": "体力上限",
-        "stat.Protect": "护甲"
+        "stat.Protect": "护甲",
+        "timing.endOfTurn": "回合结束",
+        "timing.afterEachAction": "每个行动之后",
+        "skill.elementInfusion": "附加元素",
+        "ui.mechanicDetailsPending": "机制详情待确认。",
+        "mechanic.chargeMaster": "蓄力大师"
       },
       "mechanicNames": {
         "Protect": "护甲",
@@ -415,7 +420,8 @@
         "MaxHP Sigil": "体力上限印记",
         "Protective Heal": "保护型恢复",
         "Offensive Heal": "输出型恢复",
-        "Chronocharge": "时光累计"
+        "Chronocharge": "时光累计",
+        "Charge Master": "蓄力大师"
       },
       "nameTemplates": {
         "element": "{element}元素",
@@ -577,7 +583,12 @@
         "stat.Agility": "敏捷",
         "stat.Intelligence": "智力",
         "stat.MaxHP": "體力上限",
-        "stat.Protect": "護甲"
+        "stat.Protect": "護甲",
+        "timing.endOfTurn": "回合結束",
+        "timing.afterEachAction": "每個行動之後",
+        "skill.elementInfusion": "附加元素",
+        "ui.mechanicDetailsPending": "機制詳情待確認。",
+        "mechanic.chargeMaster": "蓄力大師"
       },
       "mechanicNames": {
         "Protect": "護甲",
@@ -655,7 +666,8 @@
         "MaxHP Sigil": "體力上限印記",
         "Protective Heal": "保護型恢復",
         "Offensive Heal": "輸出型恢復",
-        "Chronocharge": "時光累計"
+        "Chronocharge": "時光累計",
+        "Charge Master": "蓄力大師"
       },
       "nameTemplates": {
         "element": "{element}元素",
@@ -816,7 +828,13 @@
         "stat.Agility": "敏捷",
         "stat.Intelligence": "知力",
         "stat.MaxHP": "最大HP",
-        "stat.Protect": "シールド"
+        "stat.Protect": "シールド",
+        "timing.endOfTurn": "ターン終了時",
+        "timing.afterEachAction": "各行動後",
+        "skill.elementInfusion": "元素付与",
+        "ui.mechanicDetailsPending": "効果の詳細は確認中。",
+        "mechanic.protectPierce": "シールド貫通",
+        "mechanic.chargeMaster": "チャージマスター"
       },
       "mechanicNames": {
         "Protect": "シールド",
@@ -882,7 +900,9 @@
         "Intelligence Action Buff": "知 行動バフ",
         "Intelligence Action Debuff": "知 行動デバフ",
         "Max HP Action Buff": "体力最大値 行動バフ",
-        "Max HP Action Debuff": "体力最大値 行動デバフ"
+        "Max HP Action Debuff": "体力最大値 行動デバフ",
+        "Protect Pierce": "シールド貫通",
+        "Charge Master": "チャージマスター"
       },
       "nameTemplates": {
         "element": "{element} 元素",
@@ -1037,7 +1057,13 @@
         "stat.Agility": "Ловкость",
         "stat.Intelligence": "Интеллект",
         "stat.MaxHP": "Макс. ОЗ",
-        "stat.Protect": "Броня"
+        "stat.Protect": "Броня",
+        "timing.endOfTurn": "конец хода",
+        "timing.afterEachAction": "после каждого действия",
+        "skill.elementInfusion": "наделение элементом",
+        "ui.mechanicDetailsPending": "Описание механики уточняется.",
+        "mechanic.protectPierce": "Пробивание брони",
+        "mechanic.chargeMaster": "Мастер заряда"
       },
       "mechanicNames": {
         "Protect": "Броня",
@@ -1103,7 +1129,9 @@
         "Intelligence Action Buff": "Интеллект: бафф действия",
         "Intelligence Action Debuff": "Интеллект: дебафф действия",
         "Max HP Action Buff": "Макс ХП: бафф действия",
-        "Max HP Action Debuff": "Макс ХП: дебафф действия"
+        "Max HP Action Debuff": "Макс ХП: дебафф действия",
+        "Protect Pierce": "Пробивание брони",
+        "Charge Master": "Мастер заряда"
       },
       "nameTemplates": {
         "element": "Стихия {element}",
@@ -1258,7 +1286,13 @@
         "stat.Agility": "Agilité",
         "stat.Intelligence": "Intelligence",
         "stat.MaxHP": "PV max",
-        "stat.Protect": "Protection"
+        "stat.Protect": "Protection",
+        "timing.endOfTurn": "fin du tour",
+        "timing.afterEachAction": "après chaque action",
+        "skill.elementInfusion": "imprégnation élémentaire",
+        "ui.mechanicDetailsPending": "Détails de la mécanique à confirmer.",
+        "mechanic.protectPierce": "Perforation de protection",
+        "mechanic.chargeMaster": "Maître de charge"
       },
       "mechanicNames": {
         "Protect": "Protection",
@@ -1324,7 +1358,9 @@
         "Intelligence Action Buff": "Buff Action Intelligence",
         "Intelligence Action Debuff": "Debuff Action Intelligence",
         "Max HP Action Buff": "Buff Action HP Max",
-        "Max HP Action Debuff": "Debuff Action HP Max"
+        "Max HP Action Debuff": "Debuff Action HP Max",
+        "Protect Pierce": "Perforation de protection",
+        "Charge Master": "Maître de charge"
       },
       "nameTemplates": {
         "element": "Elément {element}",
@@ -1478,7 +1514,13 @@
         "stat.Agility": "Agilità",
         "stat.Intelligence": "Intelligenza",
         "stat.MaxHP": "PV max",
-        "stat.Protect": "Protezione"
+        "stat.Protect": "Protezione",
+        "timing.endOfTurn": "fine del turno",
+        "timing.afterEachAction": "dopo ogni azione",
+        "skill.elementInfusion": "infusione elementale",
+        "ui.mechanicDetailsPending": "Dettagli della meccanica da confermare.",
+        "mechanic.protectPierce": "Perforazione della protezione",
+        "mechanic.chargeMaster": "Maestro della carica"
       },
       "mechanicNames": {
         "Protect": "Protezione",
@@ -1544,7 +1586,9 @@
         "Intelligence Action Buff": "Miglioria dell'Azione di Intelligenza",
         "Intelligence Action Debuff": "Debolezza dell'Azione di Intelligenza",
         "Max HP Action Buff": "Miglioria dell'Azione di PV Mas.",
-        "Max HP Action Debuff": "Debolezza dell'Azione di PV Mas."
+        "Max HP Action Debuff": "Debolezza dell'Azione di PV Mas.",
+        "Protect Pierce": "Perforazione della protezione",
+        "Charge Master": "Maestro della carica"
       },
       "nameTemplates": {
         "element": "Elemento di {element}",
@@ -1698,7 +1742,13 @@
         "stat.Agility": "Agilidade",
         "stat.Intelligence": "Inteligência",
         "stat.MaxHP": "PV máximo",
-        "stat.Protect": "Proteção"
+        "stat.Protect": "Proteção",
+        "timing.endOfTurn": "fim do turno",
+        "timing.afterEachAction": "após cada ação",
+        "skill.elementInfusion": "infusão elemental",
+        "ui.mechanicDetailsPending": "Detalhes da mecânica a confirmar.",
+        "mechanic.protectPierce": "Perfuração de proteção",
+        "mechanic.chargeMaster": "Mestre da carga"
       },
       "mechanicNames": {
         "Protect": "Proteção",
@@ -1764,7 +1814,9 @@
         "Intelligence Action Buff": "Buff de Ação de Inteligência",
         "Intelligence Action Debuff": "Debuff de Ação de Inteligência",
         "Max HP Action Buff": "Buff de Ação de PV Máx",
-        "Max HP Action Debuff": "Debuff de Ação de PV Máx"
+        "Max HP Action Debuff": "Debuff de Ação de PV Máx",
+        "Protect Pierce": "Perfuração de proteção",
+        "Charge Master": "Mestre da carga"
       },
       "nameTemplates": {
         "element": "Elemento de {element}",
@@ -1918,7 +1970,13 @@
         "stat.Agility": "민첩",
         "stat.Intelligence": "지능",
         "stat.MaxHP": "최대 HP",
-        "stat.Protect": "갑옷"
+        "stat.Protect": "갑옷",
+        "timing.endOfTurn": "턴 종료",
+        "timing.afterEachAction": "각 행동 후",
+        "skill.elementInfusion": "원소 부여",
+        "ui.mechanicDetailsPending": "효과 세부 정보 확인 중.",
+        "mechanic.protectPierce": "갑옷 관통",
+        "mechanic.chargeMaster": "충전 마스터"
       },
       "mechanicNames": {
         "Protect": "갑옷",
@@ -1984,7 +2042,9 @@
         "Intelligence Action Buff": "지능마이크로 이득",
         "Intelligence Action Debuff": "지능마이크로 이득",
         "Max HP Action Buff": "최대HP마이크로 이득",
-        "Max HP Action Debuff": "최대HP마이크로 이득"
+        "Max HP Action Debuff": "최대HP마이크로 이득",
+        "Protect Pierce": "갑옷 관통",
+        "Charge Master": "충전 마스터"
       },
       "nameTemplates": {
         "element": "{element} 원소",
@@ -2139,7 +2199,13 @@
         "stat.Agility": "Agilidad",
         "stat.Intelligence": "Inteligencia",
         "stat.MaxHP": "Vida máxima",
-        "stat.Protect": "Escudo"
+        "stat.Protect": "Escudo",
+        "timing.endOfTurn": "fin del turno",
+        "timing.afterEachAction": "después de cada acción",
+        "skill.elementInfusion": "infusión elemental",
+        "ui.mechanicDetailsPending": "Detalles de la mecánica pendientes de confirmación.",
+        "mechanic.protectPierce": "Perforación de escudo",
+        "mechanic.chargeMaster": "Maestro de carga"
       },
       "mechanicNames": {
         "Protect": "Escudo",
@@ -2205,7 +2271,9 @@
         "Intelligence Action Buff": "Mejorar Acción Inteligencia",
         "Intelligence Action Debuff": "Debilitar Acción Inteligencia",
         "Max HP Action Buff": "Mejorar Acción V.Máx",
-        "Max HP Action Debuff": "Debilitar Acción V.Máx"
+        "Max HP Action Debuff": "Debilitar Acción V.Máx",
+        "Protect Pierce": "Perforación de escudo",
+        "Charge Master": "Maestro de carga"
       },
       "nameTemplates": {
         "element": "Elemento {element}",
@@ -2359,7 +2427,13 @@
         "stat.Agility": "Geschicklichkeit",
         "stat.Intelligence": "Intelligenz",
         "stat.MaxHP": "Max. HP",
-        "stat.Protect": "Schild"
+        "stat.Protect": "Schild",
+        "timing.endOfTurn": "Zugende",
+        "timing.afterEachAction": "nach jeder Aktion",
+        "skill.elementInfusion": "Elementinfusion",
+        "ui.mechanicDetailsPending": "Mechanikdetails noch nicht bestätigt.",
+        "mechanic.protectPierce": "Schilddurchdringung",
+        "mechanic.chargeMaster": "Aufladungsmeister"
       },
       "mechanicNames": {
         "Protect": "Schild",
@@ -2425,7 +2499,9 @@
         "Intelligence Action Buff": "Intelligenz Aktionsbuff",
         "Intelligence Action Debuff": "Intelligenz Aktionsdebuff",
         "Max HP Action Buff": "Max HP Aktionsbuff",
-        "Max HP Action Debuff": "Max HP Aktionsdebuff"
+        "Max HP Action Debuff": "Max HP Aktionsdebuff",
+        "Protect Pierce": "Schilddurchdringung",
+        "Charge Master": "Aufladungsmeister"
       },
       "nameTemplates": {
         "element": "{element} Element",
@@ -2577,7 +2653,13 @@
         "stat.Agility": "Nhanh nhẹn",
         "stat.Intelligence": "Trí tuệ",
         "stat.MaxHP": "HP tối đa",
-        "stat.Protect": "Giáp"
+        "stat.Protect": "Giáp",
+        "timing.endOfTurn": "cuối lượt",
+        "timing.afterEachAction": "sau mỗi hành động",
+        "skill.elementInfusion": "truyền nguyên tố",
+        "ui.mechanicDetailsPending": "Chi tiết cơ chế đang chờ xác nhận.",
+        "mechanic.protectPierce": "Xuyên giáp",
+        "mechanic.chargeMaster": "Bậc thầy tích lực"
       },
       "mechanicNames": {
         "Protect": "Giáp",
@@ -2643,7 +2725,9 @@
         "Intelligence Action Buff": "Buff Hành Động Trí Tuệ",
         "Intelligence Action Debuff": "Debuff Hành Động Trí Tuệ",
         "Max HP Action Buff": "Buff Hành Động Max HP",
-        "Max HP Action Debuff": "Debuff Hành Động Max HP"
+        "Max HP Action Debuff": "Debuff Hành Động Max HP",
+        "Protect Pierce": "Xuyên giáp",
+        "Charge Master": "Bậc thầy tích lực"
       },
       "nameTemplates": {
         "element": "Nguyên Tố {element}",
@@ -2798,7 +2882,13 @@
         "stat.Agility": "Kelincahan",
         "stat.Intelligence": "Kecerdasan",
         "stat.MaxHP": "Max HP",
-        "stat.Protect": "Protect"
+        "stat.Protect": "Protect",
+        "timing.endOfTurn": "akhir giliran",
+        "timing.afterEachAction": "setelah setiap aksi",
+        "skill.elementInfusion": "infusi elemen",
+        "ui.mechanicDetailsPending": "Detail mekanik menunggu konfirmasi.",
+        "mechanic.protectPierce": "Penetrasi Protect",
+        "mechanic.chargeMaster": "Master Charge"
       },
       "mechanicNames": {
         "Protect": "Protect",
@@ -2864,7 +2954,9 @@
         "Intelligence Action Buff": "Intelligence Action Buff",
         "Intelligence Action Debuff": "Intelligence Action Buff",
         "Max HP Action Buff": "Max HP Action Buff",
-        "Max HP Action Debuff": "Max HP Action Buff"
+        "Max HP Action Debuff": "Max HP Action Buff",
+        "Protect Pierce": "Penetrasi Protect",
+        "Charge Master": "Master Charge"
       },
       "nameTemplates": {
         "element": "{element} Element",
@@ -3019,7 +3111,13 @@
         "stat.Agility": "الرشاقة",
         "stat.Intelligence": "الذكاء",
         "stat.MaxHP": "الحد الأقصى للصحة",
-        "stat.Protect": "الدرع"
+        "stat.Protect": "الدرع",
+        "timing.endOfTurn": "نهاية الدور",
+        "timing.afterEachAction": "بعد كل إجراء",
+        "skill.elementInfusion": "إضفاء العنصر",
+        "ui.mechanicDetailsPending": "تفاصيل الآلية بانتظار التأكيد.",
+        "mechanic.protectPierce": "اختراق الدرع",
+        "mechanic.chargeMaster": "خبير الشحن"
       },
       "mechanicNames": {
         "Protect": "الدرع",
@@ -3085,7 +3183,9 @@
         "Intelligence Action Buff": "بوف التصرف الذكاء",
         "Intelligence Action Debuff": "ديبوف التصرف الذكاء",
         "Max HP Action Buff": "بوف التصرف نقاط الصحة",
-        "Max HP Action Debuff": "ديبوف التصرف نقاط الصحة"
+        "Max HP Action Debuff": "ديبوف التصرف نقاط الصحة",
+        "Protect Pierce": "اختراق الدرع",
+        "Charge Master": "خبير الشحن"
       },
       "nameTemplates": {
         "element": "عنصر {element}",
@@ -3238,7 +3338,13 @@
         "stat.Agility": "Çeviklik",
         "stat.Intelligence": "Zekâ",
         "stat.MaxHP": "Maks CP",
-        "stat.Protect": "Zırh"
+        "stat.Protect": "Zırh",
+        "timing.endOfTurn": "tur sonu",
+        "timing.afterEachAction": "her eylemden sonra",
+        "skill.elementInfusion": "element aşılama",
+        "ui.mechanicDetailsPending": "Mekanik ayrıntıları doğrulama bekliyor.",
+        "mechanic.protectPierce": "Zırh delme",
+        "mechanic.chargeMaster": "Şarj ustası"
       },
       "mechanicNames": {
         "Protect": "Zırh",
@@ -3304,7 +3410,9 @@
         "Intelligence Action Buff": "Zeka Aksiyon Güçlendirmesi",
         "Intelligence Action Debuff": "Zeka Aksiyon Zayıflatması",
         "Max HP Action Buff": "Maks CP Aksiyon Güçlendirmesi",
-        "Max HP Action Debuff": "Maks CP Aksiyon Zayıflatması"
+        "Max HP Action Debuff": "Maks CP Aksiyon Zayıflatması",
+        "Protect Pierce": "Zırh delme",
+        "Charge Master": "Şarj ustası"
       },
       "nameTemplates": {
         "element": "{element} Elementi",
