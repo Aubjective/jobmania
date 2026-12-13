@@ -1,7 +1,7 @@
 // Jobmania Wiki - Ability / Passive Description Renderer
-// English descriptions resolve live from SkillUnit source JSON through
+// All languages resolve live from SkillUnit source JSON through
 // skillunit.js + mechanics.js. Existing localisation JSON remains the
-// fallback/source for translated pages.
+// fallback only for entries without structured SkillUnits.
 (function () {
     'use strict';
 
@@ -243,35 +243,28 @@
         return formatted.join(' ');
     }
 
-    async function getLiveEnglishLines(cat, key) {
+    async function getDescriptionLines(cat, key) {
         const engine = await ensureRuntime();
-        if (!engine?.resolveEntry) return [];
-
         const sourceMap = await ensureSkillUnitSource(cat);
         const entry = sourceMap.get(key);
+        const locale = getMechanicsLocale();
+        const stored = getLocalisedDescriptionLines(getDescriptionEntry(cat, key));
         const lines = [];
-
-        if (entry) {
-            const result = engine.resolveEntry(entry, { kind: cat === 'passives' ? 'passive' : 'ability' });
-            lines.push(...cleanLines(result?.descriptions || []));
+        if (engine?.resolveEntry && entry?.SkillUnits?.length) {
+            const result = engine.resolveEntry(entry, {
+                kind: cat === 'passives' ? 'passive' : 'ability', locale
+            });
+            for (const unit of result.units) {
+                if (unit.resolved) lines.push(unit.text);
+                else lines.push(`[${unit.SkillUnit} · ${unit.Effect} · ${unit.Multiplier} — ${window.JOBMANIA_T?.('Description pending verification', 'Description pending verification') || 'Description pending verification'}]`);
+            }
+        } else {
+            // Legacy text is only used when no structured source exists.
+            lines.push(...stored);
         }
-
         const tagLine = await getApplyTagLine(cat, key);
-        if (tagLine) lines.push(tagLine);
-        return lines;
-    }
-
-    async function getDescriptionLines(cat, key) {
-        const locale = String(window.JOBMANIA_LOCALE || 'en').toLowerCase();
-        if (locale === 'en') {
-            const live = await getLiveEnglishLines(cat, key);
-            if (live.length) return live;
-        }
-        const translated = getLocalisedDescriptionLines(getDescriptionEntry(cat, key));
-        if (translated.length) return translated;
-        // New SkillUnits may not have translated description rows yet.
-        // Fall back to their source-derived English effects, never invented translations.
-        return getLiveEnglishLines(cat, key);
+        if (tagLine && !lines.includes(tagLine)) lines.push(tagLine);
+        return cleanLines(lines);
     }
 
     function ensureMechanicStyles() {
