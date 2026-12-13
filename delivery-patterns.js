@@ -76,8 +76,8 @@
       const effects = family?.effects || {};
       for (const rule of family?.rules || []) {
         for (const effect of Object.keys(effects)) {
-          target.registerRule(rule.kind, rule.skillUnit, effect, ({ Multiplier }) => {
-            return describe(rule.kind, rule.skillUnit, effect, Multiplier, root.JOBMANIA_LOCALE || 'en');
+          target.registerRule(rule.kind, rule.skillUnit, effect, ({ Multiplier }, options = {}) => {
+            return describe(rule.kind, rule.skillUnit, effect, Multiplier, options.locale || root.JOBMANIA_LOCALE || 'en');
           });
         }
       }
