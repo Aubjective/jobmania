@@ -102,7 +102,10 @@
 
   function getLocaleBlock(locale) {
     const key = normalizeLocale(locale);
-    return localisationData?.locales?.[key] || localisationData?.locales?.en || null;
+    const base = localisationData?.locales?.en;
+    const selected = localisationData?.locales?.[key];
+    if (!base || !selected || key === 'en') return selected || base || null;
+    return Object.fromEntries(Object.entries(base).map(([section, values]) => [section, { ...values, ...selected[section] }]));
   }
 
   function localizeTerm(termKey, locale, fallback) {
