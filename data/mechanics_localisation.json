@@ -90,7 +90,14 @@
         "mechanic.focusEnergy": "Focus Energy",
         "mechanic.chronocharge": "Chronocharge",
         "mechanic.certain": "Certain",
-        "mechanic.afterimage": "Afterimage"
+        "mechanic.afterimage": "Afterimage",
+        "actor.enemy": "enemies",
+        "actor.player": "players",
+        "stat.Strength": "Strength",
+        "stat.Agility": "Agility",
+        "stat.Intelligence": "Intelligence",
+        "stat.MaxHP": "Max HP",
+        "stat.Protect": "Protect"
       },
       "mechanicNames": {
         "Strength Buff": "Strength Buff",
@@ -233,7 +240,10 @@
         "focusEnergy": "The damage and healing of this skill is increased by {percent}% for each distinct buff on self. (Max {max} buffs / upgraded {upgradeMax} buffs.)",
         "chronocharge": "The damage and healing of this skill is increased by {percent}% for every turn that has passed. (Max {max}/upgrade {upgradeMax} stacks)",
         "certain": "For one action, user can learn the following Slack, Confuse, Injury, Blind, Dizzy, Depress, Reflux and get a 20% boost on attack, healing and protect gain. (Remove 1 stack on trigger. [End-of-Turn] passives will also consume this buff)",
-        "afterimage": "Increase the number of uses of the next originally 0 AP cost ability on hand or Overloaded ability by X times. (X is the number of stacks. Excluding discard and recover ability effect. Consumed on activation. Enemy monster will use any of its next ability X more times)"
+        "afterimage": "Increase the number of uses of the next originally 0 AP cost ability on hand or Overloaded ability by X times. (X is the number of stacks. Excluding discard and recover ability effect. Consumed on activation. Enemy monster will use any of its next ability X more times)",
+        "calculatedDamage": "Deal {value} damage based on {stat}.",
+        "calculatedHeal": "Recover HP equal to {value} of {stat}.",
+        "calculatedProtect": "Gain Protect equal to {value} of {stat}."
       }
     },
     "zh-CN": {
@@ -320,7 +330,14 @@
         "status.dizzy": "眩晕",
         "status.blind": "盲目",
         "status.depress": "抑郁",
-        "mechanic.maxhpSigil": "体力上限印记"
+        "mechanic.maxhpSigil": "体力上限印记",
+        "actor.enemy": "敌方",
+        "actor.player": "玩家",
+        "stat.Strength": "力量",
+        "stat.Agility": "敏捷",
+        "stat.Intelligence": "智力",
+        "stat.MaxHP": "体力上限",
+        "stat.Protect": "护甲"
       },
       "mechanicNames": {
         "Protect": "护甲",
@@ -463,7 +480,10 @@
         "gambleToken": "如有{doubleThreshold}层或以上的叠加, 下一个赌博技能的发动次数乘以{doubleMultiplier}。发动次数x{tripleMultiplier}如果有{tripleThreshold}层叠加。(发动后消耗)",
         "preparation": "此技能名每回合只能使用一次。如果此技能是英雄的主动技能时, 延长1回合的冷却时间。",
         "pureElement": "增加持有的元素数量, 否则随机获得火, 水, 雷, 土, 风, 光或暗元素。",
-        "afterimage": "将下一次超载技能或手中的 0AP技能的使用次数增加X次（X是叠加数目。不包括弃牌与收回技能效果。发动后消耗。敌人将增加任何下一个技能的使用次数）"
+        "afterimage": "将下一次超载技能或手中的 0AP技能的使用次数增加X次（X是叠加数目。不包括弃牌与收回技能效果。发动后消耗。敌人将增加任何下一个技能的使用次数）",
+        "calculatedDamage": "对敌方造成基于{stat}的{value}伤害。",
+        "calculatedHeal": "恢复相当于{stat}{value}的体力。",
+        "calculatedProtect": "获得相当于{stat}{value}的护甲。"
       }
     },
     "zh-TW": {
@@ -550,7 +570,14 @@
         "status.dizzy": "眩暈",
         "status.blind": "盲目",
         "status.depress": "抑鬱",
-        "mechanic.maxhpSigil": "體力上限印記"
+        "mechanic.maxhpSigil": "體力上限印記",
+        "actor.enemy": "敵方",
+        "actor.player": "玩家",
+        "stat.Strength": "力量",
+        "stat.Agility": "敏捷",
+        "stat.Intelligence": "智力",
+        "stat.MaxHP": "體力上限",
+        "stat.Protect": "護甲"
       },
       "mechanicNames": {
         "Protect": "護甲",
@@ -693,7 +720,10 @@
         "gambleToken": "如有{doubleThreshold}層或以上的疊加, 下一個賭博技能的發動次數乘以{doubleMultiplier}。發動次數x{tripleMultiplier}如果有{tripleThreshold}層疊加。(發動後消耗)",
         "preparation": "此技能名稱每回合只能使用一次。如果此技能是英雄的主動技能時, 延長1回合的冷卻時間。",
         "pureElement": "增加持有的元素數量, 否則隨機獲得火, 水, 雷, 土, 風, 光或暗元素。",
-        "afterimage": "將下一次超載技能或手中的 0AP技能的使用次數增加X次（X是疊加數目。不包括棄牌與收回技能效果。發動後消耗。敵人將增加任何下一個技能的使用次數）"
+        "afterimage": "將下一次超載技能或手中的 0AP技能的使用次數增加X次（X是疊加數目。不包括棄牌與收回技能效果。發動後消耗。敵人將增加任何下一個技能的使用次數）",
+        "calculatedDamage": "對敵方造成基於{stat}的{value}傷害。",
+        "calculatedHeal": "恢復相當於{stat}{value}的體力。",
+        "calculatedProtect": "獲得相當於{stat}{value}的護甲。"
       }
     },
     "ja": {
@@ -779,7 +809,14 @@
         "mechanic.intelligenceActionBuff": "知 行動バフ",
         "mechanic.intelligenceActionDebuff": "知 行動デバフ",
         "mechanic.maxHPActionBuff": "体力最大値 行動バフ",
-        "mechanic.maxHPActionDebuff": "体力最大値 行動デバフ"
+        "mechanic.maxHPActionDebuff": "体力最大値 行動デバフ",
+        "actor.enemy": "敵",
+        "actor.player": "プレイヤー",
+        "stat.Strength": "筋力",
+        "stat.Agility": "敏捷",
+        "stat.Intelligence": "知力",
+        "stat.MaxHP": "最大HP",
+        "stat.Protect": "シールド"
       },
       "mechanicNames": {
         "Protect": "シールド",
@@ -904,7 +941,10 @@
         "afterimage": "次に使う、元のAPコストが0の手札スキル、またはオーバーロードスキルの発動回数をX回増やす。Xはスタック数。（スキルを捨てる・回収する効果は除く。発動時に消費。敵の場合は次の任意のスキルをX回追加で使う。）",
         "protectPierce": "毎スタック、敵の攻撃の{piercePercent}%がシールドを貫き、無敵によって受けるダメージが{invulnerableIncrease}増加する。（重ねがけ上限{max}。ターン終了時リムーブされる）",
         "rage": "敵にダメージを与えるたびに、バフを1スタック獲得する。1スタックごとに与えるダメージが{perStackPercent}%増加する。（ターン終了時に解除。増加量の上限は{baseCapPercent}%、{name}が{threshold}スタック以上ある場合は{enhancedCapPercent}%。）",
-        "instinct": "直接ダメージを受けるたびに、バフを1スタック獲得する。1スタックごとに受ける直接ダメージを{perStackPercent}%軽減する。（ターン開始時に解除。軽減量の上限は{baseCapPercent}%、{name}が{threshold}スタック以上ある場合は{enhancedCapPercent}%。）"
+        "instinct": "直接ダメージを受けるたびに、バフを1スタック獲得する。1スタックごとに受ける直接ダメージを{perStackPercent}%軽減する。（ターン開始時に解除。軽減量の上限は{baseCapPercent}%、{name}が{threshold}スタック以上ある場合は{enhancedCapPercent}%。）",
+        "calculatedDamage": "{stat}の{value}に相当するダメージを与える。",
+        "calculatedHeal": "{stat}の{value}に相当するHPを回復する。",
+        "calculatedProtect": "{stat}の{value}に相当するシールドを獲得する。"
       }
     },
     "ru": {
@@ -990,7 +1030,14 @@
         "mechanic.intelligenceActionBuff": "Интеллект: бафф действия",
         "mechanic.intelligenceActionDebuff": "Интеллект: дебафф действия",
         "mechanic.maxHPActionBuff": "Макс ХП: бафф действия",
-        "mechanic.maxHPActionDebuff": "Макс ХП: дебафф действия"
+        "mechanic.maxHPActionDebuff": "Макс ХП: дебафф действия",
+        "actor.enemy": "враги",
+        "actor.player": "игроки",
+        "stat.Strength": "Сила",
+        "stat.Agility": "Ловкость",
+        "stat.Intelligence": "Интеллект",
+        "stat.MaxHP": "Макс. ОЗ",
+        "stat.Protect": "Броня"
       },
       "mechanicNames": {
         "Protect": "Броня",
@@ -1115,7 +1162,10 @@
         "afterimage": "Увеличивает число применений следующего навыка с руки с исходной стоимостью 0 ОД или навыка типа «Перегрузка» на X, где X равен числу стеков. (Не включает эффекты сброса и возврата навыков. Расходуется при активации. Враг применяет любой следующий навык ещё X раз.)",
         "protectPierce": "За каждый стек, {piercePercent}% урона от атаки противника пробивают сквозь Броня, а урон по Неуязвимость увеличивается на {invulnerableIncrease} . (Макс {max} стека. Действует до конца хода)",
         "rage": "Накладывает стек бафф за каждый урон по противнику. Увеличивает урон на {perStackPercent}% за стек. (Действует до конца хода. Предел увеличения урона {baseCapPercent}% / {enhancedCapPercent}%, если стеков {name} больше, или равно {threshold} ).",
-        "instinct": "Каждый случай получения прямого урона даёт стек баффа. Каждый стек снижает входящий прямой урон на {perStackPercent}%. (Удаляется в начале хода. Предел снижения: {baseCapPercent}%, либо {enhancedCapPercent}%, если есть не менее {threshold} стеков «{name}».)"
+        "instinct": "Каждый случай получения прямого урона даёт стек баффа. Каждый стек снижает входящий прямой урон на {perStackPercent}%. (Удаляется в начале хода. Предел снижения: {baseCapPercent}%, либо {enhancedCapPercent}%, если есть не менее {threshold} стеков «{name}».)",
+        "calculatedDamage": "Наносит урон в размере {value} от показателя «{stat}».",
+        "calculatedHeal": "Восстанавливает ОЗ в размере {value} от показателя «{stat}».",
+        "calculatedProtect": "Даёт броню в размере {value} от показателя «{stat}»."
       }
     },
     "fr": {
@@ -1201,7 +1251,14 @@
         "mechanic.intelligenceActionBuff": "Buff Action Intelligence",
         "mechanic.intelligenceActionDebuff": "Debuff Action Intelligence",
         "mechanic.maxHPActionBuff": "Buff Action HP Max",
-        "mechanic.maxHPActionDebuff": "Debuff Action HP Max"
+        "mechanic.maxHPActionDebuff": "Debuff Action HP Max",
+        "actor.enemy": "ennemis",
+        "actor.player": "joueurs",
+        "stat.Strength": "Force",
+        "stat.Agility": "Agilité",
+        "stat.Intelligence": "Intelligence",
+        "stat.MaxHP": "PV max",
+        "stat.Protect": "Protection"
       },
       "mechanicNames": {
         "Protect": "Protection",
@@ -1325,7 +1382,10 @@
         "afterimage": "Augmente le nombre d'utilisations d'une compétence à coût initial de 0 PA en main ou d'une compétence Surchargé de X fois (X est le nombre de stacks) (Exclu les effets de défausse et récupération. Consommé sur activation. Les monstres ennemis utiliseront leur prochaine compétence X fois supplémentaires.)",
         "protectPierce": "Pour chaque stack, {piercePercent}% de l'attaque ennemie perçera à travers la Protection, et les dégats reçus sur le buff Invulnérable augmente de {invulnerableIncrease} . (Max {max} stacks. Retirées à la fin du tour.)",
         "rage": "Pour chaque instance de dégats infligée à l'ennemi, gagnez un buff : Pour chaque stack, boost les dégats infligés de {perStackPercent}% . (Retirées à la fin du tour. Le boost de dégats à une limite de {baseCapPercent}% / {enhancedCapPercent}% si égal ou supérieur à {threshold} {name} stacks.)",
-        "instinct": "Pour chaque instance de dégats subie, gagnez un buff : Pour chaque stack, réduit les dégats reçus de {perStackPercent}% . (Retirées au début du tour. La réduction de dégats à une limite de {baseCapPercent}% / {enhancedCapPercent}% si égal ou supérieur à {threshold} {name} stacks.)"
+        "instinct": "Pour chaque instance de dégats subie, gagnez un buff : Pour chaque stack, réduit les dégats reçus de {perStackPercent}% . (Retirées au début du tour. La réduction de dégats à une limite de {baseCapPercent}% / {enhancedCapPercent}% si égal ou supérieur à {threshold} {name} stacks.)",
+        "calculatedDamage": "Inflige des dégâts équivalents à {value} de la statistique {stat}.",
+        "calculatedHeal": "Récupère des PV équivalents à {value} de la statistique {stat}.",
+        "calculatedProtect": "Gagne une protection équivalente à {value} de la statistique {stat}."
       }
     },
     "it": {
@@ -1411,7 +1471,14 @@
         "mechanic.intelligenceActionBuff": "Miglioria dell'Azione di Intelligenza",
         "mechanic.intelligenceActionDebuff": "Debolezza dell'Azione di Intelligenza",
         "mechanic.maxHPActionBuff": "Miglioria dell'Azione di PV Mas.",
-        "mechanic.maxHPActionDebuff": "Debolezza dell'Azione di PV Mas."
+        "mechanic.maxHPActionDebuff": "Debolezza dell'Azione di PV Mas.",
+        "actor.enemy": "nemici",
+        "actor.player": "giocatori",
+        "stat.Strength": "Forza",
+        "stat.Agility": "Agilità",
+        "stat.Intelligence": "Intelligenza",
+        "stat.MaxHP": "PV max",
+        "stat.Protect": "Protezione"
       },
       "mechanicNames": {
         "Protect": "Protezione",
@@ -1535,7 +1602,10 @@
         "pureElement": "Aumenta la carica degli elementi esistenti o guadagna un elemento casuale tra Fuoco, Acqua, Tuono, Terra, Vento, Luce o Oscurità.",
         "afterimage": "Aumenta il numero di utilizzi della prossima abilità con il costo originale di 0 PA o abilità Sovraccarico di X volte. (X è il numero di cariche. Questo effetto non include abilità con effetto di scarto e recupero di \"carte\". Consumato all'attivazione. Quando usate dagli avversari, questa abilità aumenta l'utilizzo della tua prossima abilità utilizzata X volte.)",
         "rage": "Ad ogni istanza di danni causati al proprio avversario, guadagna il seguente Miglioria: Ad ogni carica accumulata, potenzia il tuo danno di {perStackPercent}%. (Rimosso al termine del turno. Il potenziamento del danno è limitato a {baseCapPercent}%. Il limite è aumentato a {enhancedCapPercent}% se l'utente ha più di {threshold} cariche di {name}.)",
-        "instinct": "Ad ogni istanza di danni ricevuti, guadagna il seguente Miglioria: Ad ogni carica accumulata, riduci il danno ricevuto di {perStackPercent}%. (Rimosso al termine del turno. La riduzione del danno è limitata a {baseCapPercent}%. Il limite è aumentato a {enhancedCapPercent}% se l'utente ha più di {threshold} cariche di {name}.)"
+        "instinct": "Ad ogni istanza di danni ricevuti, guadagna il seguente Miglioria: Ad ogni carica accumulata, riduci il danno ricevuto di {perStackPercent}%. (Rimosso al termine del turno. La riduzione del danno è limitata a {baseCapPercent}%. Il limite è aumentato a {enhancedCapPercent}% se l'utente ha più di {threshold} cariche di {name}.)",
+        "calculatedDamage": "Infligge danni pari al {value} di {stat}.",
+        "calculatedHeal": "Recupera PV pari al {value} di {stat}.",
+        "calculatedProtect": "Ottiene protezione pari al {value} di {stat}."
       }
     },
     "pt": {
@@ -1621,7 +1691,14 @@
         "mechanic.intelligenceActionBuff": "Buff de Ação de Inteligência",
         "mechanic.intelligenceActionDebuff": "Debuff de Ação de Inteligência",
         "mechanic.maxHPActionBuff": "Buff de Ação de PV Máx",
-        "mechanic.maxHPActionDebuff": "Debuff de Ação de PV Máx"
+        "mechanic.maxHPActionDebuff": "Debuff de Ação de PV Máx",
+        "actor.enemy": "inimigos",
+        "actor.player": "jogadores",
+        "stat.Strength": "Força",
+        "stat.Agility": "Agilidade",
+        "stat.Intelligence": "Inteligência",
+        "stat.MaxHP": "PV máximo",
+        "stat.Protect": "Proteção"
       },
       "mechanicNames": {
         "Protect": "Proteção",
@@ -1745,7 +1822,10 @@
         "pureElement": "Aumente a carga de elementos existente ou ganhe um elemento aleatório dentre Fogo, Água, Trovão, Terra, Vento, Luz ou Escuridão .",
         "afterimage": "Aumente o número de usos da próxima habilidade com o custo original de 0 PA ou habilidades Sobrecarga em X vezes. (X é o número de cargas. Esse efeito não inclui habilidades com efeito de descarte e recuperação de \"cartas\". Consumido na ativação. Quando usados por inimigos, essa habilidade aumenta o uso de sua próxima habilidade utilizada em x vezes.)",
         "rage": "A cada instância de dano causado ao seu oponente, ganhe o seguinte buff: A cada carga acumulada, impulsione o seu dano em {perStackPercent}% . (Removido ao final do turno. O impulso de dano é limitado à {baseCapPercent}% . O limite é elevado à {enhancedCapPercent}% caso o usuário tenha mais que {threshold} cargas de {name} .)",
-        "instinct": "A cada instância de dano recebida, ganhe o seguinte buff: A cada carga acumulada, reduza o dano recebido em {perStackPercent}% . (Removido ao final do turno. A redução de dano é limitada à {baseCapPercent}% . O limite é elevado à {enhancedCapPercent}% caso o usuário tenha mais que {threshold} cargas de {name} .)"
+        "instinct": "A cada instância de dano recebida, ganhe o seguinte buff: A cada carga acumulada, reduza o dano recebido em {perStackPercent}% . (Removido ao final do turno. A redução de dano é limitada à {baseCapPercent}% . O limite é elevado à {enhancedCapPercent}% caso o usuário tenha mais que {threshold} cargas de {name} .)",
+        "calculatedDamage": "Causa dano equivalente a {value} de {stat}.",
+        "calculatedHeal": "Recupera PV equivalentes a {value} de {stat}.",
+        "calculatedProtect": "Ganha proteção equivalente a {value} de {stat}."
       }
     },
     "ko": {
@@ -1831,7 +1911,14 @@
         "mechanic.intelligenceActionBuff": "지능마이크로 이득",
         "mechanic.intelligenceActionDebuff": "지능마이크로 이득",
         "mechanic.maxHPActionBuff": "최대HP마이크로 이득",
-        "mechanic.maxHPActionDebuff": "최대HP마이크로 이득"
+        "mechanic.maxHPActionDebuff": "최대HP마이크로 이득",
+        "actor.enemy": "적",
+        "actor.player": "플레이어",
+        "stat.Strength": "힘",
+        "stat.Agility": "민첩",
+        "stat.Intelligence": "지능",
+        "stat.MaxHP": "최대 HP",
+        "stat.Protect": "갑옷"
       },
       "mechanicNames": {
         "Protect": "갑옷",
@@ -1956,7 +2043,10 @@
         "afterimage": "다음으로 원래 0 AP 비용이 드는 능력 또는 과부하 능력의 사용 횟수를 X 배 증가합니다. (X는 스택의 수입니다. 폐기 및 회복 능력 효과를 제외합니다. 활성화시 소비됩니다. 적 몬스터는 다음 능력 중 하나를 X 번 더 사용합니다)",
         "protectPierce": "스택을 쌓을 때마다 적의 공격 {piercePercent}%이 갑옷을 관통하고, 무적에 의해 받는 피해가 {invulnerableIncrease} 증가합니다. (중첩 상한 {max}. 턴 종료 시 제거됨)",
         "rage": "공격할 때마다 버프 1개 획득: 스택당 상대에게 주는 피해가 {perStackPercent}%만큼 증가한다. (턴 종료 시 제거됨. 최대 증가량이 {baseCapPercent}%/{name}이 {threshold}개 이상일 경우 {enhancedCapPercent}%)",
-        "instinct": "공격을 받을 때마다 버프 1개를 획득: 스택당 직접 공격으로 받는 피해를 {perStackPercent}%만큼 감소시킨다. (턴 종료 시 제거됨. 최대 감소량이 {baseCapPercent}%/{name}인 경우 {threshold}개 이상일 경우 {enhancedCapPercent}%)"
+        "instinct": "공격을 받을 때마다 버프 1개를 획득: 스택당 직접 공격으로 받는 피해를 {perStackPercent}%만큼 감소시킨다. (턴 종료 시 제거됨. 최대 감소량이 {baseCapPercent}%/{name}인 경우 {threshold}개 이상일 경우 {enhancedCapPercent}%)",
+        "calculatedDamage": "{stat}의 {value}만큼 피해를 입힙니다.",
+        "calculatedHeal": "{stat}의 {value}만큼 HP를 회복합니다.",
+        "calculatedProtect": "{stat}의 {value}만큼 갑옷을 얻습니다."
       }
     },
     "es": {
@@ -2042,7 +2132,14 @@
         "mechanic.intelligenceActionBuff": "Mejorar Acción Inteligencia",
         "mechanic.intelligenceActionDebuff": "Debilitar Acción Inteligencia",
         "mechanic.maxHPActionBuff": "Mejorar Acción V.Máx",
-        "mechanic.maxHPActionDebuff": "Debilitar Acción V.Máx"
+        "mechanic.maxHPActionDebuff": "Debilitar Acción V.Máx",
+        "actor.enemy": "enemigos",
+        "actor.player": "jugadores",
+        "stat.Strength": "Fuerza",
+        "stat.Agility": "Agilidad",
+        "stat.Intelligence": "Inteligencia",
+        "stat.MaxHP": "Vida máxima",
+        "stat.Protect": "Escudo"
       },
       "mechanicNames": {
         "Protect": "Escudo",
@@ -2166,7 +2263,10 @@
         "pureElement": "Aumenta la cantidad de elementos existente. Si no, obtienes un elemento aleatorio de Fuego, Agua, Trueno, Tierra, Viento, Luz, o Oscuridad",
         "protectPierce": "Por cada instancia, un {piercePercent}% de los ataques atravesarán el Escudo del oponente, y el daño recibido por Invulnerable es aumentado en {invulnerableIncrease} . (Max. {max} instancias. Removido al final del turno.)",
         "rage": "Por cada vez que dañas al oponente, gana una mejora aditiva. Por cada instancia, aumenta el daño hecho en un {perStackPercent}% . (Removido al final del turno. El aumento de daño deja de aumentar al {baseCapPercent}% / {enhancedCapPercent}% si tiene igual o más a {threshold} o {name} instancias.)",
-        "instinct": "Por cada vez que recibes daño, gana una mejora aditiva. Por cada instancia, reduce el daño directo recibido en un {perStackPercent}% . (Removido al final del turno. La reducción de daño deja de aumentar al {baseCapPercent}% / {enhancedCapPercent}% si tiene igual o más de {threshold} {name} instancias.)"
+        "instinct": "Por cada vez que recibes daño, gana una mejora aditiva. Por cada instancia, reduce el daño directo recibido en un {perStackPercent}% . (Removido al final del turno. La reducción de daño deja de aumentar al {baseCapPercent}% / {enhancedCapPercent}% si tiene igual o más de {threshold} {name} instancias.)",
+        "calculatedDamage": "Inflige daño equivalente al {value} de {stat}.",
+        "calculatedHeal": "Recupera vida equivalente al {value} de {stat}.",
+        "calculatedProtect": "Obtiene escudo equivalente al {value} de {stat}."
       }
     },
     "de": {
@@ -2252,7 +2352,14 @@
         "mechanic.intelligenceActionBuff": "Intelligenz Aktionsbuff",
         "mechanic.intelligenceActionDebuff": "Intelligenz Aktionsdebuff",
         "mechanic.maxHPActionBuff": "Max HP Aktionsbuff",
-        "mechanic.maxHPActionDebuff": "Max HP Aktionsdebuff"
+        "mechanic.maxHPActionDebuff": "Max HP Aktionsdebuff",
+        "actor.enemy": "Gegner",
+        "actor.player": "Spieler",
+        "stat.Strength": "Stärke",
+        "stat.Agility": "Geschicklichkeit",
+        "stat.Intelligence": "Intelligenz",
+        "stat.MaxHP": "Max. HP",
+        "stat.Protect": "Schild"
       },
       "mechanicNames": {
         "Protect": "Schild",
@@ -2374,7 +2481,10 @@
         "afterimage": "Erhöhe die Anzahl an Ausführungen der nächsten original 0 AP-Kosten auf der Hand oder Überladen Fähigkeiten um X (X sist die Anzahl an Stapelungen. Exkludiert Abwerf- und Zug-Fähigkeiteneffekte. Verbraucht bei Aktion. Gegner nutzen eine zufällige Fähigkeit zweimal).",
         "protectPierce": "Mit jedem Stack durchdringe {piercePercent}% des Gegnerischen Schild und der Schaden an Unantastbar wird um {invulnerableIncrease} erhöht. (Max {max} Stacks. Entfernt zu Rundenende)",
         "rage": "Für jede Instanz des Schadens, dem man den Gegner zufügt, erhalte einen stackenden Buff: Erhöhe den Schaden für jeden Stack um {perStackPercent}% . (Entfernt zu Rundenende. Schadensbonus stackt bis {baseCapPercent}% / {enhancedCapPercent}% wenn {threshold} oder mehr Stacks {name} erreicht wurden)",
-        "instinct": "Für jede Instanz des direkt erlittenen Schadens erhalte einen stackenden Buff: Erhöhe die Schadensreduktion für jeden Stack um {perStackPercent}% . (Entfernt zu Rundenende. Schadensreduktion stackt bis {baseCapPercent}% / {enhancedCapPercent}% wenn {threshold} oder mehr Stacks {name} erreicht wurden)"
+        "instinct": "Für jede Instanz des direkt erlittenen Schadens erhalte einen stackenden Buff: Erhöhe die Schadensreduktion für jeden Stack um {perStackPercent}% . (Entfernt zu Rundenende. Schadensreduktion stackt bis {baseCapPercent}% / {enhancedCapPercent}% wenn {threshold} oder mehr Stacks {name} erreicht wurden)",
+        "calculatedDamage": "Verursacht Schaden in Höhe von {value} des Werts {stat}.",
+        "calculatedHeal": "Regeneriert HP in Höhe von {value} des Werts {stat}.",
+        "calculatedProtect": "Erhält Schild in Höhe von {value} des Werts {stat}."
       }
     },
     "vi": {
@@ -2460,7 +2570,14 @@
         "mechanic.intelligenceActionBuff": "Buff Hành Động Trí Tuệ",
         "mechanic.intelligenceActionDebuff": "Debuff Hành Động Trí Tuệ",
         "mechanic.maxHPActionBuff": "Buff Hành Động Max HP",
-        "mechanic.maxHPActionDebuff": "Debuff Hành Động Max HP"
+        "mechanic.maxHPActionDebuff": "Debuff Hành Động Max HP",
+        "actor.enemy": "kẻ địch",
+        "actor.player": "người chơi",
+        "stat.Strength": "Sức mạnh",
+        "stat.Agility": "Nhanh nhẹn",
+        "stat.Intelligence": "Trí tuệ",
+        "stat.MaxHP": "HP tối đa",
+        "stat.Protect": "Giáp"
       },
       "mechanicNames": {
         "Protect": "Giáp",
@@ -2585,7 +2702,10 @@
         "afterimage": "Tăng số lần sử dụng kỹ năng có tiêu hao 0 AP mặc định tiếp theo trên tay hoặc kỹ năng Quá Tải thêm X lần (X là số tầng. Không bao gồm các hiệu ứng Loại Bỏ hay Lấy Lại kỹ năng. Tiêu hao khi kích hoạt. Quái vật đối thủ sẽ sử dụng bất kỳ kỹ năng nào tiếp theo của nó X lần)",
         "protectPierce": "Cho mỗi tầng, {piercePercent}% đòn tấn công của đối thủ sẽ xuyên qua Giáp, và sát thương nhận được khi đang có buff Bất Khả Xâm Phạm sẽ tăng thêm {invulnerableIncrease} . (Tối đa {max} tầng. Loại bỏ khi kết thúc lượt)",
         "rage": "Với mỗi đòn đánh gây ra cho kẻ thù, nhận một buff cộng dồn: Đối với mỗi tầng cộng dồn, tăng {perStackPercent}% sát thương gây ra. (Loại bỏ vào cuối lượt. Giới hạn tăng sát thương {baseCapPercent}% / {enhancedCapPercent}% nếu có số tầng {name} bằng hoặc nhiều hơn {threshold})",
-        "instinct": "Với mỗi đòn đánh bạn nhận vào, nhận một buff cộng dồn: Đối với mỗi tầng cộng dồn, giảm {perStackPercent}% sát thương trực tiếp nhận vào. (Loại bỏ vào đầu lượt. Giới hạn giảm sát thương {baseCapPercent}% / {enhancedCapPercent}% nếu có số tầng {name} bằng hoặc nhiều hơn {threshold})"
+        "instinct": "Với mỗi đòn đánh bạn nhận vào, nhận một buff cộng dồn: Đối với mỗi tầng cộng dồn, giảm {perStackPercent}% sát thương trực tiếp nhận vào. (Loại bỏ vào đầu lượt. Giới hạn giảm sát thương {baseCapPercent}% / {enhancedCapPercent}% nếu có số tầng {name} bằng hoặc nhiều hơn {threshold})",
+        "calculatedDamage": "Gây sát thương bằng {value} của {stat}.",
+        "calculatedHeal": "Hồi HP bằng {value} của {stat}.",
+        "calculatedProtect": "Nhận giáp bằng {value} của {stat}."
       }
     },
     "id": {
@@ -2671,7 +2791,14 @@
         "mechanic.intelligenceActionBuff": "Intelligence Action Buff",
         "mechanic.intelligenceActionDebuff": "Intelligence Action Buff",
         "mechanic.maxHPActionBuff": "Max HP Action Buff",
-        "mechanic.maxHPActionDebuff": "Max HP Action Buff"
+        "mechanic.maxHPActionDebuff": "Max HP Action Buff",
+        "actor.enemy": "musuh",
+        "actor.player": "pemain",
+        "stat.Strength": "Kekuatan",
+        "stat.Agility": "Kelincahan",
+        "stat.Intelligence": "Kecerdasan",
+        "stat.MaxHP": "Max HP",
+        "stat.Protect": "Protect"
       },
       "mechanicNames": {
         "Protect": "Protect",
@@ -2796,7 +2923,10 @@
         "afterimage": "Tingkatkan jumlah penggunaan abiliti dengan AP awal 0 berikutnya di tangan atau abiliti Overloaded sebanyak X kali. (X adalah jumlah stak. Tidak termasuk discard dan abiliti efek pemulihan. Dikonsumsi saat aktivasi. Monster musuh akan menggunakan salah satu abiliti berikutnya X lebih banyak)",
         "protectPierce": "Untuk tiap stack {piercePercent}% dari attack lawan akan mempenetrasi Protect, dan buff damage diterima pada Invulnerable akan meningkat sebesar {invulnerableIncrease} . (Maks {max} stack. Dihapus pada akhir giliran)",
         "rage": "Untuk beberapa damage yang diberikan pada lawan, dapat stacking buff: Untuk tiap stack, boost damage diberikan sebesar {perStackPercent}% . (Dihapus pada akhir giliran. Damage boost maks {baseCapPercent}% / {enhancedCapPercent}% jika memiliki {threshold} {name} stack yang sama atau lebih.",
-        "instinct": "Untuk setiap jumlah damage langsung yang diterima, dapat stacking buff: Untuk tiap stack, mengurangi direct damage yang diterima sebesar {perStackPercent}% . (Dihapus pada awal giliran. Pengurangan damage maks {baseCapPercent}% / {enhancedCapPercent}% jika memiliki {threshold} {name} stack yang sama atau lebih)"
+        "instinct": "Untuk setiap jumlah damage langsung yang diterima, dapat stacking buff: Untuk tiap stack, mengurangi direct damage yang diterima sebesar {perStackPercent}% . (Dihapus pada awal giliran. Pengurangan damage maks {baseCapPercent}% / {enhancedCapPercent}% jika memiliki {threshold} {name} stack yang sama atau lebih)",
+        "calculatedDamage": "Memberikan damage sebesar {value} dari {stat}.",
+        "calculatedHeal": "Memulihkan HP sebesar {value} dari {stat}.",
+        "calculatedProtect": "Mendapatkan Protect sebesar {value} dari {stat}."
       }
     },
     "ar": {
@@ -2882,7 +3012,14 @@
         "mechanic.intelligenceActionBuff": "بوف التصرف الذكاء",
         "mechanic.intelligenceActionDebuff": "ديبوف التصرف الذكاء",
         "mechanic.maxHPActionBuff": "بوف التصرف نقاط الصحة",
-        "mechanic.maxHPActionDebuff": "ديبوف التصرف نقاط الصحة"
+        "mechanic.maxHPActionDebuff": "ديبوف التصرف نقاط الصحة",
+        "actor.enemy": "الأعداء",
+        "actor.player": "اللاعبون",
+        "stat.Strength": "القوة",
+        "stat.Agility": "الرشاقة",
+        "stat.Intelligence": "الذكاء",
+        "stat.MaxHP": "الحد الأقصى للصحة",
+        "stat.Protect": "الدرع"
       },
       "mechanicNames": {
         "Protect": "الدرع",
@@ -3005,7 +3142,10 @@
         "afterimage": "زيادة عدد استخدامات المهارة التكاليفية التالية في الأصل 0 نقاط تصرف في اليد أو حمل زائد المهارة X مرات (X هو عدد المكدسات. باستثناء تأثير المهارة على التخلص والاسترداد. يستهلك عند التفعيل. سيستخدم وحش العدو أيًا من مهارته التالية X مرات أخرى)",
         "protectPierce": "لكل مكدس، {piercePercent}% من هجوم العدو سوف تخترق من خلال الدرع ، وسيتم زيادة الضرر التلقت على لا يقهر بوف بنسبة {invulnerableIncrease} . (الحد الأقصى {max} مكدسات. إزالته في نهاية المنعطف)",
         "rage": "لكل ضرر يلحق بالعدو، احصل على مكدس بوف: لكل مكدس، زيادة الضرر الذي تسبب معه {perStackPercent}% . (إزالته في نهاية الدور. الحد الأقصى لزيادة الضرر عند {baseCapPercent}% / {enhancedCapPercent}% إذا كان لها مساوية أو أكثر من {threshold} {name} مكدسات)",
-        "instinct": "لكل الضرر مباشر من الذي تتلقاه، احصل على مكدس: لكل مكدس، قلل من الضرر المباشر الذي تتلقاه بـ {perStackPercent}% . (إزالته في بداية الدور. الحد الأقصى لتقليل الضرر عند {baseCapPercent}% / {enhancedCapPercent}% إذا كان له مساوٍ أو أكثر من {threshold} {name} مكدسات)"
+        "instinct": "لكل الضرر مباشر من الذي تتلقاه، احصل على مكدس: لكل مكدس، قلل من الضرر المباشر الذي تتلقاه بـ {perStackPercent}% . (إزالته في بداية الدور. الحد الأقصى لتقليل الضرر عند {baseCapPercent}% / {enhancedCapPercent}% إذا كان له مساوٍ أو أكثر من {threshold} {name} مكدسات)",
+        "calculatedDamage": "يلحق ضررًا يعادل {value} من {stat}.",
+        "calculatedHeal": "يستعيد نقاط صحة تعادل {value} من {stat}.",
+        "calculatedProtect": "يكتسب درعًا يعادل {value} من {stat}."
       }
     },
     "tr": {
@@ -3091,7 +3231,14 @@
         "mechanic.intelligenceActionBuff": "Zeka Aksiyon Güçlendirmesi",
         "mechanic.intelligenceActionDebuff": "Zeka Aksiyon Zayıflatması",
         "mechanic.maxHPActionBuff": "Maks CP Aksiyon Güçlendirmesi",
-        "mechanic.maxHPActionDebuff": "Maks CP Aksiyon Zayıflatması"
+        "mechanic.maxHPActionDebuff": "Maks CP Aksiyon Zayıflatması",
+        "actor.enemy": "düşmanlar",
+        "actor.player": "oyuncular",
+        "stat.Strength": "Güç",
+        "stat.Agility": "Çeviklik",
+        "stat.Intelligence": "Zekâ",
+        "stat.MaxHP": "Maks CP",
+        "stat.Protect": "Zırh"
       },
       "mechanicNames": {
         "Protect": "Zırh",
@@ -3216,7 +3363,10 @@
         "afterimage": "Bir sonraki orijinal olarak 0 AP maliyetine sahip yetenek veya Aşırı Yüklenmiş yeteneğinin kullanım sayısını X artırır (X, deste sayısıdır. Iskartaya çıkarma ve geri alma yetenek etkisi hariçtir. Kullanıldığında tüketilir. Düşman bir sonraki yeteneğinden herhangi birini X kez kullanır)",
         "protectPierce": "Her yığın için düşman saldırısının {piercePercent}% kadarı Zırh içinden geçer ve Dayanıklılık güçlendirmeye alınan hasar {invulnerableIncrease} kadar artar. (Maks istifleme {max} . Tur sonunda kaldırılır)",
         "rage": "Düşmana verilen her hasar için şu yığın güçlendirmesini kazanırsın: Her yığın için verilen hasar {perStackPercent}% artar. (Tur sonunda kaldırılır. Eğer {threshold} {name} kadar veya daha fazla yığın varsa hasar artırım sınırı {baseCapPercent}% / {enhancedCapPercent}% olur)",
-        "instinct": "Düşmandan alınan her hasar için şu yığın güçlendirmesini kazanırsın: Her yığın için alınan hasar {perStackPercent}% azalır. (Tur başında kaldırılır. Eğer {threshold} {name} kadar veya daha fazla yığın varsa hasar azalma sınırı {baseCapPercent}% / {enhancedCapPercent}% olur)"
+        "instinct": "Düşmandan alınan her hasar için şu yığın güçlendirmesini kazanırsın: Her yığın için alınan hasar {perStackPercent}% azalır. (Tur başında kaldırılır. Eğer {threshold} {name} kadar veya daha fazla yığın varsa hasar azalma sınırı {baseCapPercent}% / {enhancedCapPercent}% olur)",
+        "calculatedDamage": "{stat} değerinin {value} kadarı hasar verir.",
+        "calculatedHeal": "{stat} değerinin {value} kadarı CP yeniler.",
+        "calculatedProtect": "{stat} değerinin {value} kadarı zırh kazanır."
       }
     }
   }
