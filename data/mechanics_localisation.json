@@ -964,7 +964,13 @@
         "instinct": "直接ダメージを受けるたびに、バフを1スタック獲得する。1スタックごとに受ける直接ダメージを{perStackPercent}%軽減する。（ターン開始時に解除。軽減量の上限は{baseCapPercent}%、{name}が{threshold}スタック以上ある場合は{enhancedCapPercent}%。）",
         "calculatedDamage": "{stat}の{value}に相当するダメージを与える。",
         "calculatedHeal": "{stat}の{value}に相当するHPを回復する。",
-        "calculatedProtect": "{stat}の{value}に相当するシールドを獲得する。"
+        "calculatedProtect": "{stat}の{value}に相当するシールドを獲得する。",
+        "food": "このスキルは[除外]効果を持っている。スキル発動後不機嫌のスタックを半減。",
+        "gamble": "プレイヤー：サイコロを振る。\n1・2＝スキルは発動しない。\n3・4＝通常どおり発動する。\n5＝2回発動する。\n6＝3回発動する。\n（状況によってはサイコロを振る処理を省略する。）\n敵モンスター：ランダムでスキルを1～3回発動する。",
+        "swindlerOdds": "戦闘中、サイコロを振って{rollA}または{rollB}の目が出たら、出た目が1上がる。",
+        "xBond": "（プレイヤーのみ）現在の英雄からXへ切り替えると、Xの次の英雄スキルの攻撃・回復量・シールド獲得量を50%増加する。",
+        "sleightOfHands": "（プレイヤーのみ）スキルの効果でスキルを除外・捨てる時（＋１APの行動を除く）、以下のバフの中でランダムに選んで{stacks}スタックを獲得する：体力最大値 行動バフ, 力 行動バフ, 敏 行動バフ, 知 行動バフ, 賭博トークン",
+        "jackOfAllTrades": "（プレイヤー）英雄のレベルに応じて、[固定]ダメージ・回復量・シールドの値（属性倍率なし）を15%増加する。英雄モードではさらに1000%増加する。（敵）代わりに、敵のレベルに応じて3%増加する。"
       }
     },
     "ru": {
@@ -1193,7 +1199,13 @@
         "instinct": "Каждый случай получения прямого урона даёт стек баффа. Каждый стек снижает входящий прямой урон на {perStackPercent}%. (Удаляется в начале хода. Предел снижения: {baseCapPercent}%, либо {enhancedCapPercent}%, если есть не менее {threshold} стеков «{name}».)",
         "calculatedDamage": "Наносит урон в размере {value} от показателя «{stat}».",
         "calculatedHeal": "Восстанавливает ОЗ в размере {value} от показателя «{stat}».",
-        "calculatedProtect": "Даёт броню в размере {value} от показателя «{stat}»."
+        "calculatedProtect": "Даёт броню в размере {value} от показателя «{stat}».",
+        "food": "Навык имеет эффект [Сожжение]. При использовании снижает количество стаков дебафа Плохое Настроение наполовину.",
+        "gamble": "Игрок бросает кубик:\n1 или 2 = Навык не применяется.\n3 или 4 = Навык применяется как обычно.\n5 = Навык применяется дважды.\n6 = Навык применяется трижды.\n(Некоторые ситуации могут пропустить бросание кубика).\nПротивник - Использует навык 1-3 раза.",
+        "swindlerOdds": "Во время битвы, значение кубика увеличивается на 1, если выпало {rollA} или {rollB} .",
+        "xBond": "(Только игрок) При смене текущего героя на «X» усиливает атаку, исцеление и получение «Броня» от следующего навыка героя «X» на 50%.",
+        "sleightOfHands": "(Только игрок) При сожжении или сбросе навыков через эффекты (кроме +1 ОД), даёт {stacks} стеков случайных баффов из списка: Макс ХП: бафф действия, Сила: бафф действия, Ловкость: бафф действия, Интеллект: бафф действия, Азартный Жетон .",
+        "jackOfAllTrades": "Игрок: в зависимости от уровня героя увеличивает [Чистый] урон, исцеление и значения Броня без множителей атрибутов на 15%; в героическом режиме добавляет ещё 1000%. Вражеские монстры: вместо этого увеличивают эти значения на 3% в зависимости от своего уровня."
       }
     },
     "fr": {
@@ -1421,7 +1433,12 @@
         "instinct": "Pour chaque instance de dégats subie, gagnez un buff : Pour chaque stack, réduit les dégats reçus de {perStackPercent}% . (Retirées au début du tour. La réduction de dégats à une limite de {baseCapPercent}% / {enhancedCapPercent}% si égal ou supérieur à {threshold} {name} stacks.)",
         "calculatedDamage": "Inflige des dégâts équivalents à {value} de la statistique {stat}.",
         "calculatedHeal": "Récupère des PV équivalents à {value} de la statistique {stat}.",
-        "calculatedProtect": "Gagne une protection équivalente à {value} de la statistique {stat}."
+        "calculatedProtect": "Gagne une protection équivalente à {value} de la statistique {stat}.",
+        "food": "La compétence à l'effet [Epuiser]. Cela réduit vos stacks de débuff Mauvaise Humeur de moitié lorsqu'utilisé.",
+        "gamble": "Joueur - Lance un dé : \n1 ou 2 = la compétence n'est pas exécutée.\n3 ou 4 = La compétence est utilisée normalement.\n5 = exécute la compétence 2 fois.\n6 = exécute la compétence 3 fois.\n(certaines situation peuvent sauter la lancement de dé)\nMonstres ennemis - utilise la compétence aléatoirement 1 à 3 fois.",
+        "swindlerOdds": "Pendant les combats, les résultats de dés sont augmentés de 1 si vous obtenez un {rollA} ou {rollB} .",
+        "xBond": "(Seulement pour le joueur) Lorsque le joueur échange le héros actuel avec X, augmentez l'attaque, le soin et le gain de X de la prochaine capacité du héros Protection de 50%.",
+        "jackOfAllTrades": "(Joueur) Augmente les valeurs des dégats [Brut], soins et Protection (sans multiplicateur de stat) par 15% basé sur le niveau du héros. Augmente additionnellement de 1000% en mode héros. / (Ennemis) La valeur augmentée de 3% basé sur leur niveau."
       }
     },
     "it": {
@@ -1649,7 +1666,13 @@
         "instinct": "Ad ogni istanza di danni ricevuti, guadagna il seguente Miglioria: Ad ogni carica accumulata, riduci il danno ricevuto di {perStackPercent}%. (Rimosso al termine del turno. La riduzione del danno è limitata a {baseCapPercent}%. Il limite è aumentato a {enhancedCapPercent}% se l'utente ha più di {threshold} cariche di {name}.)",
         "calculatedDamage": "Infligge danni pari al {value} di {stat}.",
         "calculatedHeal": "Recupera PV pari al {value} di {stat}.",
-        "calculatedProtect": "Ottiene protezione pari al {value} di {stat}."
+        "calculatedProtect": "Ottiene protezione pari al {value} di {stat}.",
+        "food": "Questa abilità ha l'effetto [Esaurimento]. Riduce a metà le cariche di Debolezza/afflizione da Malumore dopo l'uso.",
+        "gamble": "Giocatore - Tira il dado:\n 1 o 2 = L'uso dell'abilità fallirà.\n 3 o 4 = L'abilità verrà utilizzata normalmente.\n 5 = L'abilità verrà utilizzata due volte.\n 6 = L'abilità verrà utilizzata 3 volte.\n (Alcune situazioni potrebbero saltare il processo di tiro dei dadi.)\n Nemici - Usano l'abilità casualmente da una a tre volte.",
+        "swindlerOdds": "Durante i combattimenti, se il risultato del dado è {rollA} o {rollB}, aumenta il valore del risultato di 1.",
+        "xBond": "(Solo giocatore) Quando il giocatore cambia dall'eroe attuale all'eroe X, aumenta il danno, la cura e il guadagno di Protezione della prossima abilità utilizzata dall'eroe X di 50%.",
+        "sleightOfHands": "(Solo giocatore) Ogni volta che si verifica uno Scarto\" o \"Esaurimento\" di un'abilità come risultato di un effetto di abilità (Azioni di +PA non incluse), guadagna casualmente {stacks} cariche delle seguenti Migliorie: Miglioria dell'Azione di PV Mas., Miglioria dell'Azione di Forza, Miglioria dell'Azione di Agilità, Miglioria dell'Azione di Intelligenza e Ficha di Scommessa.",
+        "jackOfAllTrades": "(Giocatore) Aumenta i valori del danno, della cura e di Protezione grezzo (Valori senza moltiplicatore di attributo) di 15%, in base al livello del personaggio. Aumenta tale valore di 1000% se stai giocando in modalità eroica. / (Nemico) Il valore viene aumentato di 3%, in base al livello del nemico."
       }
     },
     "pt": {
@@ -1877,7 +1900,13 @@
         "instinct": "A cada instância de dano recebida, ganhe o seguinte buff: A cada carga acumulada, reduza o dano recebido em {perStackPercent}% . (Removido ao final do turno. A redução de dano é limitada à {baseCapPercent}% . O limite é elevado à {enhancedCapPercent}% caso o usuário tenha mais que {threshold} cargas de {name} .)",
         "calculatedDamage": "Causa dano equivalente a {value} de {stat}.",
         "calculatedHeal": "Recupera PV equivalentes a {value} de {stat}.",
-        "calculatedProtect": "Ganha proteção equivalente a {value} de {stat}."
+        "calculatedProtect": "Ganha proteção equivalente a {value} de {stat}.",
+        "food": "Essa habilidade o efeito [Exaustão]. Reduz suas cargas de debuff/aflição de Mau Humor pela metade após o uso.",
+        "gamble": "Jogador - Role o dado:\n 1 ou 2 = O uso da habilidade falhará.\n 3 ou 4 = A habilidade será utilizada normalmente.\n 5 = A habilidade será utilizada duas vezes.\n 6 = A habilidade será utilizada 3 vezes.\n (Algumas situações podem pular o processo da rolagem de dados.)\n Inimigos - Usa a habilidade aleatoriamente de uma a três vezes.",
+        "swindlerOdds": "Durante os combates, caso o resultado do dado seja {rollA} ou {rollB}, aumente o valor do resultado em 1.",
+        "xBond": "(Apenas Jogador) Quando o jogador trocar do herói atual para o heroi X, aumente o dano, cura e ganho de Proteção da próxima habilidade utilizada pelo herói X em 50%.",
+        "sleightOfHands": "(Apenas Jogador) Sempre que ocorrer um \"Descarte\" ou \"Exaustão\" de uma habilidade como decorrência de um efeito de habilidade (Ações de +PA não inclusas), ganhe, aleatoriamente, {stacks} cargas dos seguintes buffs: Buff de Ação de PV Máx, Buff de Ação de Força, Buff de Ação de Agilidade, Buff de Ação de Inteligência e Ficha de Aposta .",
+        "jackOfAllTrades": "(Jogador) Aumenta os valores de dano, cura e Proteção bruto (Valores sem multiplicador de atributo) em 15%, com base no nível do herói. Aumenta esse valor em 1000% se estiver jogando no modo heroico. / (Inimigo) O valor é aumentado em 3%, com base no nível do inimigo."
       }
     },
     "ko": {
@@ -2106,7 +2135,13 @@
         "instinct": "공격을 받을 때마다 버프 1개를 획득: 스택당 직접 공격으로 받는 피해를 {perStackPercent}%만큼 감소시킨다. (턴 종료 시 제거됨. 최대 감소량이 {baseCapPercent}%/{name}인 경우 {threshold}개 이상일 경우 {enhancedCapPercent}%)",
         "calculatedDamage": "{stat}의 {value}만큼 피해를 입힙니다.",
         "calculatedHeal": "{stat}의 {value}만큼 HP를 회복합니다.",
-        "calculatedProtect": "{stat}의 {value}만큼 갑옷을 얻습니다."
+        "calculatedProtect": "{stat}의 {value}만큼 갑옷을 얻습니다.",
+        "food": "이 스킬은 [제외] 효과를 가지고 있습니다. 사용 시 나쁜 기분 디버프 스택을 절반으로 감소시킵니다.",
+        "gamble": "플레이어의 경우 → 주사위를 굴린다:\n나온 눈 1／2 = 발동 불가\n나온 눈 3／4 = 정상적으로 발동한다\n나온 눈 5 = 2회 발동\n나온 눈 3/ 4 = 3번 발동한다.\n(특정 상황에서 주사위를 굴리는 과정 생략)\n적의 경우 → 무작위로 스킬을 1~3회 발동한다.",
+        "swindlerOdds": "전투 중 주사위를 굴려 {rollA} 또는 {rollB}이 나오면 나온 눈은 1이 올라간다.",
+        "xBond": "플레이어가 현재 영웅을 X으로 교체하면, X의 다음 영웅 능력의 공격, 치유 및 갑옷 획득량이50%만큼 증가합니다.",
+        "sleightOfHands": "(플레이어만 해당) 스킬의 효과로 스킬을 제외하거나 버릴 때(+AP 행동 제외), 다음 버프 중 하나를 무작위로 선택하여 {stacks}스택을 얻는다: 최대HP마이크로 이득, 힘마이크로 이득, 민첩성마이크로 이득, 지능마이크로 이득, 도박 토큰.",
+        "jackOfAllTrades": "(플레이어) 영웅의 레벨에 따라 [기본] 대미지, 회복량과 갑옷량(속성 배율 없음)이 15% 증가한다. 영웅 모드에서는 대신 1000% 증가한다. (적) 레벨에 따라 3% 증가한다."
       }
     },
     "es": {
@@ -2334,7 +2369,13 @@
         "instinct": "Por cada vez que recibes daño, gana una mejora aditiva. Por cada instancia, reduce el daño directo recibido en un {perStackPercent}% . (Removido al final del turno. La reducción de daño deja de aumentar al {baseCapPercent}% / {enhancedCapPercent}% si tiene igual o más de {threshold} {name} instancias.)",
         "calculatedDamage": "Inflige daño equivalente al {value} de {stat}.",
         "calculatedHeal": "Recupera vida equivalente al {value} de {stat}.",
-        "calculatedProtect": "Obtiene escudo equivalente al {value} de {stat}."
+        "calculatedProtect": "Obtiene escudo equivalente al {value} de {stat}.",
+        "food": "Esta habilidad tiene efecto de [Agotar]. Reduce las instancias de la debilitacion Mal Humor por la mitad al ser utilizada.",
+        "gamble": "Jugador - Tira un dado: 1 o 2: La habilidad no se ejecuta. 3 o 4: La habilidad se ejecuta regularmente. 4 o 5: Ejecuta los efectos de la habilidad 2 veces. 6: Ejecuta los efectos de la habilidad 3 veces. Algunas situaciones pueden saltar el proceso de tirar el dado. Los oponentes utilizan la habilidad entre 1 y 3 veces.",
+        "swindlerOdds": "Durante la batalla, los resultados de Dados se incrementan en 1 si obtienes un {rollA} o {rollB}",
+        "xBond": "(Solo jugador) Cuando el usuario cambia al heroe actual con X, aumenta la curación, daño, y Escudo ganado de la siguiente habilidad en un 50%.",
+        "sleightOfHands": "(Solo jugador) Cuando agotas habilidades o las descartas por efectos de habilidades (sin contar la accion de PA+1) Ganas {stacks} de las siguientes mejoras: Mejorar Acción V.Máx, Mejorar Acción Fuerza, Mejorar Acción Agilidad, Mejorar Acción Inteligencia, o Ficha de Apuestas .",
+        "jackOfAllTrades": "Con cada subida de nivel del héroe, aumenta el daño, curación y Escudo de habilidades \"Normales\"(sin multiplicadores de Estadísticas) en un 15%. Aumenta en 1000% en el Modo Heroico. Para oponentes, este aumento es del 3% dependiendo de su nivel."
       }
     },
     "de": {
@@ -2560,7 +2601,13 @@
         "instinct": "Für jede Instanz des direkt erlittenen Schadens erhalte einen stackenden Buff: Erhöhe die Schadensreduktion für jeden Stack um {perStackPercent}% . (Entfernt zu Rundenende. Schadensreduktion stackt bis {baseCapPercent}% / {enhancedCapPercent}% wenn {threshold} oder mehr Stacks {name} erreicht wurden)",
         "calculatedDamage": "Verursacht Schaden in Höhe von {value} des Werts {stat}.",
         "calculatedHeal": "Regeneriert HP in Höhe von {value} des Werts {stat}.",
-        "calculatedProtect": "Erhält Schild in Höhe von {value} des Werts {stat}."
+        "calculatedProtect": "Erhält Schild in Höhe von {value} des Werts {stat}.",
+        "food": "Dieser Skill hat [Erschöpft] Effekt. Reduziert deinen Schlechte Laune debuff um die Hälfte beim Einsatz.",
+        "gamble": "Spieler - Würfelt:\n1 oder 2 = Fähigkeit wird nicht ausgeführt.\n3 oder 4 = Fähigkeit wird normal ausgeführt.\n5 = Fähigkeit wird 2x ausgeführt.\n6 = Fähigkeit wird 3x ausgeführt.\n(Einige Situationen können das Würfeln überspringen)\n\nGegner - Nutzt die Fähigkeit zufällig 1-3 Mal.",
+        "swindlerOdds": "Während der Kämpfe, Würfelergebnis wird um 1 erhöht, wenn du eine {rollA} oder {rollB} würfelst.",
+        "xBond": "(Nur für den Spieler) Wenn der Spieler vom aktuellen Held zu X wechselt, verstärke X's nächste Angriff, Heilung und Schild -Erhalt um 50%.",
+        "sleightOfHands": "(Nur für den Spieler) Jedes mal, wenn eine Karte durch eine Fägigkeit abgelegt oder aufgebraucht wird (exkludiert +1AP Aktionen) erhalte einen zufälligen {stacks} Stack der folgenden Buffs: Max HP Aktionsbuff, Stärke Aktionsbuff, Agilität Aktionsbuff, Intelligenz Aktionsbuff, Zockerchip .",
+        "jackOfAllTrades": "(Spieler) Mit jedem Level des Helden wird [Roh] Schaden, Heilung und Schild -Erhalt (ohne Stat-Multiplizierung) um 15% erhöht. Zusätzlich mehr um 1000% im Helden-Modus. / (Gegner) Erhöht deren Werte um 3%, abhängig von deren Level."
       }
     },
     "vi": {
@@ -2789,7 +2836,13 @@
         "instinct": "Với mỗi đòn đánh bạn nhận vào, nhận một buff cộng dồn: Đối với mỗi tầng cộng dồn, giảm {perStackPercent}% sát thương trực tiếp nhận vào. (Loại bỏ vào đầu lượt. Giới hạn giảm sát thương {baseCapPercent}% / {enhancedCapPercent}% nếu có số tầng {name} bằng hoặc nhiều hơn {threshold})",
         "calculatedDamage": "Gây sát thương bằng {value} của {stat}.",
         "calculatedHeal": "Hồi HP bằng {value} của {stat}.",
-        "calculatedProtect": "Nhận giáp bằng {value} của {stat}."
+        "calculatedProtect": "Nhận giáp bằng {value} của {stat}.",
+        "food": "Kỹ năng này có [Kiệt Quệ] hiệu ứng. Giảm số tầng debuff Tâm Trạng Xấu một nửa mỗi lần dùng.",
+        "gamble": "Người chơi - Tung xúc xắc:\nMặt 1 hoặc 2 = Kỹ năng sẽ không được thực hiện.\nMặt 3 hoặc 4 = Kỹ năng hoạt động như bình thường.\nMặt 5 = Thực hiện kỹ năng 2 lần.\nMặt 6 = Thực hiện kỹ năng 3 lần.\n(Một số trường hợp có thể bỏ qua quá trình tung xúc xắc)\nQuái vật đối thủ - Sử dụng ngẫu nhiên kỹ năng từ 1 đến 3 lần.",
+        "swindlerOdds": "Trong các trận chiến, kết quả xúc xắc tăng lên 1 nếu bạn tung {rollA} hoặc {rollB} .",
+        "xBond": "(Dành Cho Người Chơi) Khi người chơi đổi nhân vật hiện tại thành X, tăng X sát thương, hồi phục và Giáp nhận được lên 50% cho lần sử dụng kỹ năng nhân vật tiếp theo.",
+        "sleightOfHands": "(Dành Cho Người Chơi) Bất cứ khi nào bạn kiệt quệ hoặc loại bỏ kỹ năng thông qua hiệu ứng kỹ năng (Không bao gồm hành động +1AP), ngẫu nhiên nhận được {stacks} tầng của các buff sau: Buff Hành Động Max HP, Buff Hành Động Sức Mạnh, Buff Hành Động Nhanh Nhẹn, Buff Hành Động Trí Tuệ, Chip Cược .",
+        "jackOfAllTrades": "(Dành Cho Người Chơi) Tăng giá trị sát thương, hồi phục và Giáp [Chuẩn] (không có phần trăm chỉ số) lên 15% dựa trên level nhân vật. Tăng thêm 1000% nếu đang trong Heroes Mode / (Đối Thủ) Giá trị tăng lên 3% thay vào đó dựa trên level của chúng."
       }
     },
     "id": {
@@ -3018,7 +3071,13 @@
         "instinct": "Untuk setiap jumlah damage langsung yang diterima, dapat stacking buff: Untuk tiap stack, mengurangi direct damage yang diterima sebesar {perStackPercent}% . (Dihapus pada awal giliran. Pengurangan damage maks {baseCapPercent}% / {enhancedCapPercent}% jika memiliki {threshold} {name} stack yang sama atau lebih)",
         "calculatedDamage": "Memberikan damage sebesar {value} dari {stat}.",
         "calculatedHeal": "Memulihkan HP sebesar {value} dari {stat}.",
-        "calculatedProtect": "Mendapatkan Protect sebesar {value} dari {stat}."
+        "calculatedProtect": "Mendapatkan Protect sebesar {value} dari {stat}.",
+        "food": "Kemampuan ini memiliki efek [Exhaust]. Mengurangi stak debuff Bad Mood menjadi setengah setelah digunakan.",
+        "gamble": "Pemain - Roll satu dadu: \nSisi 1 or 2 = Skill tidak akan diaktifkan.\nSide 3 or 4 = Skill aktif seperti biasa.\nSide 5 = Skill diaktifkan 2 kali.\nSide 6 = Skill diaktifkan 3 kali.\n(Beberapa situasi mungkin melompati proses roll dadu)\nMusuh monster - Menggunakan skill 1 hingga 3 kali secara acak.",
+        "swindlerOdds": "Selama battle, hasil dadu meningkat sebesar 1 jika pemain me-roll satu {rollA} atau {rollB} .",
+        "xBond": "(Hanya Pemain) Ketika pemain menukar dari hero sekarang dengan hero X, tingkatkan ability hero selanjutnya X dari attack, heal dan Protect sebesar 50%",
+        "sleightOfHands": "(Hanya Pemain) Ketika pemain menggunakan atau membuang ability melalui efek skill (Kecuali +1AP action), mendapat {stacks} random stack dari buff berikut: Max HP Action Buff, Strength Action Buff, Agility Action Buff, Intelligence Action Buff, Gamble Token .",
+        "jackOfAllTrades": "(Pemain) Meningkatkan jumlah [Base] kerusakan, penyembuhan, dan Protect (tanpa pengganda stat) sebesar 15% berdasarkan level pahlawan. Mendapatkan tambahan 1000% jika bermain dalam mode pahlawan. / (Musuh) Nilai meningkat sebesar 3% berdasarkan level mereka."
       }
     },
     "ar": {
@@ -3245,7 +3304,13 @@
         "instinct": "لكل الضرر مباشر من الذي تتلقاه، احصل على مكدس: لكل مكدس، قلل من الضرر المباشر الذي تتلقاه بـ {perStackPercent}% . (إزالته في بداية الدور. الحد الأقصى لتقليل الضرر عند {baseCapPercent}% / {enhancedCapPercent}% إذا كان له مساوٍ أو أكثر من {threshold} {name} مكدسات)",
         "calculatedDamage": "يلحق ضررًا يعادل {value} من {stat}.",
         "calculatedHeal": "يستعيد نقاط صحة تعادل {value} من {stat}.",
-        "calculatedProtect": "يكتسب درعًا يعادل {value} من {stat}."
+        "calculatedProtect": "يكتسب درعًا يعادل {value} من {stat}.",
+        "food": "هذه المهارة لها تأثير [ارحاق]. يقلل من مكدسات الديبوف مزاج سيئ بمقدار النصف عند الاستخدام.",
+        "gamble": "اللاعب - رمي النرد:\nالجانب 1 أو 2 = لن يتم تنفيذ المهارة.\nالجانب 3 أو 4 = تنطلق المهارة كالمعتاد.\nالجانب 5 = نفذ المهارة 2 مرة.\nالجانب 6 = نفذ المهارة 3 مرات.\n(قد تتخطى بعض المواقف عملية لفة النرد)\nوحوش العدو - استخدم المهارة بشكل عشوائي من 1 إلى 3 مرات.",
+        "swindlerOdds": "خلال المعارك، زادت نتيجة النرد بمقدار 1 إذا قمت بلف {rollA} أو {rollB} .",
+        "xBond": "(اللاعب فقط) عندما يتبادل اللاعب البطل الحالي بـ X ، عزز هجوم مهارة البطل التالية X ، وشفي، و الدرع اكسب بـ 50% .",
+        "sleightOfHands": "(اللاعب فقط) عندما تستنفد المهارات أو تتخلص من المهارات من خلال تأثيرات المهارة (غير متضمنة +1نقاط تصرف تصرف)، تكسب العشوائية {stacks} من مكدسات بوف التالية: بوف التصرف نقاط الصحة ، بوف التصرف القوة ، بوف التصرف السرعة ، بوف التصرف الذكاء ، عملة المقامرة .",
+        "jackOfAllTrades": "(اللاعب) زيادة الضرر [الخام]، الشفاء و الدرع قيم (بدون مضاعفات الإحصائيات) بمقدار 15% بناءً على مستوى البطل. زيادة إضافة 1000% إذا كان اللعب في وضع الأبطال. / (العدو) زادت القيمة بمقدار 3% بدلاً من ذلك بناءً على مستوياتها."
       }
     },
     "tr": {
@@ -3474,7 +3539,13 @@
         "instinct": "Düşmandan alınan her hasar için şu yığın güçlendirmesini kazanırsın: Her yığın için alınan hasar {perStackPercent}% azalır. (Tur başında kaldırılır. Eğer {threshold} {name} kadar veya daha fazla yığın varsa hasar azalma sınırı {baseCapPercent}% / {enhancedCapPercent}% olur)",
         "calculatedDamage": "{stat} değerinin {value} kadarı hasar verir.",
         "calculatedHeal": "{stat} değerinin {value} kadarı CP yeniler.",
-        "calculatedProtect": "{stat} değerinin {value} kadarı zırh kazanır."
+        "calculatedProtect": "{stat} değerinin {value} kadarı zırh kazanır.",
+        "food": "Bu becerinin [Yorgunluk] etkisi vardır. Kullanıldığında Kötü Şans zayıflatma yığınını yarıya indirir.",
+        "gamble": "Oyuncu - Zar Sonucu: \n1 veya 2 = Beceri kullanılmaz.\n3 veya 4 = Beceri kullanılır.\n5 = Beceri 2 kere kullanılır.\n6 = Beceri 3 kere kullanılır.\n(Bazı durumlarda zar atılmaz)\nDüşman - Beceriyi rastgele 1, 2 veya 3 kere kullanabilir.",
+        "swindlerOdds": "Savaştayken eğer {rollA} veya {rollB} atarsan zar sonucun 1 artar.",
+        "xBond": "(Sadece Oyuncu İçin) Oyuncu, mevcut kahramanından X kahramanına geçtiğinde X kahramanın sonraki yetenek hasarı, iyileştirmesi ve Zırh kazancı 50% artar.",
+        "sleightOfHands": "(Sadece Oyuncu İçin) Yeteneklerin bittiğinde veya beceri etkisiyle ıskartaya çıkardığında (+1AP aksiyonu hariç), şu güçlendirmeden rastgele {stacks} yığın kazan: Maks CP Aksiyon Güçlendirmesi, Kuvvet Aksiyon Güçlendirmesi, Çeviklik Aksiyon Güçlendirmesi, Zeka Aksiyon Güçlendirmesi, Kumar Jetonu .",
+        "jackOfAllTrades": "(Oyuncu için) kahraman seviyesine bağlı olarak [Temel] hasar, iyileştirme ve Zırh değerleri (özellik çarpanları olmadan) 15% kadar yükselir. Eğer kahramanlar modundaysa fazladan 1000% yükselir. (Düşman için) Değer, seviyelerine bağlı olmak yerine 3% kadar artar."
       }
     }
   }
