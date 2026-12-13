@@ -25,11 +25,7 @@ const localisation = {};
 const localisationIndex = {};
 
 const pageLocale = window.JOBMANIA_LOCALE || 'en';
-const localeLanguageMap = {
-    en: 'English',
-    'zh-CN': 'Chinese',
-    'zh-TW': 'Chinese (Traditional)'
-};
+const localeLanguageMap = {"en":"English","zh-CN":"Chinese","zh-TW":"Chinese (Traditional)","ja":"Japanese","ru":"Russian","fr":"French","it":"Italian","pt":"Portuguese","ko":"Korean","es":"Spanish","de":"German","vi":"Vietnamese","id":"Indonesian","ar":"Arabic","tr":"Turkish"};
 let currentLang = localeLanguageMap[pageLocale] || 'English';
 
 const files = ['abilities', 'jobs', 'monsters', 'passives', 'materials', 'relic', 'jobcraft'];
@@ -484,7 +480,7 @@ if (!window.JOBMANIA_DEFER_INIT) init();
     function relicPassiveTerm(rows, key) {
         if (!key) return '';
         const row = rows.find(item => item.Key === key);
-        const lang = ({ en: 'English', 'zh-CN': 'Chinese', 'zh-TW': 'Chinese (Traditional)' })[window.JOBMANIA_LOCALE || 'en'] || 'English';
+        const lang = currentLang;
         return row?.[lang] || row?.English || key;
     }
 
@@ -700,7 +696,7 @@ if (!window.JOBMANIA_DEFER_INIT) init();
 
     function formatAbilityCost(cost) {
         const locale = normalizeCostLocale(window.JOBMANIA_LOCALE || 'en');
-        const template = costXAPTemplates[locale] || costXAPTemplates.en;
+        const template = window.JOBMANIA_T?.('CostXAP', costXAPTemplates[locale] || costXAPTemplates.en) || costXAPTemplates[locale] || costXAPTemplates.en;
         return template.replace('{0}', String(cost));
     }
 
